@@ -5,7 +5,16 @@ co je rozbité, v jakém pořadí pokračovat a kde se zastavit a zeptat vlastn�
 
 Pravidla projektu jsou v `CLAUDE.md` a platí celá. Tady je jen to, co z nich neplyne.
 
-## 0. Stav plnění (2026-11-13)
+## 0. Stav plnění
+
+**2026-11-23:** `main` = `6eb5629`, tag `v1.0.4` (TestFlight `1.0.4+6`, Firebase „Alfa“). Od 13. 11.
+přibylo: #38 FX, pozadí a menu (G3, G4, vydáno ve `v1.0.3`), #39 anonymní statistiky (bez klíče
+tiché), #40 zásady soukromí, #42 adaptivní ikona Androidu, #43 revize biologie z #1 (podklad ke kap.
+13), #44 brána `BOOK_RELEASE` pro story, #45 screenshoty iOS z integration testu (cs + en), #46
+měření zapínané zvlášť pro iOS a Android (proměnné repa `TELEMETRY_IOS` a `TELEMETRY_ANDROID`).
+Otevřené PR ani jiné větve než `main` nejsou.
+
+**2026-11-13:**
 
 Všechny PR níže (#26–#37) jsou 13. 11. mergnuté do `main` (squash). Nejdřív šel #29 (pin
 Flutteru 3.47.9; stable 3.50.0 shazoval `analyze --fatal-infos`), konflikty mezi #26, #31, #32 a #35
@@ -26,10 +35,11 @@ není. Grafika G3/G4 se generuje na L40S podle `art/fx/BRIEF.md` (větev `art/fx
 | §9 dokumentace, `install.py` | #34 | `install.py` vyzkoušený na kopii repa |
 | §9 ikona v `LoreEntry` | – | návrh do registru, čeká na vlastníka |
 | 3 karty místností (G1) | #35 | existující ikony; Léčení = červená krvinka (k rozhodnutí) |
-| 3 FX, pozadí, menu (G3, G4) | art/fx-wiring | obrázky z L40S (`art/fx/`); `fluid.frag` dál procedurální, aréna ho zakrývá |
+| 3 FX, pozadí, menu (G3, G4) | #38 | obrázky z L40S (`art/fx/`); textura arény 25 % neověřená na zařízení; `fluid.frag` aréna zakrývá |
 | 4 OQ-29 odkazy pro rodiče | #36 | dialog + `url_launcher`; otevřená rodičovská brána pro Kids/Families |
-| 4 balíček pro garanta | – | připravený lokálně (zip), poslat garantovi je na vlastníkovi |
-| 5 screenshoty pro story | – | nezačato |
+| 4 balíček pro garanta | – | zip předaný vlastníkovi 2026-11-22 (kap. 00–12, slovníček, rodiče, 241 tvrzení), odeslání na něm |
+| 4 brána `BOOK_RELEASE` | #44 | ruční Release s volbou `store`; dnes neprojde (241 `TODO-FACT`) |
+| 5 screenshoty pro story | #45 | iOS cs + en ve `fastlane/metadata/ios/`; en nahrané do App Store Connect; cs čeká na lokalizaci verze, Android na appku v Play |
 
 ## 1. Kde jsme
 
@@ -173,14 +183,16 @@ nezačínej bez zadání od vlastníka. Každý nový pojem jde přes `lore.dart
 
 ## 7. Rozhodnutí, která patří vlastníkovi
 
-- **R0** Vydat `v1.0.2` hned po opravě 2.0, nebo počkat na další změny?
-- **R1** Merge #26: strojové překlady pustit hned, nebo až po kontrole vybraných jazyků?
-- **R2** Ochrana `main`: `enforce_admins` je vypnuté, takže vlastník pushne i bez zelené „ci“.
-  Zapnout?
+- **R0** ~~Vydat `v1.0.2`~~ Vydáno (dál `v1.0.3`, `v1.0.4`).
+- **R1** ~~Merge #26~~ Mergnuto 2026-11-13 se strojovými překlady.
+- **R2** ~~Ochrana `main`~~ Rozhodnuto 2026-11-23: `enforce_admins` zapnuté, do `main` jen PR se
+  zelenou „ci“ i pro admina.
 - **R3** ~~Kde bude brána `BOOK_RELEASE`~~ Rozhodnuto 2026-11-22: u odeslání do storů. Ruční
   spuštění Release workflow s volbou `store` pustí před buildem testy knihy s `BOOK_RELEASE=true`.
 - **R4** Firebase skupina a `prerelease` u tagů bez přípony (2.4).
-- **R5** PR #1 a staré vzdálené větve (`docs/*`, `claude/jak-dal-r2cbif`): zavřít a smazat?
+- **R5** ~~PR #1 a staré větve~~ Hotovo 2026-11-22: #1 zavřený (revize biologie v #43), větve smazané.
+- **R7** Kategorie ve storech (Apple Kids, Google Play Families): podle ní rodičovská brána u
+  odkazů (OQ-29) a proměnné `TELEMETRY_IOS` / `TELEMETRY_ANDROID`.
 - **R6** Priorita mezi etapami B, C, D, E po dokončení etapy A.
 
 ## 8. Jak pracovat
