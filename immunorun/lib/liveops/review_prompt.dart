@@ -10,10 +10,9 @@ import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import '../game/game_observer.dart';
 import '../telemetry/telemetry.dart';
 
-/// Číselné id v App Storu (`apple_id` v `apps.yaml` ve StoreMetrics). Dokud
-/// není známé, tlačítko „Ohodnotit“ se na iOS neukáže; nativní dialog
-/// po výhře funguje i bez něj.
-const String? kAppStoreId = null;
+/// Číselné id v App Storu (`apple_id` v `apps.yaml` ve StoreMetrics). Bez něj
+/// se tlačítko „Ohodnotit“ na iOS neukáže; nativní dialog po výhře funguje i tak.
+const kAppStoreId = '6825362919';
 
 /// Hlavní akce hry (`core_action`): dohraný run, výhrou i smrtí.
 const kRunCompleted = 'run_completed';
@@ -49,9 +48,8 @@ void reviewOnRunEnded(RunEnd end) {
   if (end == RunEnd.won) Ol1nLiveOps.review.happyMoment(kRunWon);
 }
 
-/// Jde otevřít stránku hry v obchodě? Android podle balíčku, iOS jen s id.
+/// Jde otevřít stránku hry v obchodě? Android podle balíčku, iOS podle [kAppStoreId].
 bool get canRateGame => switch (defaultTargetPlatform) {
-      TargetPlatform.android => true,
-      TargetPlatform.iOS     => kAppStoreId != null,
-      _                      => false,
+      TargetPlatform.android || TargetPlatform.iOS => true,
+      _ => false,
     };
