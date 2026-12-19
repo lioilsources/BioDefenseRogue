@@ -35,6 +35,9 @@ class AppLocalizationsHr extends AppLocalizations {
   String get menuStatsOff => 'STATISTIKA: ISKLJ.';
 
   @override
+  String get menuRate => 'OCIJENI IGRU';
+
+  @override
   String get pauseTitle => 'PAUZA';
 
   @override

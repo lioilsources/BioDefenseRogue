@@ -35,6 +35,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get menuStatsOff => 'സ്ഥിതിവിവരം: ഓഫ്';
 
   @override
+  String get menuRate => 'ഗെയിം റേറ്റ് ചെയ്യുക';
+
+  @override
   String get pauseTitle => 'വിരാമം';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get menuStatsOff => 'STATISTIKY: VYP';
 
   @override
+  String get menuRate => 'OHODNOTIT HRU';
+
+  @override
   String get pauseTitle => 'PAUZA';
 
   @override

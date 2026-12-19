@@ -35,6 +35,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get menuStatsOff => 'СТАТИСТИКА: ВЫКЛ';
 
   @override
+  String get menuRate => 'ОЦЕНИТЬ ИГРУ';
+
+  @override
   String get pauseTitle => 'ПАУЗА';
 
   @override

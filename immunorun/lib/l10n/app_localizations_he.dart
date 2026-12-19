@@ -35,6 +35,9 @@ class AppLocalizationsHe extends AppLocalizations {
   String get menuStatsOff => 'סטטיסטיקה: כבוי';
 
   @override
+  String get menuRate => 'דרגו את המשחק';
+
+  @override
   String get pauseTitle => 'השהיה';
 
   @override

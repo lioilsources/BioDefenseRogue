@@ -35,6 +35,9 @@ class AppLocalizationsUk extends AppLocalizations {
   String get menuStatsOff => 'СТАТИСТИКА: ВИМК.';
 
   @override
+  String get menuRate => 'ОЦІНИТИ ГРУ';
+
+  @override
   String get pauseTitle => 'ПАУЗА';
 
   @override

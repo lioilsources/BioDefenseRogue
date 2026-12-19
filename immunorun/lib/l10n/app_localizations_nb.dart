@@ -35,6 +35,9 @@ class AppLocalizationsNb extends AppLocalizations {
   String get menuStatsOff => 'STATISTIKK: AV';
 
   @override
+  String get menuRate => 'VURDER SPILLET';
+
+  @override
   String get pauseTitle => 'PAUSE';
 
   @override

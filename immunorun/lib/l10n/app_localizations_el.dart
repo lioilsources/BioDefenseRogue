@@ -35,6 +35,9 @@ class AppLocalizationsEl extends AppLocalizations {
   String get menuStatsOff => 'ΣΤΑΤΙΣΤΙΚΑ: ΟΧΙ';
 
   @override
+  String get menuRate => 'ΑΞΙΟΛΟΓΗΣΗ';
+
+  @override
   String get pauseTitle => 'ΠΑΥΣΗ';
 
   @override

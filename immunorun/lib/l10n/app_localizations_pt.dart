@@ -35,6 +35,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get menuStatsOff => 'ESTATÍSTICAS: DESLIGADO';
 
   @override
+  String get menuRate => 'AVALIAR O JOGO';
+
+  @override
   String get pauseTitle => 'PAUSA';
 
   @override
@@ -158,6 +161,9 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get menuStatsOff => 'ESTATÍSTICAS: DESLIGADO';
+
+  @override
+  String get menuRate => 'AVALIE O JOGO';
 
   @override
   String get pauseTitle => 'PAUSA';

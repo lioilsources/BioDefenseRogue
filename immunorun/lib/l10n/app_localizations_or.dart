@@ -35,6 +35,9 @@ class AppLocalizationsOr extends AppLocalizations {
   String get menuStatsOff => 'ପରିସଂଖ୍ୟାନ: ବନ୍ଦ';
 
   @override
+  String get menuRate => 'ଖେଳକୁ ରେଟ୍ କରନ୍ତୁ';
+
+  @override
   String get pauseTitle => 'ବିରତି';
 
   @override

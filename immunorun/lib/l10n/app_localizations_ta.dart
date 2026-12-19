@@ -35,6 +35,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get menuStatsOff => 'புள்ளிவிவரம்: அணை';
 
   @override
+  String get menuRate => 'கேமை மதிப்பிடுக';
+
+  @override
   String get pauseTitle => 'இடைநிறுத்தம்';
 
   @override

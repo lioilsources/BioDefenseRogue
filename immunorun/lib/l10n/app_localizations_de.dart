@@ -35,6 +35,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get menuStatsOff => 'STATISTIK: AUS';
 
   @override
+  String get menuRate => 'SPIEL BEWERTEN';
+
+  @override
   String get pauseTitle => 'PAUSE';
 
   @override

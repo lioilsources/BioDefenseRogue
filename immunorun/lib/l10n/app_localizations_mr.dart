@@ -35,6 +35,9 @@ class AppLocalizationsMr extends AppLocalizations {
   String get menuStatsOff => 'आकडेवारी: बंद';
 
   @override
+  String get menuRate => 'गेमला रेटिंग द्या';
+
+  @override
   String get pauseTitle => 'विराम';
 
   @override

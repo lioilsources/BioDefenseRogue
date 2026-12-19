@@ -35,6 +35,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get menuStatsOff => '統計：オフ';
 
   @override
+  String get menuRate => 'ゲームを評価';
+
+  @override
   String get pauseTitle => 'ポーズ';
 
   @override

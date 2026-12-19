@@ -13,6 +13,7 @@ import 'domain/meta_progress.dart';
 import 'game/immuno_game.dart';
 import 'l10n/app_localizations.dart';
 import 'l10n/lore_l10n.dart';
+import 'liveops/review_prompt.dart';
 import 'telemetry/telemetry.dart';
 import 'ui/book/book_overlay.dart';
 import 'ui/book/book_toast.dart';
@@ -49,8 +50,10 @@ Future<void> main() async {
       pauseProps:    () => {'runs': telemetry.runs},
       launchedAt:    launchedAt,
     ));
+    // Žádost o hodnocení: stav jen v zařízení, nic neposílá.
+    unawaited(initLiveOps(PrefsTelemetryStore(prefs)));
   } catch (_) {
-    // Bez úložiště se neměří; hra jede dál.
+    // Bez úložiště se neměří ani nežádá o hodnocení; hra jede dál.
   }
   runApp(ProviderScope(
     child: ImmunoApp(telemetry: telemetry, launchedAt: launchedAt),

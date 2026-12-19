@@ -35,6 +35,9 @@ class AppLocalizationsCa extends AppLocalizations {
   String get menuStatsOff => 'ESTADÍSTIQUES: NO';
 
   @override
+  String get menuRate => 'VALORA L’APP';
+
+  @override
   String get pauseTitle => 'PAUSA';
 
   @override

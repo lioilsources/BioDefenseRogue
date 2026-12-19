@@ -10,6 +10,7 @@ import 'package:immunorun/domain/room_type.dart';
 import 'package:immunorun/domain/upgrade.dart';
 import 'package:immunorun/game/game_observer.dart';
 import 'package:immunorun/game/immuno_game.dart';
+import 'package:immunorun/liveops/review_prompt.dart';
 import 'package:immunorun/telemetry/telemetry.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:ol1n_telemetry/testing.dart';
@@ -69,7 +70,14 @@ void main() {
   });
 
   test('the code sends only dictionary events, and every one of them', () {
-    expect(telemetryTrackCallProblems(immunoDictionary), isEmpty);
+    // Události ol1n_liveops posílá balíček sám (meter), kód hry je nejmenuje.
+    final liveOps = TelemetryDictionary.liveOps(
+        coreActions: {kRunCompleted}, moments: {kRunWon}).keys.toSet();
+    final problems = [
+      for (final p in telemetryTrackCallProblems(immunoDictionary))
+        ?_withoutLiveOps(p, liveOps),
+    ];
+    expect(problems, isEmpty);
   });
 
   test('no key, no network', () async {
@@ -212,4 +220,13 @@ void main() {
       expect(r.calls, ['quiz', 'font']);
     });
   });
+}
+
+/// Z hlášení „never sent: …“ vyřadí události, které posílá ol1n_liveops.
+String? _withoutLiveOps(String problem, Set<String> liveOps) {
+  const prefix = 'never sent: ';
+  if (!problem.startsWith(prefix)) return problem;
+  final rest = problem.substring(prefix.length).split(', ')
+    ..removeWhere(liveOps.contains);
+  return rest.isEmpty ? null : '$prefix${rest.join(', ')}';
 }

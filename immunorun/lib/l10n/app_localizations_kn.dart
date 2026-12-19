@@ -35,6 +35,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get menuStatsOff => 'ಅಂಕಿಅಂಶ: ಆಫ್';
 
   @override
+  String get menuRate => 'ಆಟವನ್ನು ರೇಟ್ ಮಾಡಿ';
+
+  @override
   String get pauseTitle => 'ವಿರಾಮ';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsTe extends AppLocalizations {
   String get menuStatsOff => 'గణాంకాలు: ఆఫ్';
 
   @override
+  String get menuRate => 'గేమ్‌ను రేట్ చేయండి';
+
+  @override
   String get pauseTitle => 'విరామం';
 
   @override
