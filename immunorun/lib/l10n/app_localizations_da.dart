@@ -35,6 +35,9 @@ class AppLocalizationsDa extends AppLocalizations {
   String get menuStatsOff => 'STATISTIK: FRA';
 
   @override
+  String get menuRate => 'BEDØM SPILLET';
+
+  @override
   String get pauseTitle => 'PAUSE';
 
   @override

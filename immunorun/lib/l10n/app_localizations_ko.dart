@@ -35,6 +35,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get menuStatsOff => '통계: 꺼짐';
 
   @override
+  String get menuRate => '게임 평가하기';
+
+  @override
   String get pauseTitle => '일시 정지';
 
   @override

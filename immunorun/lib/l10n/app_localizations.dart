@@ -230,6 +230,12 @@ abstract class AppLocalizations {
   /// **'STATISTIKY: VYP'**
   String get menuStatsOff;
 
+  /// Tlačítko v hlavním menu: otevře stránku hry v App Storu nebo Google Play k napsání hodnocení. Verzálky, krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'OHODNOTIT HRU'**
+  String get menuRate;
+
   /// Nadpis obrazovky pauzy.
   ///
   /// In cs, this message translates to:

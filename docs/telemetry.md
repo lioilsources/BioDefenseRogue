@@ -132,6 +132,11 @@ Cold start, or a new session after more than 30 minutes in the background.
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | the first session of this install in its `session_band` |
 | `days_band_first` | bool | the first session of this install in its `days_band` |
+| `day_first` | bool | the first `app_open` of this device in the local day (DAU) |
+| `week_first` | bool | the first `app_open` of this device in the local week from Monday (WAU) |
+| `month_first` | bool | the first `app_open` of this device in the local month (MAU) |
+| `install_week` | int | optional, only with `day_first`; the week of the first launch with measuring (cohort) |
+| `day_index` | int | optional, only with `day_first`; days since that first launch, capped at 400 |
 | `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` (not sent by ImmunoRun yet) |
 
 ### `screen_view`
@@ -254,6 +259,42 @@ upgrades they rely on and which they never take.*
 |---|---|---|
 | `upgrade` | enum | `opsonin`, `histamin`, `pyrogen`, `treg`, `mitochondrie`, `membrana`, `cytotoxin` |
 | `level` | int | the room it was picked in, 1 = first |
+
+### `core_action`
+
+Sent by `ol1n_liveops` for every run played to the end (death or win); it
+also feeds the review prompt rules. *Experienced player: how many runs
+they finish.*
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `run_completed` |
+
+### `paywall_view`
+
+Part of the shared LiveOps dictionary. ImmunoRun has no purchases and never
+sends it. *Not used.*
+
+| Property | Type | Values |
+|---|---|---|
+
+### `review_requested`
+
+Sent by `ol1n_liveops` when it actually asks the store for the native rating
+dialog (only after a won run, within the package's limits). The store decides
+whether the dialog shows. *Experienced player: how often we ask.*
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `run_won` |
+
+### `store_review_link`
+
+The "Rate the game" button in the main menu opened the store page.
+*Experienced player: do they want to rate.*
+
+| Property | Type | Values |
+|---|---|---|
 
 ## Reading the data
 

@@ -35,6 +35,9 @@ class AppLocalizationsBn extends AppLocalizations {
   String get menuStatsOff => 'পরিসংখ্যান: বন্ধ';
 
   @override
+  String get menuRate => 'অ্যাপটি রেট করুন';
+
+  @override
   String get pauseTitle => 'বিরতি';
 
   @override

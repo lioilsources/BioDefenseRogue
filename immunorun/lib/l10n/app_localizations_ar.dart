@@ -35,6 +35,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get menuStatsOff => 'الإحصاءات: إيقاف';
 
   @override
+  String get menuRate => 'قيّم التطبيق';
+
+  @override
   String get pauseTitle => 'إيقاف مؤقت';
 
   @override

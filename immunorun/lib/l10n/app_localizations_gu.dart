@@ -35,6 +35,9 @@ class AppLocalizationsGu extends AppLocalizations {
   String get menuStatsOff => 'આંકડા: બંધ';
 
   @override
+  String get menuRate => 'ગેમને રેટ કરો';
+
+  @override
   String get pauseTitle => 'વિરામ';
 
   @override

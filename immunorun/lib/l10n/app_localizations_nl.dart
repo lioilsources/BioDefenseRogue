@@ -35,6 +35,9 @@ class AppLocalizationsNl extends AppLocalizations {
   String get menuStatsOff => 'STATISTIEKEN: UIT';
 
   @override
+  String get menuRate => 'BEOORDEEL DE GAME';
+
+  @override
   String get pauseTitle => 'PAUZE';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsHu extends AppLocalizations {
   String get menuStatsOff => 'STATISZTIKA: KI';
 
   @override
+  String get menuRate => 'ÉRTÉKELD A JÁTÉKOT';
+
+  @override
   String get pauseTitle => 'SZÜNET';
 
   @override

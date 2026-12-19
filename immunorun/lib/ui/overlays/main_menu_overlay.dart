@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../../domain/lore.dart';
 import '../../game/immuno_game.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/lore_l10n.dart';
+import '../../liveops/review_prompt.dart';
 import '../meta_providers.dart';
 import 'screen_background.dart';
 
@@ -93,6 +95,15 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
                   await Telemetry.setEnabled(!Telemetry.isEnabled);
                   if (mounted) setState(() {});
                 },
+              ),
+            ],
+            // Hodnocení: vždy jen stránka hry v obchodě, nikdy nativní dialog.
+            if (canRateGame) ...[
+              const SizedBox(height: 14),
+              _MenuButton(
+                label:     l10n.menuRate,
+                color:     Colors.blueGrey.shade800,
+                onPressed: Ol1nLiveOps.review.openStorePage,
               ),
             ],
           ],

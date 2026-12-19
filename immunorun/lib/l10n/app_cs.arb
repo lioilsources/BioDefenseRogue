@@ -19,6 +19,8 @@
   "@menuStatsOn": {"description": "Přepínač anonymních statistik hraní, stav zapnuto. Verzálky. Zobrazí se jen v buildu, který je umí posílat."},
   "menuStatsOff": "STATISTIKY: VYP",
   "@menuStatsOff": {"description": "Přepínač anonymních statistik hraní, stav vypnuto. Verzálky."},
+  "menuRate": "OHODNOTIT HRU",
+  "@menuRate": {"description": "Tlačítko v hlavním menu: otevře stránku hry v App Storu nebo Google Play k napsání hodnocení. Verzálky, krátce."},
   "pauseTitle": "PAUZA",
   "@pauseTitle": {"description": "Nadpis obrazovky pauzy."},
   "pauseResume": "POKRAČOVAT",

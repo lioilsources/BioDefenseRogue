@@ -35,6 +35,9 @@ class AppLocalizationsFi extends AppLocalizations {
   String get menuStatsOff => 'TILASTOT: POIS';
 
   @override
+  String get menuRate => 'ARVIOI PELI';
+
+  @override
   String get pauseTitle => 'TAUKO';
 
   @override

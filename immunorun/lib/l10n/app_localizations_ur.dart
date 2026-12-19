@@ -35,6 +35,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get menuStatsOff => 'اعداد و شمار: آف';
 
   @override
+  String get menuRate => 'گیم کی ریٹنگ دیں';
+
+  @override
   String get pauseTitle => 'وقفہ';
 
   @override

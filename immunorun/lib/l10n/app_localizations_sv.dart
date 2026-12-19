@@ -35,6 +35,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get menuStatsOff => 'STATISTIK: AV';
 
   @override
+  String get menuRate => 'BETYGSÄTT SPELET';
+
+  @override
   String get pauseTitle => 'PAUS';
 
   @override

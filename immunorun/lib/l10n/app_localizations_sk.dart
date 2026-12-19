@@ -35,6 +35,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get menuStatsOff => 'ŠTATISTIKY: VYP';
 
   @override
+  String get menuRate => 'OHODNOTIŤ HRU';
+
+  @override
   String get pauseTitle => 'PAUZA';
 
   @override

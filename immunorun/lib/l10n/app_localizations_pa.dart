@@ -35,6 +35,9 @@ class AppLocalizationsPa extends AppLocalizations {
   String get menuStatsOff => 'ਅੰਕੜੇ: ਬੰਦ';
 
   @override
+  String get menuRate => 'ਗੇਮ ਨੂੰ ਰੇਟ ਕਰੋ';
+
+  @override
   String get pauseTitle => 'ਰੁਕਿਆ';
 
   @override

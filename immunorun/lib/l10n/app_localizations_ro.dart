@@ -35,6 +35,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get menuStatsOff => 'STATISTICI: OPRIT';
 
   @override
+  String get menuRate => 'EVALUEAZĂ JOCUL';
+
+  @override
   String get pauseTitle => 'PAUZĂ';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get menuStatsOff => 'STATISTIK: MATI';
 
   @override
+  String get menuRate => 'BERI NILAI';
+
+  @override
   String get pauseTitle => 'JEDA';
 
   @override

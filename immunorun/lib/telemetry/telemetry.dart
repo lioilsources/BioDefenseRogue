@@ -2,6 +2,7 @@
 // jen hlásí přes GameObserver, nic z měření nečte.
 
 import 'package:flutter/widgets.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -9,6 +10,7 @@ import '../domain/room_type.dart';
 import '../domain/upgrade.dart';
 import '../game/game_observer.dart';
 import '../l10n/app_localizations.dart';
+import '../liveops/review_prompt.dart';
 
 /// Verze appky, jak ji hlásí měření; test ji hlídá proti `pubspec.yaml`.
 const kAppVersion = '1.0.1';
@@ -66,11 +68,17 @@ final immunoDictionary = TelemetryDictionary(
       'upgrade': EnumProp({for (final u in UpgradeId.values) u.name}),
       'level': const IntProp(100),
     },
+    // Žádost o hodnocení (lib/liveops/review_prompt.dart).
+    ...TelemetryDictionary.liveOps(
+      coreActions: {kRunCompleted},
+      moments:     {kRunWon},
+    ),
   },
 );
 
-/// [TelemetryStore] nad SharedPreferences, které appka už používá.
-class PrefsTelemetryStore implements TelemetryStore {
+/// [TelemetryStore] a [LiveOpsStore] nad SharedPreferences, které appka
+/// už používá. Klíče `telemetry_*` a `liveops_*` se nepotkají.
+class PrefsTelemetryStore implements TelemetryStore, LiveOpsStore {
   PrefsTelemetryStore(this._prefs);
 
   final SharedPreferences _prefs;
@@ -124,6 +132,8 @@ class ImmunoTelemetry implements GameObserver {
 
   @override
   void runEnded(RunEnd end, RunStats stats) {
+    // Hra hlásí konec runu jednou; hodnocení na měření nezávisí.
+    reviewOnRunEnded(end);
     final run = _run;
     _run = null;
     if (run == null || run.ended) return;

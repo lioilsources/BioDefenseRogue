@@ -35,6 +35,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get menuStatsOff => 'İSTATİSTİK: KAPALI';
 
   @override
+  String get menuRate => 'OYUNU DEĞERLENDİR';
+
+  @override
   String get pauseTitle => 'DURAKLATILDI';
 
   @override

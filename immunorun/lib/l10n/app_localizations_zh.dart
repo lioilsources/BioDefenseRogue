@@ -35,6 +35,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get menuStatsOff => '统计：关';
 
   @override
+  String get menuRate => '为游戏评分';
+
+  @override
   String get pauseTitle => '暂停';
 
   @override
@@ -156,6 +159,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get menuStatsOff => '統計：關';
+
+  @override
+  String get menuRate => '評分這款遊戲';
 
   @override
   String get pauseTitle => '暫停';

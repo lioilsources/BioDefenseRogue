@@ -35,6 +35,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get menuStatsOff => 'สถิติ: ปิด';
 
   @override
+  String get menuRate => 'ให้คะแนนเกม';
+
+  @override
   String get pauseTitle => 'หยุดชั่วคราว';
 
   @override

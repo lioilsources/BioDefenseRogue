@@ -35,6 +35,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get menuStatsOff => 'THỐNG KÊ: TẮT';
 
   @override
+  String get menuRate => 'ĐÁNH GIÁ TRÒ CHƠI';
+
+  @override
   String get pauseTitle => 'TẠM DỪNG';
 
   @override
