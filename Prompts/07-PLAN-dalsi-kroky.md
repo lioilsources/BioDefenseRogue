@@ -34,7 +34,7 @@ není. Grafika G3/G4 se generuje na L40S podle `art/fx/BRIEF.md` (větev `art/fx
 | §9 filtrování spritů | #33 | ověřeno okem; výkon na zařízení neměřen |
 | §9 dokumentace, `install.py` | #34 | `install.py` vyzkoušený na kopii repa |
 | §9 ikona v `LoreEntry` | – | návrh do registru, čeká na vlastníka |
-| 3 karty místností (G1) | #35 | existující ikony; Léčení = červená krvinka (k rozhodnutí) |
+| 3 karty místností (G1) | #35, #51 | existující ikony; Léčení = vlastní ikona z L40S (klidová destička, seed 3303) |
 | 3 FX, pozadí, menu (G3, G4) | #38 | obrázky z L40S (`art/fx/`); textura arény 25 % neověřená na zařízení; `fluid.frag` aréna zakrývá |
 | 4 OQ-29 odkazy pro rodiče | #36 | dialog + `url_launcher`; otevřená rodičovská brána pro Kids/Families |
 | 4 balíček pro garanta | – | zip předaný vlastníkovi 2026-11-22 (kap. 00–12, slovníček, rodiče, 241 tvrzení), odeslání na něm |
