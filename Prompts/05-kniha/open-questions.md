@@ -134,6 +134,7 @@ v `garant-todo-fact.md`):
 - **OQ-8 Store politika pro děti.** Pokud appka cílí na 10–15, Google Play Families a Apple Kids
   kategorie mají požadavky na celou appku (žádná reklama, žádné sledování). Návrh: rozhodnout před
   vydáním fáze 1; kniha sama nic neměří, takže ji to neblokuje.
+  **Rozhodnuto 2026-12-21:** ani Apple Kids, ani Google Play Families (plán 07, R7).
 - **OQ-10 Formulace o očkování.** Věcně podle SZÚ/MZ ČR/WHO; bez polemiky; strana pro rodiče odkazuje
   na SZÚ. Návrh: garant dostane kapitolu 12 jako první a s nejvyšší prioritou.
 
