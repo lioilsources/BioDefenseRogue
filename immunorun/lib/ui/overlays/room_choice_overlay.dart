@@ -51,11 +51,11 @@ class RoomChoiceOverlay extends StatelessWidget {
 }
 
 /// Ilustrace karty dveří: ikona toho, co v místnosti čeká (`assets/images/icons/`).
-/// Boj = roj koků, elite = biofilm (tank), léčení = červená krvinka, boss = stafylokok.
+/// Boj = roj koků, elite = biofilm (tank), léčení = klidová krevní destička, boss = stafylokok.
 String roomIconAsset(RoomType t) => 'assets/images/icons/${switch (t) {
       RoomType.combat   => 'kok',
       RoomType.elite    => 'biofilm',
-      RoomType.treasure => 'cervena-krvinka',
+      RoomType.treasure => 'leceni',
       RoomType.boss     => 'stafylokok',
     }}.webp';
 

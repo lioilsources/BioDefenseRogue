@@ -32,7 +32,8 @@
     "blood": "colorized in deep natural red tones",
     "molecule": "colorized in cool cyan and white tones",
     "bacteria_coated": "colorized in golden ochre and amber tones",
-    "host_fever": "colorized in cool cyan tones with glowing warm orange droplets"
+    "host_fever": "colorized in cool cyan tones with glowing warm orange droplets",
+    "heal": "colorized in soft fresh green and warm pale gold tones, gentle inner glow"
   },
   "seeds_per_subject": 4,
   "post": {
@@ -629,6 +630,26 @@
       "subject_v1": "a single round translucent immune cell cut open to reveal many small dense glossy granules clustered on one side of its interior next to a kidney-shaped nucleus",
       "notes_round2": "Kolo 2 (3248, 3249, 3258, 3259, styl sem): 3248 a 3249 sedí – průsvitná buňka, růžové granule na jedné straně, velké tmavé jádro. Výřez původně prorazil tmavé jádro, přeřezáno s --fill-all (vyplní i tmavé díry) – teď celé. 3249 nejlepší (granule výraznější), záloha 3248. 3258: výřez nechal jen granule. 3259: granule skoro chybí.",
       "selected": 3249
+    },
+    {
+      "id": "leceni",
+      "cz": "Léčení (karta místnosti)",
+      "group": "context",
+      "lore": "room.treasure",
+      "style": "sem",
+      "tone": "heal",
+      "use": [
+        "card:room.treasure"
+      ],
+      "subject": "a single resting blood platelet, a small smooth lens-shaped biconvex disc, evenly domed with no central dimple or depression, no extensions, no spikes, calm smooth surface, a few tiny softly glowing golden granules visible inside",
+      "seeds": [
+        3300,
+        3301,
+        3302,
+        3303
+      ],
+      "notes": "Zadání 2026-12-21: vlastní ikona karty Léčení místo červené krvinky. Klidný, přátelský motiv (oprava tkáně), čitelný na kartě 48–64 pt, zelený tón ladí s barvou karty. Když krevní destička nedrží (vypadá jako hvězdice nebo pavouk), navrhni jiný subject a zeptej se. L40S 2026-12-21: seedy 3300–3303 (20 kroků, cfg 2,5, 1024², výřez BiRefNet). Všechny 4 varianty mají tvar hvězdice nebo viru: kulaté tělo a 5–7 výrazných výběžků, v 48 px působí spíš jako patogen. Nejklidnější je 3303 (6 krátkých oblých výběžků, rovnoměrně zelená), 3302 má rudohnědý střed. Návrh jiného subjectu je ve zprávě BioDefense, čeká na rozhodnutí. 2026-12-21 v2 (volba a od BioDefense): subject klidová destička, seedy 3300–3303. Zadání drží jen 3303: hladký vypouklý čočkovitý disk se zlatými granulemi, nahoře jen mělká stopa. 3300 a 3302 mají uprostřed rudohnědý ovál (působí jako krvinka nebo vajíčko), 3300 a 3301 mají po obvodu drobné ostny. Starý arch (hvězdice) je v gitu v 68a5e6c.",
+      "selected": 3303
     }
   ],
   "review_I0": {
