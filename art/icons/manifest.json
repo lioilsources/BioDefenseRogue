@@ -32,7 +32,8 @@
     "blood": "colorized in deep natural red tones",
     "molecule": "colorized in cool cyan and white tones",
     "bacteria_coated": "colorized in golden ochre and amber tones",
-    "host_fever": "colorized in cool cyan tones with glowing warm orange droplets"
+    "host_fever": "colorized in cool cyan tones with glowing warm orange droplets",
+    "heal": "colorized in soft fresh green and warm pale gold tones, gentle inner glow"
   },
   "seeds_per_subject": 4,
   "post": {
@@ -629,6 +630,25 @@
       "subject_v1": "a single round translucent immune cell cut open to reveal many small dense glossy granules clustered on one side of its interior next to a kidney-shaped nucleus",
       "notes_round2": "Kolo 2 (3248, 3249, 3258, 3259, styl sem): 3248 a 3249 sedí – průsvitná buňka, růžové granule na jedné straně, velké tmavé jádro. Výřez původně prorazil tmavé jádro, přeřezáno s --fill-all (vyplní i tmavé díry) – teď celé. 3249 nejlepší (granule výraznější), záloha 3248. 3258: výřez nechal jen granule. 3259: granule skoro chybí.",
       "selected": 3249
+    },
+    {
+      "id": "leceni",
+      "cz": "Léčení (karta místnosti)",
+      "group": "context",
+      "lore": "room.treasure",
+      "style": "sem",
+      "tone": "heal",
+      "use": [
+        "card:room.treasure"
+      ],
+      "subject": "a single activated blood platelet, a small flattened disc with several short soft rounded extensions spreading outward like a star, smooth calm surface with a few tiny glowing granules in its center",
+      "seeds": [
+        3300,
+        3301,
+        3302,
+        3303
+      ],
+      "notes": "Zadání 2026-12-21: vlastní ikona karty Léčení místo červené krvinky. Klidný, přátelský motiv (oprava tkáně), čitelný na kartě 48–64 pt, zelený tón ladí s barvou karty. Když krevní destička nedrží (vypadá jako hvězdice nebo pavouk), navrhni jiný subject a zeptej se."
     }
   ],
   "review_I0": {
