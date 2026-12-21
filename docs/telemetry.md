@@ -39,12 +39,11 @@ The rules of `ol1n_telemetry` apply unchanged (see its README):
 
 ## Audience
 
-The store texts say "for children from 10 and adults". Measuring is built
-for all platforms, but the key must not be set before the owner decides how
-the app is listed (Apple Kids category, Google Play target audience and
-Families, plan 04 §10.3, book OQ-8). If the app is listed for children under
-13 on a store, `Telemetry.init` must not run on that platform (as in Lexify:
-not on Android).
+Decided 2026-12-21 (plan 07, R7): the app is listed neither in the Apple
+Kids category nor in Google Play Families, and both platforms measure. The
+Play target audience therefore stays 13+. If the app is ever listed for
+children under 13 on a store, `Telemetry.init` must not run on that platform
+(as in Lexify: not on Android); unset that platform's variable.
 
 The release workflows enforce this per platform. The secret `TELEMETRY_KEY`
 is passed into a build only when the repository variable for that platform
@@ -53,8 +52,8 @@ Android). Without the variable the build gets an empty key and stays silent,
 so setting the secret alone measures nothing.
 
 ```bash
-gh variable set TELEMETRY_IOS --body true      # iOS only, after the decision
-gh variable delete TELEMETRY_ANDROID            # Android stays silent
+gh variable set TELEMETRY_IOS --body true       # set 2026-12-21
+gh variable set TELEMETRY_ANDROID --body true   # set 2026-12-21
 ```
 
 ## Screens

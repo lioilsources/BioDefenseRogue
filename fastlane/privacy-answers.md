@@ -7,14 +7,12 @@ s klíčem. Odpovídají `immunorun/ios/Runner/PrivacyInfo.xcprivacy` a
 `immunorun/macos/Runner/PrivacyInfo.xcprivacy`. Před vyplněním ověř aktuální
 znění formulářů.
 
-**Pozor na cílovou skupinu.** Texty obchodu říkají „pro děti od 10 let i
-dospělé“. Než se nastaví klíč, rozhoduje vlastník o zařazení (Apple Kids
-category, Google Play Target audience a Families; plán 04 §10.3, OQ-8 v
-`Prompts/05-kniha/open-questions.md`). Když na Play bude cílová skupina
-zahrnovat děti pod 13, na Androidu se neměří (jako Lexify) a Data safety
-zůstává bez statistik. Měření se zapíná pro každou platformu zvlášť proměnnou repa
-`TELEMETRY_IOS` / `TELEMETRY_ANDROID` (`true`). Bez ní build klíč nedostane, i když je secret
-nastavený (`docs/telemetry.md`).
+**Cílová skupina (rozhodnuto 2026-12-21, plán 07 R7).** ImmunoRun nejde do Apple Kids
+category ani do Google Play Families a měří se na obou platformách (`TELEMETRY_IOS` i
+`TELEMETRY_ANDROID` = `true`). Proto v Play Console → Target audience vybrat jen věkové
+skupiny **13–15, 16–17 a 18+**. Skupina pod 13 by zapnula pravidla Families a s měřením
+na Androidu se nesnese. V App Storu žádná Kids kategorie. Bez proměnné repa build klíč
+nedostane, i když je secret nastavený (`docs/telemetry.md`).
 
 **Privacy Policy URL:** `https://lioilsources.github.io/BioDefenseRogue/privacy.html`
 (GitHub Pages z `main` `/docs` je potřeba zapnout).

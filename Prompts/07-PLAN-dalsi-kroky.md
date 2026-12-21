@@ -191,8 +191,10 @@ nezačínej bez zadání od vlastníka. Každý nový pojem jde přes `lore.dart
   spuštění Release workflow s volbou `store` pustí před buildem testy knihy s `BOOK_RELEASE=true`.
 - **R4** Firebase skupina a `prerelease` u tagů bez přípony (2.4).
 - **R5** ~~PR #1 a staré větve~~ Hotovo 2026-11-22: #1 zavřený (revize biologie v #43), větve smazané.
-- **R7** Kategorie ve storech (Apple Kids, Google Play Families): podle ní rodičovská brána u
-  odkazů (OQ-29) a proměnné `TELEMETRY_IOS` / `TELEMETRY_ANDROID`.
+- **R7** ~~Kategorie ve storech~~ Rozhodnuto 2026-12-21: ImmunoRun nejde do Apple Kids ani do
+  Google Play Families. Rodičovská brána navíc není potřeba (OQ-29 má dialog), anonymní
+  statistiky jsou zapnuté na obou platformách (`TELEMETRY_IOS` i `TELEMETRY_ANDROID` = `true`)
+  od příštího buildu. Ikona karty Léčení: vlastní z L40S.
 - **R6** Priorita mezi etapami B, C, D, E po dokončení etapy A.
 
 ## 8. Jak pracovat
