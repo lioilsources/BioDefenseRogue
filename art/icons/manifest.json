@@ -648,7 +648,7 @@
         3302,
         3303
       ],
-      "notes": "Zadání 2026-12-21: vlastní ikona karty Léčení místo červené krvinky. Klidný, přátelský motiv (oprava tkáně), čitelný na kartě 48–64 pt, zelený tón ladí s barvou karty. Když krevní destička nedrží (vypadá jako hvězdice nebo pavouk), navrhni jiný subject a zeptej se."
+      "notes": "Zadání 2026-12-21: vlastní ikona karty Léčení místo červené krvinky. Klidný, přátelský motiv (oprava tkáně), čitelný na kartě 48–64 pt, zelený tón ladí s barvou karty. Když krevní destička nedrží (vypadá jako hvězdice nebo pavouk), navrhni jiný subject a zeptej se. L40S 2026-12-21: seedy 3300–3303 (20 kroků, cfg 2,5, 1024², výřez BiRefNet). Všechny 4 varianty mají tvar hvězdice nebo viru: kulaté tělo a 5–7 výrazných výběžků, v 48 px působí spíš jako patogen. Nejklidnější je 3303 (6 krátkých oblých výběžků, rovnoměrně zelená), 3302 má rudohnědý střed. Návrh jiného subjectu je ve zprávě BioDefense, čeká na rozhodnutí."
     }
   ],
   "review_I0": {
