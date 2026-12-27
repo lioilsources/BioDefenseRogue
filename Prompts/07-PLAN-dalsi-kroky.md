@@ -189,6 +189,8 @@ nezačínej bez zadání od vlastníka. Každý nový pojem jde přes `lore.dart
   zelenou „ci“ i pro admina.
 - **R3** ~~Kde bude brána `BOOK_RELEASE`~~ Rozhodnuto 2026-11-22: u odeslání do storů. Ruční
   spuštění Release workflow s volbou `store` pustí před buildem testy knihy s `BOOK_RELEASE=true`.
+  Výjimka 2026-12-27: vlastník chce vydat hned i s knihou bez ověření, verze 1.0 jde se
+  `skip_book_gate`. Ověření garantem a brána platí pro další aktualizace.
 - **R4** Firebase skupina a `prerelease` u tagů bez přípony (2.4).
 - **R5** ~~PR #1 a staré větve~~ Hotovo 2026-11-22: #1 zavřený (revize biologie v #43), větve smazané.
 - **R7** ~~Kategorie ve storech~~ Rozhodnuto 2026-12-21: ImmunoRun nejde do Apple Kids ani do
