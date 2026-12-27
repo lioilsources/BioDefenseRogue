@@ -1,6 +1,6 @@
 ## Co je Lexikon zdraví {#co-je-lexikon}
 
-Lexikon zdraví je kniha uvnitř hry IMMUNORUN. Vysvětluje dětem od 10 do 15 let, co se v těle
+Lexikon zdraví je kniha uvnitř hry IMUNIO. Vysvětluje dětem od 10 do 15 let, co se v těle
 děje, když ho napadne infekce: kdo jsou bílé krvinky, proč máme horečku, jak fungují protilátky
 a očkování. Kniha je dostupná celá od prvního spuštění. Nic se v ní neodemyká hraním a kvízy
 nemají vliv na hru.

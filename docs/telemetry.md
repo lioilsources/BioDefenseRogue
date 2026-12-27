@@ -1,6 +1,6 @@
 # Anonymous gameplay statistics
 
-ImmunoRun sends a small set of anonymous gameplay events through
+Imunio sends a small set of anonymous gameplay events through
 [`ol1n_telemetry`](https://github.com/lioilsources/Ol1nTelemetry) so the
 owner can see what new players do in their first session, how long runs
 last, where players die, which upgrades and rooms they pick, whether they
@@ -136,7 +136,7 @@ Cold start, or a new session after more than 30 minutes in the background.
 | `month_first` | bool | the first `app_open` of this device in the local month (MAU) |
 | `install_week` | int | optional, only with `day_first`; the week of the first launch with measuring (cohort) |
 | `day_index` | int | optional, only with `day_first`; days since that first launch, capped at 400 |
-| `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` (not sent by ImmunoRun yet) |
+| `campaign` | campaign | optional; QR campaign of a new install, `^[a-z0-9-]{1,24}$` (not sent by Imunio yet) |
 
 ### `screen_view`
 
@@ -271,7 +271,7 @@ they finish.*
 
 ### `paywall_view`
 
-Part of the shared LiveOps dictionary. ImmunoRun has no purchases and never
+Part of the shared LiveOps dictionary. Imunio has no purchases and never
 sends it. *Not used.*
 
 | Property | Type | Values |

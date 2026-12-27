@@ -73,7 +73,7 @@ class ImmunoApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title:                      'IMMUNORUN',
+      title:                      'IMUNIO',
       debugShowCheckedModeBanner: false,
       theme:                      ThemeData.dark(),
       localizationsDelegates:     const [

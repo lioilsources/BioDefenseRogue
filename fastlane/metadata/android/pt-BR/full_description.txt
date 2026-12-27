@@ -1,4 +1,4 @@
-Immunorun é um roguelite de ação para jogadores a partir de 10 anos. Você joga como um macrófago, um glóbulo branco que nada pelos tecidos e elimina bactérias antes que elas se multipliquem.
+Imunio é um roguelite de ação para jogadores a partir de 10 anos. Você joga como um macrófago, um glóbulo branco que nada pelos tecidos e elimina bactérias antes que elas se multipliquem.
 
 • Partidas curtas: limpe salas, escolha o caminho e derrote o chefe, o estafilococo dourado.
 • Cartas de melhoria baseadas na biologia real: opsonização, histamina, pirogênio, mitocôndrias e mais.

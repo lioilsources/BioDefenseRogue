@@ -1,6 +1,6 @@
 {
-    "name": "immunorun",
-    "short_name": "immunorun",
+    "name": "Imunio",
+    "short_name": "Imunio",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

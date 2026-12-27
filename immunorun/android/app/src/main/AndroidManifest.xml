@@ -2,7 +2,7 @@
     <!-- Anonymní statistiky hraní (docs/telemetry.md); bez klíče v buildu se nic neposílá. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="immunorun"
+        android:label="Imunio"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -1,4 +1,4 @@
-Immunorun je akční roguelite pro hráče od 10 let. Hraješ za makrofága – bílou krvinku, která pluje tkání a likviduje bakterie dřív, než se namnoží.
+Imunio je akční roguelite pro hráče od 10 let. Hraješ za makrofága – bílou krvinku, která pluje tkání a likviduje bakterie dřív, než se namnoží.
 
 • Krátké runy: projdi místnosti, vyber si cestu a poraz bosse – zlatého stafylokoka.
 • Karty vylepšení podle skutečné biologie: opsonizace, histamin, pyrogen, mitochondrie a další.

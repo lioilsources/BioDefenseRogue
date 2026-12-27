@@ -1,6 +1,6 @@
 # Lexikon zdraví – formát obsahu
 
-Obsah knihy ve hře IMMUNORUN. Úplná pravidla jsou v `Prompts/05-kniha/03-redakcni-standard.md`,
+Obsah knihy ve hře IMUNIO. Úplná pravidla jsou v `Prompts/05-kniha/03-redakcni-standard.md`,
 tady je jen stručný přehled pro autora, který nezná Dart.
 
 ## Soubory

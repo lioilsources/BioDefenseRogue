@@ -1,7 +1,7 @@
 {
   "@@locale": "cs",
   "menuSubtitle": "Imunitní buňka vs. infekce",
-  "@menuSubtitle": {"description": "Podtitul v hlavním menu pod názvem hry IMMUNORUN."},
+  "@menuSubtitle": {"description": "Podtitul v hlavním menu pod názvem hry IMUNIO."},
   "menuMemoryCells": "{name}: {count}  ·  +{hp} max HP",
   "@menuMemoryCells": {
     "description": "Stav mety v menu: název pojmu (Paměťové buňky), počet buněk a bonus k maximálnímu zdraví. HP nechat.",

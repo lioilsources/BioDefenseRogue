@@ -182,7 +182,7 @@ abstract class AppLocalizations {
     Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'),
   ];
 
-  /// Podtitul v hlavním menu pod názvem hry IMMUNORUN.
+  /// Podtitul v hlavním menu pod názvem hry IMUNIO.
   ///
   /// In cs, this message translates to:
   /// **'Imunitní buňka vs. infekce'**

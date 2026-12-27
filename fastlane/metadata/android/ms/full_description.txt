@@ -1,4 +1,4 @@
-Immunorun ialah roguelite aksi untuk pemain berumur 10 tahun ke atas. Anda bermain sebagai makrofaj – sel darah putih yang berenang melalui tisu dan menghapuskan bakteria sebelum ia membiak.
+Imunio ialah roguelite aksi untuk pemain berumur 10 tahun ke atas. Anda bermain sebagai makrofaj – sel darah putih yang berenang melalui tisu dan menghapuskan bakteria sebelum ia membiak.
 
 • Larian pendek: bersihkan bilik, pilih laluan dan kalahkan bos – stafilokokus emas.
 • Kad naik taraf berdasarkan biologi sebenar: opsonisasi, histamin, pirogen, mitokondria dan banyak lagi.

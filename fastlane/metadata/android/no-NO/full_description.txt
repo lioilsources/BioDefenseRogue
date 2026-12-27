@@ -1,4 +1,4 @@
-Immunorun er en action-roguelite for spillere fra 10 år. Du spiller en makrofag – en hvit blodcelle som svømmer gjennom vevet og utsletter bakterier før de formerer seg.
+Imunio er en action-roguelite for spillere fra 10 år. Du spiller en makrofag – en hvit blodcelle som svømmer gjennom vevet og utsletter bakterier før de formerer seg.
 
 • Korte runs: rydd rom, velg vei og beseir bossen – den gylne stafylokokken.
 • Oppgraderingskort basert på ekte biologi: opsonisering, histamin, pyrogen, mitokondrier og mer.

@@ -1,4 +1,4 @@
-Immunorun és un roguelite d'acció per a jugadors a partir de 10 anys. Jugues com un macròfag, un glòbul blanc que neda pels teixits i elimina els bacteris abans que es multipliquin.
+Imunio és un roguelite d'acció per a jugadors a partir de 10 anys. Jugues com un macròfag, un glòbul blanc que neda pels teixits i elimina els bacteris abans que es multipliquin.
 
 • Partides curtes: neteja sales, tria el camí i derrota el cap, l'estafilococ daurat.
 • Cartes de millora basades en la biologia real: opsonització, histamina, pirogen, mitocondris i més.
