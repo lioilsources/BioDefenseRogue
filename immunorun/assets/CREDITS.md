@@ -8,7 +8,9 @@ Formát: název souboru | zdroj | licence | autor
   uvedenými v sekcích níže (ikona aplikace, kniha, ikony buněk a patogenů, FX a pozadí), zvuky procedurálně.
 
 ## Ikona aplikace
-- ios/…/AppIcon.appiconset, android/…/mipmap-*/ic_launcher.png, macos/…/AppIcon.appiconset, web/icons, web/favicon.png
+- ios/…/AppIcon.appiconset, android/…/mipmap-*/ic_launcher.png, android/…/drawable-*/ic_launcher_*.png, web/icons
+  | art/appicon/selected/icon.png (kreslený makrofág se štítem, seed 3400) | Qwen-Image fp8, Apache-2.0 (L40S) | prompt v art/appicon/manifest.json
+- macos/…/AppIcon.appiconset, web/favicon.png (desktop a web se nevydávají)
   | art/drafts/g0 sprite_macrophage_color_s2104 (makrofág ve stylu SEM), ořez na buňku | flux-schnell, Apache-2.0 | vygenerováno, vlastní výběr
 
 ## Audio

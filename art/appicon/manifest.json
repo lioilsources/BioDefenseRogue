@@ -1,0 +1,92 @@
+{
+  "_comment": "Ikona appky (App Store, Google Play, olin.now). Zadání 2026-12-27: sjednotit s ostatními appkami Ol1n – plochá kreslená ilustrace, jeden přátelský motiv s obličejem, jednobarevné teplé pozadí přes celý čtverec, bez textu. Hrdina hry, ne nepřítel. Generuje L40S (Qwen-Image jako art/icons), seed vybírá BioDefense.",
+  "size": [
+    1024,
+    1024
+  ],
+  "negative": "text, letters, logo, watermark, photorealistic, 3d render, microscope photo, scary, angry, teeth, blood, gore, virus spikes, dark background, border, frame, rounded corners mockup",
+  "variants": [
+    {
+      "id": "makrofag-stit",
+      "prompt": "flat vector cartoon app icon, a cute friendly round white blood cell character (macrophage) with big happy eyes and a small confident smile, a few short soft rounded blob arms, one arm holding a small cyan shield, centered and filling most of the frame, thick clean outlines, simple soft shading, solid warm coral orange background filling the whole square, cheerful mobile game icon style",
+      "seeds": [
+        3400,
+        3401,
+        3402,
+        3403
+      ]
+    },
+    {
+      "id": "makrofag-hlad",
+      "prompt": "flat vector cartoon app icon, a cute round white blood cell character (macrophage) with big eyes and a wide open hungry smile about to gobble a tiny golden round bacterium, soft rounded blob shape with short arms, centered and filling most of the frame, thick clean outlines, simple soft shading, solid teal background filling the whole square, cheerful mobile game icon style",
+      "seeds": [
+        3410,
+        3411,
+        3412,
+        3413
+      ]
+    }
+  ],
+  "deliver": "sheets/<id>.jpg (4 varianty, seed pod každou, zmenšenina 64 px se zaoblenými rohy jako na telefonu, JPEG ≤ 400 kB); po výběru selected/icon.png 1024 RGB bez průhlednosti",
+  "selected": {
+    "variant": "makrofag-stit-r3",
+    "seed": 3400,
+    "file": "selected/icon.png",
+    "post": "L40S 2026-12-27: postava (bez Qwenem kresleného rámečku ikony) vyříznuta podle barvy pozadí a vložena na plné pozadí #FF886C, 1024x1024 RGB bez průhlednosti, postava ve středních 74 % (bezpečná zóna Android adaptivní ikony); stín pod nohama vypadl s rámečkem."
+  },
+  "rounds": [
+    {
+      "round": 2,
+      "negative": "text, letters, logo, watermark, photorealistic, 3d render, microscope photo, scary, angry, teeth, blood, gore, virus spikes, dark background, border, frame, rounded corners mockup, app icon mockup, rounded square, rounded corners, inner frame, margin, padding, bumps on body, knobs, antennae, spiky ball, coronavirus",
+      "variants": [
+        {
+          "id": "makrofag-stit-r2",
+          "prompt": "flat vector cartoon illustration, full-bleed square artwork, a cute friendly round white blood cell character (macrophage) with big happy eyes and a small confident smile, smooth perfectly round body with no bumps, no knobs and no spikes on it, two short soft rounded arms, one arm holding a small cyan shield, centered and filling most of the frame, thick clean outlines, simple soft shading, plain solid warm coral orange background reaching all four edges of the image, edge to edge, cheerful cartoon style",
+          "seeds": [
+            3400,
+            3401,
+            3402,
+            3403
+          ]
+        },
+        {
+          "id": "makrofag-hlad-r2",
+          "prompt": "flat vector cartoon illustration, full-bleed square artwork, a cute round white blood cell character (macrophage) with big eyes and a wide open hungry smile about to gobble a tiny smooth golden oval bacterium shaped like a jelly bean, no spikes, soft rounded blob shape with short arms, centered and filling most of the frame, thick clean outlines, simple soft shading, plain solid teal background reaching all four edges of the image, edge to edge, cheerful cartoon style",
+          "seeds": [
+            3410,
+            3411,
+            3412,
+            3413
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "negative": "text, letters, logo, watermark, photorealistic, 3d render, microscope photo, scary, angry, teeth, blood, gore, virus spikes, dark background, border, frame, rounded corners mockup, app icon mockup, rounded square, inner frame, card, margin",
+      "variants": [
+        {
+          "id": "makrofag-stit-r3",
+          "prompt": "flat vector cartoon illustration, a cute friendly white blood cell character (macrophage) shaped like a soft smooth white mochi blob, with big happy eyes and a small confident smile, two short soft rounded arms, one arm holding a small cyan shield, centered and filling most of the frame, thick clean outlines, simple soft shading, the whole picture is one plain warm coral orange color from edge to edge, full-bleed square, cheerful cartoon style",
+          "seeds": [
+            3400,
+            3401,
+            3402,
+            3403
+          ]
+        },
+        {
+          "id": "makrofag-hlad-r3",
+          "prompt": "flat vector cartoon illustration, a cute white blood cell character (macrophage) shaped like a soft smooth white mochi blob, with big eyes and a wide open hungry smile about to gobble a tiny golden jelly bean shaped bacterium, two short soft rounded arms, centered and filling most of the frame, thick clean outlines, simple soft shading, the whole picture is one plain teal color from edge to edge, full-bleed square, cheerful cartoon style",
+          "seeds": [
+            3410,
+            3411,
+            3412,
+            3413
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "L40S 2026-12-27, Qwen-Image fp8 20 kroků cfg 2,5 euler/simple shift 3,1 (graf jako art/icons), 1024 RGB, ~20 s/obr. Kolo 1 (zadání beze změny): styl drží (plochý, přátelský), ale makrofág-štít má kolem těla kulaté výběžky, které působí jako virus; a Qwen kreslí kolem motivu vlastní zaoblený čtverec ikony s okrajem jiné barvy (pozadí nejde přes celý čtverec). Kolo 2: 'app icon' nahrazeno 'illustration, full-bleed', do promptu 'no bumps/no spikes' -> horší, výběžky přibyly (zmínka v pozitivním promptu je přitáhla); rámeček zůstal. Kolo 3: tvar popsán jen pozitivně 'soft smooth white mochi blob', bakterie 'golden jelly bean', pozadí 'one plain color from edge to edge, full-bleed square'; negativ + 'app icon mockup, rounded square, inner frame, card, margin'. Výběžky zmizely, rámeček Qwen kreslí dál u většiny seedů (celoplošně: hlad-r2 3412, hlad-r3 3413). Po výběru seedu L40S dorovná okraj barvou pozadí (ořez na vnitřní čtverec + výplň rohů) do selected/icon.png. Pozn.: varianta hlad má podle zadání teal pozadí, tedy ne teplé."
+}
