@@ -5,6 +5,7 @@
 Flutter/Flame roguelite game (`immunorun`). Immune system defense theme — player controls immune cells fighting pathogens in procedurally generated rooms.
 
 Flutter project lives in `immunorun/` subdirectory.
+Název pro hráče je **Imunio** (dřív ImmunoRun); interně zůstává `immunorun`.
 
 ## Commands
 

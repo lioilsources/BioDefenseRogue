@@ -24,7 +24,7 @@ const kTesterBuild = bool.fromEnvironment('TESTER');
 /// Kdo zabil (`MetaProgress.lastKilledByType`), jak ho hlásí `run_end.cause`.
 const kCauses = {'fever', 'swarmer', 'tank', 'boss'};
 
-/// Jediný slovník měření ImmunoRunu, zrcadlený v `docs/telemetry.md`.
+/// Jediný slovník měření Imuniou, zrcadlený v `docs/telemetry.md`.
 final immunoDictionary = TelemetryDictionary(
   appVersion: kAppVersion,
   languages: {

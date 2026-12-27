@@ -197,6 +197,8 @@ nezačínej bez zadání od vlastníka. Každý nový pojem jde přes `lore.dart
   Google Play Families. Rodičovská brána navíc není potřeba (OQ-29 má dialog), anonymní
   statistiky jsou zapnuté na obou platformách (`TELEMETRY_IOS` i `TELEMETRY_ANDROID` = `true`)
   od příštího buildu. Ikona karty Léčení: vlastní z L40S.
+- **R8** ~~Název~~ Rozhodnuto 2026-12-27: appka se jmenuje **Imunio** (obchody, hra, web), interní
+  `immunorun` zůstává. Nová ikona appky: kreslený makrofág z L40S (`art/appicon/`).
 - **R6** Priorita mezi etapami B, C, D, E po dokončení etapy A.
 
 ## 8. Jak pracovat

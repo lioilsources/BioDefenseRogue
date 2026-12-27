@@ -20,7 +20,7 @@ const kRunCompleted = 'run_completed';
 /// Šťastná chvíle: poražený boss. Po prohře se o hodnocení nežádá.
 const kRunWon = 'run_won';
 
-/// Při startu appky. `kids: false` odpovídá `apps.yaml` (ImmunoRun není
+/// Při startu appky. `kids: false` odpovídá `apps.yaml` (Imunio není
 /// v dětské kategorii, 07-PLAN R7).
 /// [meter] a [platform] mění jen testy.
 Future<void> initLiveOps(

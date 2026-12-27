@@ -1,4 +1,4 @@
-Immunorun je akcijski roguelite za igrače od 10 godina. Igraš kao makrofag – bijela krvna stanica koja pliva tkivom i uništava bakterije prije nego što se razmnože.
+Imunio je akcijski roguelite za igrače od 10 godina. Igraš kao makrofag – bijela krvna stanica koja pliva tkivom i uništava bakterije prije nego što se razmnože.
 
 • Kratki runovi: očisti sobe, odaberi put i pobijedi šefa – zlatnog stafilokoka.
 • Karte nadogradnji prema stvarnoj biologiji: opsonizacija, histamin, pirogen, mitohondriji i još mnogo toga.

@@ -33,7 +33,7 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
           mainAxisSize: MainAxisSize.min,
           children: [
             const Text(
-              'IMMUNORUN',
+              'IMUNIO',
               style: TextStyle(
                 color:      Color(0xFF2ECC71),
                 fontSize:   48,
