@@ -39,6 +39,13 @@ void main() {
 
       Future<void> shot(int n, String scene) async {
         await _wait(tester, 0.8);
+        // Android (obraz plochy) vrací snímek zachycený při minulém volání, tj.
+        // o scénu pozadu. Zahřívací snímek (driver ho neukládá) uvolní frontu,
+        // další snímek je už aktuální.
+        if (Platform.isAndroid) {
+          await binding.takeScreenshot('_warmup');
+          await _wait(tester, 0.8);
+        }
         await binding.takeScreenshot('${code}_${n}_$scene');
       }
 
