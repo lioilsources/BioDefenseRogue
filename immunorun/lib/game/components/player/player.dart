@@ -304,8 +304,11 @@ class Player extends CircleComponent with CollisionCallbacks {
 
   // ─── Damage ──────────────────────────────────────────────────────────────
 
+  /// Jen pro screenshoty obchodů (nastavuje ImmunoGame.debugImmortal).
+  bool debugImmortal = false;
+
   void takeDamage(int amount) {
-    if (isInvulnerable || isDead) return;
+    if (debugImmortal || isInvulnerable || isDead) return;
     _hp = (_hp - amount).clamp(0, maxHp);
     _invulnerableTimer = max(_invulnerableTimer, Balance.hitInvulnerability);
   }
