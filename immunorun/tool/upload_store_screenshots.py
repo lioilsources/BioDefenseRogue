@@ -2,7 +2,9 @@
 """Nahraje screenshoty (a v Play grafiku featureGraphic.png) z fastlane/metadata do App Store Connect a Google Play (nahradí stávající).
 Nic neodesílá ke kontrole.
 
-  python3 tool/upload_store_screenshots.py ios      # env APP_STORE_CONNECT_API_KEY_PATH (fastlane api_key json)
+  python3 tool/upload_store_screenshots.py ios      # klíč přes distctl (repo Distribution vedle tohoto repa,
+                                                    # jinde env DISTRIBUTION_DIR), nebo env
+                                                    # APP_STORE_CONNECT_API_KEY_PATH (fastlane api_key json)
   python3 tool/upload_store_screenshots.py android  # env SUPPLY_JSON_KEY (service account json)
   --dry-run  jen vypíše, co by nahrál
 
@@ -39,11 +41,29 @@ def asc_token():
     return (h + b"." + c + b"." + b(sig)).decode()
 
 
-def asc(path, method="GET", body=None, tok=[]):
-    tok = tok or tok.append(asc_token()) or tok
+def asc_headers():
+    """Hlavička Authorization: z fastlane JSON, jinak přes distctl (podepisuje openssl přímo z .p8)."""
+    if os.environ.get("APP_STORE_CONNECT_API_KEY_PATH"):
+        return {"Authorization": "Bearer " + asc_token()}
+    dist = Path(os.environ.get("DISTRIBUTION_DIR", Path(__file__).resolve().parents[3] / "Distribution"))
+    if not (dist / "dctl").is_dir():
+        raise SystemExit("chybí klíč: nastav APP_STORE_CONNECT_API_KEY_PATH nebo DISTRIBUTION_DIR")
+    sys.path.insert(0, str(dist))
+    from dctl import common  # noqa: E402
+    cwd = os.getcwd()
+    try:
+        os.chdir(dist)
+        _, client = common.asc_client()
+    finally:
+        os.chdir(cwd)
+    return {"Authorization": client.h["Authorization"]}
+
+
+def asc(path, method="GET", body=None, auth=[]):
+    auth = auth or auth.append(asc_headers()) or auth
     url = path if path.startswith("http") else "https://api.appstoreconnect.apple.com" + path
     req = urllib.request.Request(url, json.dumps(body).encode() if body else None,
-                                 {"Authorization": "Bearer " + tok[0], "Content-Type": "application/json"}, method=method)
+                                 {**auth[0], "Content-Type": "application/json"}, method=method)
     try:
         r = urllib.request.urlopen(req).read()
         return json.loads(r) if r else {}
