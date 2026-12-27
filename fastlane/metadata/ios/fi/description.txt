@@ -1,4 +1,4 @@
-Immunorun on toiminnallinen roguelite yli 10-vuotiaille lapsille ja aikuisille. Pelaat makrofagina – valkosoluna, joka ui kudoksissa ja tuhoaa bakteerit ennen kuin ne lisääntyvät.
+Immunorun on toiminnallinen roguelite vähintään 10-vuotiaille pelaajille. Pelaat makrofagina – valkosoluna, joka ui kudoksissa ja tuhoaa bakteerit ennen kuin ne lisääntyvät.
 
 • Lyhyet runit: selvitä huoneet, valitse reitti ja voita pomo – kultainen stafylokokki.
 • Oikeaan biologiaan perustuvat päivityskortit: opsonisaatio, histamiini, pyrogeeni, mitokondriot ja muuta.

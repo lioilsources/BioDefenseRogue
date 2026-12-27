@@ -1,4 +1,4 @@
-Immunorun, 10 yaş üstü çocuklar ve yetişkinler için bir aksiyon roguelite oyunudur. Dokular arasında yüzen ve bakterileri çoğalmadan yok eden bir beyaz kan hücresini, yani makrofajı oynuyorsun.
+Immunorun, 10 yaş ve üzeri oyuncular için bir aksiyon roguelite oyunudur. Dokular arasında yüzen ve bakterileri çoğalmadan yok eden bir beyaz kan hücresini, yani makrofajı oynuyorsun.
 
 • Kısa oyunlar: odaları temizle, yolunu seç ve boss'u, altın stafilokoku yen.
 • Gerçek biyolojiye dayanan geliştirme kartları: opsonizasyon, histamin, pirojen, mitokondri ve daha fazlası.
