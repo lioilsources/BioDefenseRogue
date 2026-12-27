@@ -39,6 +39,8 @@ void main() {
 
       Future<void> shot(int n, String scene) async {
         await _wait(tester, 0.8);
+        expect(game.overlays.isActive('gameOver'), isFalse,
+            reason: 'pod scénou $scene je GAME OVER');
         // Android (obraz plochy) vrací snímek zachycený při minulém volání, tj.
         // o scénu pozadu. Zahřívací snímek (driver ho neukládá) uvolní frontu,
         // další snímek je už aktuální.
@@ -54,6 +56,7 @@ void main() {
       // slyšet a přehrávač by přežil konec testu.
       game.audio.enabled = false;
 
+      game.debugImmortal = true;
       game.startRun();
       await _wait(tester, 4); // první vlna doplave do arény, ale ještě nepadne
       await shot(2, 'arena');

@@ -650,7 +650,7 @@ class ImmunoGame extends FlameGame
   void triggerHitStop() => _hitStopTimer = Balance.hitStopDuration;
 
   void _triggerGameOver() {
-    if (_gameOver) return;
+    if (_gameOver || _debugImmortal) return;
     _gameOver = true;
     final killedBy = _fever.isDead ? 'fever' : _lastDamageSource;
     _finishRun(won: false, killedBy: killedBy);
@@ -780,6 +780,16 @@ class ImmunoGame extends FlameGame
   // ─── Scény pro screenshoty obchodů ────────────────────────────────────────
   // Jen pro integration_test/store_screenshots_test.dart: navodí stav, ke
   // kterému se hráč dostane až po vyčištění místností.
+
+  bool _debugImmortal = false;
+
+  /// Hráč neumírá (poškození ani horečka): focení scén trvá na Androidu déle
+  /// a první vlna by hrdinu mezitím zabila.
+  @visibleForTesting
+  set debugImmortal(bool value) {
+    _debugImmortal        = value;
+    _player.debugImmortal = value;
+  }
 
   /// Nabídka upgradu hned, bez čištění místnosti.
   @visibleForTesting
