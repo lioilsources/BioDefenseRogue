@@ -124,13 +124,13 @@ flutter:
   # see https://flutter.dev/to/font-from-package
 
 # `dart run flutter_launcher_icons` – Android only (iOS icons stay as they are).
-# Adaptive icon (API 26+): layers are on the full 108 dp canvas, the virus inside
-# the 66 dp safe zone, so no inset; background = the art's black.
+# Adaptive icon (API 26+): layers are on the full 108 dp canvas, the macrophage inside
+# the 66 dp safe zone, so no inset; background = the art's coral.
 flutter_launcher_icons:
   android: true
   ios: false
   image_path: assets/icon/icon.png
-  adaptive_icon_background: "#000000"
+  adaptive_icon_background: "#FF886C"
   adaptive_icon_foreground: assets/icon/icon_foreground.png
   adaptive_icon_monochrome: assets/icon/icon_monochrome.png
   adaptive_icon_foreground_inset: 0
