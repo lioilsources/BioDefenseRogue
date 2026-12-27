@@ -10,6 +10,10 @@ on:
         description: 'Build pro odeslání do storů: kniha nesmí mít TODO-FACT (BOOK_RELEASE)'
         type: boolean
         default: false
+      skip_book_gate:
+        description: 'Store build bez kontroly knihy (vlastník 2026-12-27: verze 1.0 s neověřenými tvrzeními)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,7 +40,7 @@ jobs:
 
       # Brána knihy (07-PLAN R3): jen pro build do storů, testovací buildy z tagu ji nemají.
       - name: Book release gate
-        if: inputs.store
+        if: inputs.store && !inputs.skip_book_gate
         working-directory: immunorun
         run: >-
           flutter test --dart-define=BOOK_RELEASE=true

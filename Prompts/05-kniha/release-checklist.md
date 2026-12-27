@@ -9,6 +9,8 @@ Fáze 1 je hotová, až je zaškrtnuto všechno. Stav k 2026-10-16.
   Build do storů jde jen z ručního spuštění Release iOS/Android se zaškrtnutým `store`, které
   tuhle bránu pustí před buildem. Buildy z tagu jsou testovací a bránu nemají, do storů je
   neposílej (ani „povýšením“ buildu z TestFlightu).
+  **Výjimka verze 1.0 (vlastník 2026-12-27):** první vydání jde do storů s neověřenými tvrzeními,
+  spuštění `store` + `skip_book_gate`. Po ověření garantem se volba už nepoužívá.
 - [ ] Kapitola 12 (očkování) schválena jako první (OQ-10, OQ-21).
 - [ ] Rozhodnuto o `lie: large` (`03-mechaniky-z-biologie.md` §3).
 
