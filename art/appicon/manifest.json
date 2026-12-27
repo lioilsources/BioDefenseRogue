@@ -28,7 +28,12 @@
     }
   ],
   "deliver": "sheets/<id>.jpg (4 varianty, seed pod každou, zmenšenina 64 px se zaoblenými rohy jako na telefonu, JPEG ≤ 400 kB); po výběru selected/icon.png 1024 RGB bez průhlednosti",
-  "selected": null,
+  "selected": {
+    "variant": "makrofag-stit-r3",
+    "seed": 3400,
+    "file": "selected/icon.png",
+    "post": "L40S 2026-12-27: postava (bez Qwenem kresleného rámečku ikony) vyříznuta podle barvy pozadí a vložena na plné pozadí #FF886C, 1024x1024 RGB bez průhlednosti, postava ve středních 74 % (bezpečná zóna Android adaptivní ikony); stín pod nohama vypadl s rámečkem."
+  },
   "rounds": [
     {
       "round": 2,
