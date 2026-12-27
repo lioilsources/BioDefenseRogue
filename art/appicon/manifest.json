@@ -1,0 +1,19 @@
+{
+  "_comment": "Ikona appky (App Store, Google Play, olin.now). Zadání 2026-12-27: sjednotit s ostatními appkami Ol1n – plochá kreslená ilustrace, jeden přátelský motiv s obličejem, jednobarevné teplé pozadí přes celý čtverec, bez textu. Hrdina hry, ne nepřítel. Generuje L40S (Qwen-Image jako art/icons), seed vybírá BioDefense.",
+  "size": [1024, 1024],
+  "negative": "text, letters, logo, watermark, photorealistic, 3d render, microscope photo, scary, angry, teeth, blood, gore, virus spikes, dark background, border, frame, rounded corners mockup",
+  "variants": [
+    {
+      "id": "makrofag-stit",
+      "prompt": "flat vector cartoon app icon, a cute friendly round white blood cell character (macrophage) with big happy eyes and a small confident smile, a few short soft rounded blob arms, one arm holding a small cyan shield, centered and filling most of the frame, thick clean outlines, simple soft shading, solid warm coral orange background filling the whole square, cheerful mobile game icon style",
+      "seeds": [3400, 3401, 3402, 3403]
+    },
+    {
+      "id": "makrofag-hlad",
+      "prompt": "flat vector cartoon app icon, a cute round white blood cell character (macrophage) with big eyes and a wide open hungry smile about to gobble a tiny golden round bacterium, soft rounded blob shape with short arms, centered and filling most of the frame, thick clean outlines, simple soft shading, solid teal background filling the whole square, cheerful mobile game icon style",
+      "seeds": [3410, 3411, 3412, 3413]
+    }
+  ],
+  "deliver": "sheets/<id>.jpg (4 varianty, seed pod každou, zmenšenina 64 px se zaoblenými rohy jako na telefonu, JPEG ≤ 400 kB); po výběru selected/icon.png 1024 RGB bez průhlednosti",
+  "selected": null
+}
