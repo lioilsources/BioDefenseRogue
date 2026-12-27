@@ -1,4 +1,4 @@
-Immunorun là trò chơi roguelite hành động dành cho trẻ từ 10 tuổi và người lớn. Bạn vào vai đại thực bào – một tế bào bạch cầu bơi qua các mô và tiêu diệt vi khuẩn trước khi chúng sinh sôi.
+Immunorun là trò chơi roguelite hành động dành cho người chơi từ 10 tuổi. Bạn vào vai đại thực bào – một tế bào bạch cầu bơi qua các mô và tiêu diệt vi khuẩn trước khi chúng sinh sôi.
 
 • Lượt chơi ngắn: dọn sạch phòng, chọn đường và hạ trùm – tụ cầu vàng.
 • Thẻ nâng cấp dựa trên sinh học thật: opsonin hóa, histamin, chất gây sốt, ty thể và nhiều hơn nữa.

@@ -1,4 +1,4 @@
-Az Immunorun akció-roguelite 10 év feletti gyerekeknek és felnőtteknek. Egy makrofágot irányítasz – egy fehérvérsejtet, amely a szövetekben úszik, és elpusztítja a baktériumokat, mielőtt elszaporodnának.
+Az Immunorun akció-roguelite 10 éves kortól ajánlott játékosoknak. Egy makrofágot irányítasz – egy fehérvérsejtet, amely a szövetekben úszik, és elpusztítja a baktériumokat, mielőtt elszaporodnának.
 
 • Rövid futamok: tisztítsd meg a termeket, válassz utat, és győzd le a főellenséget – az arany staphylococcust.
 • Valódi biológián alapuló fejlesztőkártyák: opszonizáció, hisztamin, pirogén, mitokondriumok és még sok más.

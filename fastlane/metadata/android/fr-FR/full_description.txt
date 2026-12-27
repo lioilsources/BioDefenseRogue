@@ -1,4 +1,4 @@
-Immunorun est un roguelite d'action pour les enfants dès 10 ans et les adultes. Tu incarnes un macrophage – un globule blanc qui nage dans les tissus et élimine les bactéries avant qu'elles ne se multiplient.
+Immunorun est un roguelite d'action pour les joueurs dès 10 ans. Tu incarnes un macrophage – un globule blanc qui nage dans les tissus et élimine les bactéries avant qu'elles ne se multiplient.
 
 • Parties courtes : nettoie les salles, choisis ton chemin et bats le boss – le staphylocoque doré.
 • Cartes d'amélioration inspirées de la vraie biologie : opsonisation, histamine, pyrogène, mitochondries et plus encore.
