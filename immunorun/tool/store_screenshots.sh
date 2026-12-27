@@ -85,7 +85,9 @@ android() { # android <kind> <avd> <folder> [wm-size]
     done
   done
   [ -n "$size" ] && "$ADB" shell wm size reset
-  "$ADB" emu kill >/dev/null; sleep 5
+  "$ADB" emu kill >/dev/null
+  # Počkej, až emulátor opravdu zmizí, jinak další zařízení spadne na „běží jiný emulátor“.
+  for _ in $(seq 60); do "$ADB" devices | grep -q emulator- || break; sleep 2; done
 }
 
 tablet_avd() { # Pixel Tablet na výšku (hra je na výšku jako na iPadu)
