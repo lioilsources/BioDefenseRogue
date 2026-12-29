@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Nahraje screenshoty (a v Play grafiku featureGraphic.png) z fastlane/metadata do App Store Connect a Google Play (nahradí stávající).
+"""Nahraje screenshoty (a v Play grafiku featureGraphic.png a ikonu icon.png) z fastlane/metadata do App Store Connect a Google Play (nahradí stávající).
 Nic neodesílá ke kontrole.
 
   python3 tool/upload_store_screenshots.py ios      # klíč přes distctl (repo Distribution vedle tohoto repa,
@@ -156,9 +156,10 @@ def upload_android():
     changed = False
     for d in sorted((META / "android").glob("*/images")):
         lang = d.parent.name
-        for kind in PLAY_TYPES + ["featureGraphic"]:
-            files = ([d / "featureGraphic.png"] if (d / "featureGraphic.png").exists() else []) \
-                if kind == "featureGraphic" else sorted((d / kind).glob("*.png"))
+        for kind in PLAY_TYPES + ["featureGraphic", "icon"]:
+            single = d / f"{kind}.png"  # featureGraphic.png, icon.png (512×512)
+            files = ([single] if single.exists() else []) \
+                if kind in ("featureGraphic", "icon") else sorted((d / kind).glob("*.png"))
             if not files:
                 continue
             if lang not in langs:
