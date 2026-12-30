@@ -130,6 +130,18 @@ class AppLocalizationsPt extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Novas páginas no livro: $name e mais ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Arrasta o dedo para nadar';
+
+  @override
+  String get tutorialDash => 'Desliza depressa para te esquivares';
+
+  @override
+  String get tutorialNova => 'Desenha um círculo para atacar em redor';
+
+  @override
+  String get tutorialGate => 'Tudo limpo! Segue a seta até ao portão';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -257,4 +269,16 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String bookToastMany(String name, int count) {
     return 'Novas páginas no livro: $name e mais ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Arraste o dedo para nadar';
+
+  @override
+  String get tutorialDash => 'Deslize rápido para desviar';
+
+  @override
+  String get tutorialNova => 'Desenhe um círculo para atacar ao redor';
+
+  @override
+  String get tutorialGate => 'Tudo limpo! Siga a seta até o portão';
 }

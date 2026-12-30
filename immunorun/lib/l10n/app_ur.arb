@@ -31,5 +31,9 @@
   "hudWave": "لہر {wave}",
   "hudWaveCleared": "لہر {wave} — صاف!",
   "bookToastOne": "کتاب میں نیا صفحہ: {name}",
-  "bookToastMany": "کتاب میں نئے صفحات: {name} اور دیگر ({count})"
+  "bookToastMany": "کتاب میں نئے صفحات: {name} اور دیگر ({count})",
+  "tutorialMove": "تیرنے کے لیے انگلی گھسیٹیں",
+  "tutorialDash": "بچنے کے لیے تیزی سے سوائپ کریں",
+  "tutorialNova": "چاروں طرف حملے کے لیے دائرہ بنائیں",
+  "tutorialGate": "سب صاف! تیر کے پیچھے دروازے تک جائیں"
 }

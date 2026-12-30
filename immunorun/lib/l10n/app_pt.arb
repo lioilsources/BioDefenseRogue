@@ -31,5 +31,9 @@
   "hudWave": "VAGA {wave}",
   "hudWaveCleared": "VAGA {wave} — LIMPA!",
   "bookToastOne": "Nova página no livro: {name}",
-  "bookToastMany": "Novas páginas no livro: {name} e mais ({count})"
+  "bookToastMany": "Novas páginas no livro: {name} e mais ({count})",
+  "tutorialMove": "Arrasta o dedo para nadar",
+  "tutorialDash": "Desliza depressa para te esquivares",
+  "tutorialNova": "Desenha um círculo para atacar em redor",
+  "tutorialGate": "Tudo limpo! Segue a seta até ao portão"
 }

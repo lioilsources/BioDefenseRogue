@@ -128,4 +128,16 @@ class AppLocalizationsGu extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'પુસ્તકમાં નવાં પાનાં: $name અને વધુ ($count)';
   }
+
+  @override
+  String get tutorialMove => 'તરવા માટે આંગળી ખેંચો';
+
+  @override
+  String get tutorialDash => 'ઝડપથી ખસવા ઝટકો આપો';
+
+  @override
+  String get tutorialNova => 'ચારે બાજુ હુમલો કરવા વર્તુળ દોરો';
+
+  @override
+  String get tutorialGate => 'બધું સાફ! તીરને અનુસરી દરવાજે જાઓ';
 }

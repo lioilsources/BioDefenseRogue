@@ -31,5 +31,9 @@
   "hudWave": "ঢেউ {wave}",
   "hudWaveCleared": "ঢেউ {wave} — পরিষ্কার!",
   "bookToastOne": "বইয়ে নতুন পাতা: {name}",
-  "bookToastMany": "বইয়ে নতুন পাতা: {name} ও আরও ({count})"
+  "bookToastMany": "বইয়ে নতুন পাতা: {name} ও আরও ({count})",
+  "tutorialMove": "সাঁতার কাটতে আঙুল টানুন",
+  "tutorialDash": "দ্রুত সরতে ঝটকা দিন",
+  "tutorialNova": "চারদিকে আঘাত করতে বৃত্ত আঁকুন",
+  "tutorialGate": "সব পরিষ্কার! তীর ধরে ফটকে যান"
 }

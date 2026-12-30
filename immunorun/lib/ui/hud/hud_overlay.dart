@@ -1,13 +1,16 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../config/balance.dart';
 import '../../domain/lore.dart';
 import '../../game/systems/fever_controller.dart';
+import '../../game/systems/tutorial_controller.dart';
 import '../../game/systems/wave_controller.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/lore_l10n.dart';
 import 'thermometer.dart';
+import 'tutorial_hint.dart';
 
 class FeverNotifier extends Notifier<FeverSnapshot> {
   @override
@@ -54,10 +57,20 @@ class AtpNotifier extends Notifier<double> {
 
 final atpProvider = NotifierProvider<AtpNotifier, double>(AtpNotifier.new);
 
+/// Krok návodu, který se má ukázat; null = nic.
+class TutorialNotifier extends Notifier<TutorialStep?> {
+  @override
+  TutorialStep? build() => null;
+  void set(TutorialStep? s) => state = s;
+}
+
+final tutorialProvider =
+    NotifierProvider<TutorialNotifier, TutorialStep?>(TutorialNotifier.new);
+
 class HudOverlay extends ConsumerWidget {
   const HudOverlay({super.key, this.onPause, this.onFeverInfo});
 
-  /// Callback pauzy (tlačítko ⏸ vpravo nahoře vedle teploměru).
+  /// Callback pauzy (tlačítko ⏸ vpravo nahoře, vlevo od teploměru).
   final VoidCallback? onPause;
 
   /// Dlouhý stisk teploměru → kapitola o horečce (zóna, ve které jsi).
@@ -69,6 +82,7 @@ class HudOverlay extends ConsumerWidget {
     final hp    = ref.watch(playerHpProvider);
     final wave  = ref.watch(waveProvider);
     final atp   = ref.watch(atpProvider);
+    final hint  = ref.watch(tutorialProvider);
 
     return Stack(
       children: [
@@ -80,32 +94,46 @@ class HudOverlay extends ConsumerWidget {
             children: [
               PositionedDirectional(
                 end: 16,
-                top: 16,
-                child: GestureDetector(
-                  onLongPress: onFeverInfo == null
-                      ? null
-                      : () => onFeverInfo!(fever.zone),
-                  child: Thermometer(snapshot: fever),
+                top: 6,
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (onPause != null)
+                      IconButton(
+                        icon: const Icon(Icons.pause_circle_outline,
+                            color: Colors.white70, size: 30),
+                        onPressed: onPause,
+                      ),
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: GestureDetector(
+                        onLongPress: onFeverInfo == null
+                            ? null
+                            : () => onFeverInfo!(fever.zone),
+                        child: Thermometer(snapshot: fever),
+                      ),
+                    ),
+                  ],
                 ),
               ),
-              if (onPause != null)
-                PositionedDirectional(
-                  end: 52,
-                  top: 12,
-                  child: IconButton(
-                    icon: const Icon(Icons.pause_circle_outline,
-                        color: Colors.white54, size: 30),
-                    onPressed: onPause,
-                  ),
-                ),
               PositionedDirectional(start: 16, top: 16, child: _HpBar(normalized: hp)),
               PositionedDirectional(start: 16, top: 52, child: _AtpBar(normalized: atp)),
-              Positioned(
-                top:   0,
-                left:  0,
-                right: 0,
-                child: Center(child: _WaveIndicator(snapshot: wave)),
-              ),
+              // Pod ukazateli: dlouhý text („VYČIŠTĚNO!“) by se s nimi na
+              // úzkém telefonu překryl. Během gest návodu odpočet stojí.
+              if (hint == null || hint == TutorialStep.gate)
+                Positioned(
+                  top:   84,
+                  left:  48,
+                  right: 48,
+                  child: Center(child: _WaveIndicator(snapshot: wave)),
+                ),
+              if (hint != null)
+                Positioned(
+                  left:   24,
+                  right:  24,
+                  bottom: 72, // nad tečkami dashů
+                  child: Center(child: TutorialHint(step: hint)),
+                ),
             ],
           ),
         ),
@@ -221,6 +249,11 @@ class _AtpBar extends StatelessWidget {
   const _AtpBar({required this.normalized});
   final double normalized;
 
+  static bool get _hasKeyboard =>
+      kIsWeb ||
+      (defaultTargetPlatform != TargetPlatform.iOS &&
+          defaultTargetPlatform != TargetPlatform.android);
+
   @override
   Widget build(BuildContext context) {
     final ready = normalized >= (Balance.atpSpecialCost / Balance.atpMax);
@@ -232,7 +265,10 @@ class _AtpBar extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          '${lore.byId('resource.atp').name}  [E]',
+          // Klávesa jen tam, kde nějaká je.
+          _hasKeyboard
+              ? '${lore.byId('resource.atp').name}  [E]'
+              : lore.byId('resource.atp').name,
           style: TextStyle(
             color:    ready ? const Color(0xFF3498DB) : Colors.white38,
             fontSize: 11,

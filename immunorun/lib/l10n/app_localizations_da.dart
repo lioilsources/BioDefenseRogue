@@ -129,4 +129,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nye sider i bogen: $name og flere ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Træk for at svømme';
+
+  @override
+  String get tutorialDash => 'Svirp for at undvige';
+
+  @override
+  String get tutorialNova => 'Tegn en cirkel for at skyde til alle sider';
+
+  @override
+  String get tutorialGate => 'Ryddet! Følg pilen til porten';
 }

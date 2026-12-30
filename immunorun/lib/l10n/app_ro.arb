@@ -31,5 +31,9 @@
   "hudWave": "VALUL {wave}",
   "hudWaveCleared": "VALUL {wave} — CURĂȚAT!",
   "bookToastOne": "Pagină nouă în carte: {name}",
-  "bookToastMany": "Pagini noi în carte: {name} și altele ({count})"
+  "bookToastMany": "Pagini noi în carte: {name} și altele ({count})",
+  "tutorialMove": "Trage cu degetul ca să înoți",
+  "tutorialDash": "Glisează rapid ca să te ferești",
+  "tutorialNova": "Desenează un cerc ca să lovești în jur",
+  "tutorialGate": "Curat! Urmează săgeata până la poartă"
 }

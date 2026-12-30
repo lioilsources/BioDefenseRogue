@@ -31,5 +31,9 @@
   "hudWave": "GOLF {wave}",
   "hudWaveCleared": "GOLF {wave} — OPGERUIMD!",
   "bookToastOne": "Nieuwe pagina in het boek: {name}",
-  "bookToastMany": "Nieuwe pagina's in het boek: {name} en meer ({count})"
+  "bookToastMany": "Nieuwe pagina's in het boek: {name} en meer ({count})",
+  "tutorialMove": "Sleep om te zwemmen",
+  "tutorialDash": "Veeg snel om te ontwijken",
+  "tutorialNova": "Teken een cirkel om rondom te schieten",
+  "tutorialGate": "Alles schoon! Volg de pijl naar de poort"
 }

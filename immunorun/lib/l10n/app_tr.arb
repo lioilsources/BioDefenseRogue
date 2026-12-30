@@ -31,5 +31,9 @@
   "hudWave": "{wave}. DALGA",
   "hudWaveCleared": "{wave}. DALGA — TEMİZLENDİ!",
   "bookToastOne": "Kitapta yeni sayfa: {name}",
-  "bookToastMany": "Kitapta yeni sayfalar: {name} ve diğerleri ({count})"
+  "bookToastMany": "Kitapta yeni sayfalar: {name} ve diğerleri ({count})",
+  "tutorialMove": "Yüzmek için parmağını sürükle",
+  "tutorialDash": "Kaçmak için hızla kaydır",
+  "tutorialNova": "Her yöne saldırmak için daire çiz",
+  "tutorialGate": "Temizlendi! Oku izleyip kapıya git"
 }

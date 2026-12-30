@@ -128,4 +128,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'किताब में नए पन्ने: $name और अन्य ($count)';
   }
+
+  @override
+  String get tutorialMove => 'तैरने के लिए उंगली खींचें';
+
+  @override
+  String get tutorialDash => 'तेज़ी से बचने के लिए झटके से स्वाइप करें';
+
+  @override
+  String get tutorialNova => 'चारों ओर वार के लिए गोला बनाएँ';
+
+  @override
+  String get tutorialGate => 'सब साफ़! तीर के पीछे द्वार तक जाएँ';
 }

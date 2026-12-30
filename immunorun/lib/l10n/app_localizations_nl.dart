@@ -130,4 +130,16 @@ class AppLocalizationsNl extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nieuwe pagina\'s in het boek: $name en meer ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Sleep om te zwemmen';
+
+  @override
+  String get tutorialDash => 'Veeg snel om te ontwijken';
+
+  @override
+  String get tutorialNova => 'Teken een cirkel om rondom te schieten';
+
+  @override
+  String get tutorialGate => 'Alles schoon! Volg de pijl naar de poort';
 }

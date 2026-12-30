@@ -130,4 +130,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Pagini noi în carte: $name și altele ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Trage cu degetul ca să înoți';
+
+  @override
+  String get tutorialDash => 'Glisează rapid ca să te ferești';
+
+  @override
+  String get tutorialNova => 'Desenează un cerc ca să lovești în jur';
+
+  @override
+  String get tutorialGate => 'Curat! Urmează săgeata până la poartă';
 }

@@ -128,4 +128,16 @@ class AppLocalizationsKo extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return '책에 새 페이지: $name 외 ($count)';
   }
+
+  @override
+  String get tutorialMove => '손가락을 끌어 헤엄치기';
+
+  @override
+  String get tutorialDash => '빠르게 튕겨 피하기';
+
+  @override
+  String get tutorialNova => '원을 그려 사방으로 공격';
+
+  @override
+  String get tutorialGate => '정리 완료! 화살표를 따라 문으로';
 }

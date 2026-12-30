@@ -31,5 +31,9 @@
   "hudWave": "웨이브 {wave}",
   "hudWaveCleared": "웨이브 {wave} — 클리어!",
   "bookToastOne": "책에 새 페이지: {name}",
-  "bookToastMany": "책에 새 페이지: {name} 외 ({count})"
+  "bookToastMany": "책에 새 페이지: {name} 외 ({count})",
+  "tutorialMove": "손가락을 끌어 헤엄치기",
+  "tutorialDash": "빠르게 튕겨 피하기",
+  "tutorialNova": "원을 그려 사방으로 공격",
+  "tutorialGate": "정리 완료! 화살표를 따라 문으로"
 }

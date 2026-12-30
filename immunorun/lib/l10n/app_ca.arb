@@ -31,5 +31,9 @@
   "hudWave": "ONADA {wave}",
   "hudWaveCleared": "ONADA {wave} — NETEJADA!",
   "bookToastOne": "Pàgina nova al llibre: {name}",
-  "bookToastMany": "Pàgines noves al llibre: {name} i més ({count})"
+  "bookToastMany": "Pàgines noves al llibre: {name} i més ({count})",
+  "tutorialMove": "Arrossega el dit per nedar",
+  "tutorialDash": "Llisca ràpid per esquivar",
+  "tutorialNova": "Dibuixa un cercle per disparar a tot arreu",
+  "tutorialGate": "Tot net! Segueix la fletxa fins a la porta"
 }

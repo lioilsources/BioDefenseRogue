@@ -31,5 +31,9 @@
   "hudWave": "ĐỢT {wave}",
   "hudWaveCleared": "ĐỢT {wave} — ĐÃ DỌN SẠCH!",
   "bookToastOne": "Trang mới trong sách: {name}",
-  "bookToastMany": "Trang mới trong sách: {name} và thêm ({count})"
+  "bookToastMany": "Trang mới trong sách: {name} và thêm ({count})",
+  "tutorialMove": "Kéo ngón tay để bơi",
+  "tutorialDash": "Vuốt nhanh để né",
+  "tutorialNova": "Vẽ vòng tròn để bắn ra mọi hướng",
+  "tutorialGate": "Sạch rồi! Theo mũi tên đến cổng"
 }

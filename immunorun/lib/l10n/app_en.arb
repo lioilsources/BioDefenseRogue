@@ -31,5 +31,9 @@
   "hudWave": "WAVE {wave}",
   "hudWaveCleared": "WAVE {wave} — CLEARED!",
   "bookToastOne": "New page in the book: {name}",
-  "bookToastMany": "New pages in the book: {name} and more ({count})"
+  "bookToastMany": "New pages in the book: {name} and more ({count})",
+  "tutorialMove": "Drag to swim",
+  "tutorialDash": "Flick to dash",
+  "tutorialNova": "Draw a circle to blast all around",
+  "tutorialGate": "All clear! Follow the arrow to the gate"
 }

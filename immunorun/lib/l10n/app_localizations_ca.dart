@@ -129,4 +129,16 @@ class AppLocalizationsCa extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Pàgines noves al llibre: $name i més ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Arrossega el dit per nedar';
+
+  @override
+  String get tutorialDash => 'Llisca ràpid per esquivar';
+
+  @override
+  String get tutorialNova => 'Dibuixa un cercle per disparar a tot arreu';
+
+  @override
+  String get tutorialGate => 'Tot net! Segueix la fletxa fins a la porta';
 }

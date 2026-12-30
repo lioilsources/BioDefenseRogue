@@ -31,5 +31,9 @@
   "hudWave": "الموجة {wave}",
   "hudWaveCleared": "الموجة {wave} — تم التطهير!",
   "bookToastOne": "صفحة جديدة في الكتاب: {name}",
-  "bookToastMany": "صفحات جديدة في الكتاب: {name} وغيرها ({count})"
+  "bookToastMany": "صفحات جديدة في الكتاب: {name} وغيرها ({count})",
+  "tutorialMove": "اسحب بإصبعك للسباحة",
+  "tutorialDash": "مرّر بسرعة للاندفاع",
+  "tutorialNova": "ارسم دائرة لإطلاق هجوم في كل الاتجاهات",
+  "tutorialGate": "تم التطهير! اتبع السهم إلى البوابة"
 }

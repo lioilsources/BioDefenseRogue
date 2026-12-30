@@ -130,4 +130,16 @@ class AppLocalizationsHu extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Új oldalak a könyvben: $name és még ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Húzd az ujjad az úszáshoz';
+
+  @override
+  String get tutorialDash => 'Suhints gyorsan a kitéréshez';
+
+  @override
+  String get tutorialNova => 'Rajzolj kört: lövés minden irányba';
+
+  @override
+  String get tutorialGate => 'Tiszta! Kövesd a nyilat a kapuig';
 }

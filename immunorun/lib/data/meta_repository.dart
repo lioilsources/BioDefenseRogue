@@ -19,6 +19,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
   static const _kSeenLore = 'meta.seenLore';
   static const _kLastChap = 'meta.lastChapter';
   static const _kQuizDone = 'meta.quizDone';
+  static const _kTutorial = 'meta.tutorialDone';
 
   @override
   Future<MetaProgress> load() async {
@@ -32,6 +33,9 @@ class SharedPrefsMetaRepository implements MetaRepository {
       seenLore:         {...?prefs.getStringList(_kSeenLore)},
       lastChapter:      prefs.getString(_kLastChap),
       quizDone:         {...?prefs.getStringList(_kQuizDone)},
+      // Kdo hrál před návodem, gesta už zná.
+      tutorialDone:     prefs.getBool(_kTutorial) ??
+          (prefs.getInt(_kRuns) ?? 0) > 0,
     );
   }
 
@@ -44,6 +48,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
     await prefs.setInt(_kFontStep, progress.bookFontStep);
     await prefs.setStringList(_kSeenLore, progress.seenLore.toList()..sort());
     await prefs.setStringList(_kQuizDone, progress.quizDone.toList()..sort());
+    await prefs.setBool(_kTutorial, progress.tutorialDone);
     final last = progress.lastChapter;
     if (last == null) {
       await prefs.remove(_kLastChap);

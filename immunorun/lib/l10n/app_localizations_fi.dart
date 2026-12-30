@@ -129,4 +129,16 @@ class AppLocalizationsFi extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Uusia sivuja kirjassa: $name ja muita ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Ui vetämällä sormea';
+
+  @override
+  String get tutorialDash => 'Väistä pyyhkäisemällä nopeasti';
+
+  @override
+  String get tutorialNova => 'Piirrä ympyrä: isku joka suuntaan';
+
+  @override
+  String get tutorialGate => 'Puhdasta! Seuraa nuolta portille';
 }

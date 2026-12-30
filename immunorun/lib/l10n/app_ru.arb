@@ -31,5 +31,9 @@
   "hudWave": "ВОЛНА {wave}",
   "hudWaveCleared": "ВОЛНА {wave} — ЗАЧИЩЕНО!",
   "bookToastOne": "Новая страница в книге: {name}",
-  "bookToastMany": "Новые страницы в книге: {name} и другие ({count})"
+  "bookToastMany": "Новые страницы в книге: {name} и другие ({count})",
+  "tutorialMove": "Веди пальцем, чтобы плыть",
+  "tutorialDash": "Резко смахни, чтобы увернуться",
+  "tutorialNova": "Нарисуй круг: удар во все стороны",
+  "tutorialGate": "Чисто! Плыви по стрелке к воротам"
 }
