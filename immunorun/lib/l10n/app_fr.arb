@@ -31,5 +31,9 @@
   "hudWave": "VAGUE {wave}",
   "hudWaveCleared": "VAGUE {wave} — NETTOYÉE !",
   "bookToastOne": "Nouvelle page dans le livre : {name}",
-  "bookToastMany": "Nouvelles pages dans le livre : {name} et d'autres ({count})"
+  "bookToastMany": "Nouvelles pages dans le livre : {name} et d'autres ({count})",
+  "tutorialMove": "Fais glisser ton doigt pour nager",
+  "tutorialDash": "Balaie vite pour esquiver",
+  "tutorialNova": "Trace un cercle pour tirer tout autour",
+  "tutorialGate": "Zone nettoyée ! Suis la flèche jusqu’à la porte"
 }

@@ -129,4 +129,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Kitapta yeni sayfalar: $name ve diğerleri ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Yüzmek için parmağını sürükle';
+
+  @override
+  String get tutorialDash => 'Kaçmak için hızla kaydır';
+
+  @override
+  String get tutorialNova => 'Her yöne saldırmak için daire çiz';
+
+  @override
+  String get tutorialGate => 'Temizlendi! Oku izleyip kapıya git';
 }

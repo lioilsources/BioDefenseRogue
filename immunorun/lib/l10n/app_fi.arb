@@ -31,5 +31,9 @@
   "hudWave": "AALTO {wave}",
   "hudWaveCleared": "AALTO {wave} — SELVITETTY!",
   "bookToastOne": "Uusi sivu kirjassa: {name}",
-  "bookToastMany": "Uusia sivuja kirjassa: {name} ja muita ({count})"
+  "bookToastMany": "Uusia sivuja kirjassa: {name} ja muita ({count})",
+  "tutorialMove": "Ui vetämällä sormea",
+  "tutorialDash": "Väistä pyyhkäisemällä nopeasti",
+  "tutorialNova": "Piirrä ympyrä: isku joka suuntaan",
+  "tutorialGate": "Puhdasta! Seuraa nuolta portille"
 }

@@ -7,6 +7,7 @@ import '../../domain/meta_progress.dart';
 import '../../game/immuno_game.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/lore_l10n.dart';
+import 'game_button.dart';
 import 'screen_background.dart';
 
 /// Game over — smrt hráče nebo kritická horečka.
@@ -20,9 +21,9 @@ class GameOverOverlay extends StatelessWidget {
     final l10n  = AppLocalizations.of(context);
     return ScreenBackground(
       asset: ScreenImages.gameOver,
-      child: Center(
+      child: FitColumn(
         child: Container(
-          padding:    const EdgeInsets.symmetric(horizontal: 48, vertical: 36),
+          padding:    const EdgeInsets.symmetric(horizontal: 36, vertical: 32),
           decoration: BoxDecoration(
             color:        Colors.black87,
             borderRadius: BorderRadius.circular(16),
@@ -54,21 +55,20 @@ class GameOverOverlay extends StatelessWidget {
               if (loreForKilledBy(game.meta.lastKilledByType) case final cause?)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 10),
-                  child: _EndButton(
+                  child: GameButton(
                     label:     l10n.gameOverCause,
                     color:     Colors.teal.shade700,
                     onPressed: () => game.openBookAt(cause),
                   ),
                 ),
-              _EndButton(
+              GameButton(
                 label:     l10n.gameOverRetry,
                 color:     Colors.green.shade700,
                 onPressed: game.playAgain,
               ),
               const SizedBox(height: 10),
-              _EndButton(
+              GameButton(
                 label:     l10n.backToMenu,
-                color:     Colors.blueGrey.shade700,
                 onPressed: game.returnToMenu,
               ),
             ],
@@ -91,9 +91,9 @@ class RunWonOverlay extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     return ScreenBackground(
       asset: ScreenImages.runWon,
-      child: Center(
+      child: FitColumn(
         child: Container(
-          padding:    const EdgeInsets.symmetric(horizontal: 48, vertical: 36),
+          padding:    const EdgeInsets.symmetric(horizontal: 36, vertical: 32),
           decoration: BoxDecoration(
             color:        Colors.black87,
             borderRadius: BorderRadius.circular(16),
@@ -119,21 +119,20 @@ class RunWonOverlay extends StatelessWidget {
               const SizedBox(height: 8),
               _MetaSummary(game: game),
               const SizedBox(height: 28),
-              _EndButton(
+              GameButton(
                 label:     '${l10n.menuBook}: ${_memory.name.toUpperCase()}',
                 color:     Colors.teal.shade700,
                 onPressed: () => game.openBookAt(_memory),
               ),
               const SizedBox(height: 10),
-              _EndButton(
+              GameButton(
                 label:     l10n.runWonNewRun,
                 color:     Colors.green.shade700,
                 onPressed: game.playAgain,
               ),
               const SizedBox(height: 10),
-              _EndButton(
+              GameButton(
                 label:     l10n.backToMenu,
-                color:     Colors.blueGrey.shade700,
                 onPressed: game.returnToMenu,
               ),
             ],
@@ -201,36 +200,6 @@ class _MetaSummary extends StatelessWidget {
             ),
           ),
       ],
-    );
-  }
-}
-
-class _EndButton extends StatelessWidget {
-  const _EndButton({
-    required this.label,
-    required this.color,
-    required this.onPressed,
-  });
-
-  final String       label;
-  final Color        color;
-  final VoidCallback onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: 260,
-      child: ElevatedButton(
-        style: ElevatedButton.styleFrom(
-          backgroundColor: color,
-          padding: const EdgeInsets.symmetric(vertical: 12),
-        ),
-        onPressed: onPressed,
-        child: Text(
-          label,
-          style: const TextStyle(fontSize: 16, letterSpacing: 2),
-        ),
-      ),
     );
   }
 }

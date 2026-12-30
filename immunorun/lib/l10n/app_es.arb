@@ -31,5 +31,9 @@
   "hudWave": "OLEADA {wave}",
   "hudWaveCleared": "OLEADA {wave} — ¡DESPEJADA!",
   "bookToastOne": "Nueva página en el libro: {name}",
-  "bookToastMany": "Nuevas páginas en el libro: {name} y más ({count})"
+  "bookToastMany": "Nuevas páginas en el libro: {name} y más ({count})",
+  "tutorialMove": "Arrastra el dedo para nadar",
+  "tutorialDash": "Desliza rápido para esquivar",
+  "tutorialNova": "Dibuja un círculo para disparar a todos lados",
+  "tutorialGate": "¡Despejado! Sigue la flecha hasta la puerta"
 }

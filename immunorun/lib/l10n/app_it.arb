@@ -31,5 +31,9 @@
   "hudWave": "ONDATA {wave}",
   "hudWaveCleared": "ONDATA {wave} — RIPULITA!",
   "bookToastOne": "Nuova pagina nel libro: {name}",
-  "bookToastMany": "Nuove pagine nel libro: {name} e altre ({count})"
+  "bookToastMany": "Nuove pagine nel libro: {name} e altre ({count})",
+  "tutorialMove": "Trascina il dito per nuotare",
+  "tutorialDash": "Scorri veloce per schivare",
+  "tutorialNova": "Disegna un cerchio per colpire tutto intorno",
+  "tutorialGate": "Tutto pulito! Segui la freccia fino alla porta"
 }

@@ -42,7 +42,7 @@
   "@gameOverCause": {"description": "Tlačítko: otevře v knize stránku o tom, co hráče porazilo."},
   "gameOverRetry": "ZKUSIT ZNOVU",
   "@gameOverRetry": {"description": "Tlačítko: hrát znovu."},
-  "runWonTitle": "IMMUNITA DOSAŽENA",
+  "runWonTitle": "IMUNITA DOSAŽENA",
   "@runWonTitle": {"description": "Nadpis po výhře runu (boss poražen)."},
   "runWonSubtitle": "Patogen zničen. Host přežil.",
   "@runWonSubtitle": {"description": "Podtitul po výhře. Host = hostitel, tělo, které imunita chrání."},
@@ -93,5 +93,13 @@
   "@bookToastMany": {
     "description": "Oznámení: víc nových stránek v knize; name je první pojem, count počet dalších.",
     "placeholders": {"name": {"type": "String"}, "count": {"type": "int"}}
-  }
+  },
+  "tutorialMove": "Táhni prstem a plav",
+  "@tutorialMove": {"description": "Návod v první místnosti: pomalé tažení prstem = plavání. Krátce."},
+  "tutorialDash": "Švihni a uhni",
+  "@tutorialDash": {"description": "Návod: rychlé švihnutí prstem = úskok (dash). Krátce."},
+  "tutorialNova": "Nakresli kruh: výboj na všechny strany",
+  "@tutorialNova": {"description": "Návod: kruh prstem = výstřel do všech stran."},
+  "tutorialGate": "Čisto! Plav za šipkou k bráně",
+  "@tutorialGate": {"description": "Návod: místnost je vyčištěná, šipka ukazuje k bráně do další."}
 }

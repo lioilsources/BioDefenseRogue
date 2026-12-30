@@ -133,4 +133,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'صفحات جديدة في الكتاب: $name وغيرها ($count)';
   }
+
+  @override
+  String get tutorialMove => 'اسحب بإصبعك للسباحة';
+
+  @override
+  String get tutorialDash => 'مرّر بسرعة للاندفاع';
+
+  @override
+  String get tutorialNova => 'ارسم دائرة لإطلاق هجوم في كل الاتجاهات';
+
+  @override
+  String get tutorialGate => 'تم التطهير! اتبع السهم إلى البوابة';
 }

@@ -28,8 +28,9 @@ void main() {
     if (Platform.isAndroid) await binding.convertFlutterSurfaceToImage();
 
     for (final code in _locales.split(',')) {
-      // Čistá meta (první spuštění), nic se neuloží do zařízení.
-      SharedPreferences.setMockInitialValues({});
+      // Čistá meta, nic se neuloží do zařízení. Návod hotový: jinak by na
+      // snímku arény byl on a vlna by nezačala.
+      SharedPreferences.setMockInitialValues({'meta.tutorialDone': true});
 
       await tester.pumpWidget(ProviderScope(
         key:   ValueKey(code),

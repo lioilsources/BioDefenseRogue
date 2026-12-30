@@ -1,3 +1,4 @@
+import 'package:cute_kid_fonts/cute_kid_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:ol1n_liveops/ol1n_liveops.dart';
@@ -9,6 +10,7 @@ import '../../l10n/app_localizations.dart';
 import '../../l10n/lore_l10n.dart';
 import '../../liveops/review_prompt.dart';
 import '../meta_providers.dart';
+import 'game_button.dart';
 import 'screen_background.dart';
 
 /// Hlavní menu — overlay, ne route (viz UX doc §12).
@@ -28,23 +30,16 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
     final l10n = AppLocalizations.of(context);
     return ScreenBackground(
       asset: ScreenImages.menu,
-      child: Center(
+      child: FitColumn(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Text(
-              'IMUNIO',
-              style: TextStyle(
-                color:      Color(0xFF2ECC71),
-                fontSize:   48,
-                fontWeight: FontWeight.bold,
-                letterSpacing: 8,
-              ),
-            ),
+            // Stejné písmo jako kniha.
+            const BubbleText('IMUNIO', palette: KidPalette.mint, size: 64),
             const SizedBox(height: 8),
             Text(
               l10n.menuSubtitle,
-              style: const TextStyle(color: Colors.white54, fontSize: 14),
+              style: const TextStyle(color: Colors.white70, fontSize: 15),
             ),
             const SizedBox(height: 16),
             Consumer(
@@ -63,21 +58,21 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
               },
             ),
             const SizedBox(height: 24),
-            _MenuButton(
+            GameButton(
+              fontSize:  20,
               label:     l10n.menuStartRun,
               color:     Colors.green.shade700,
               onPressed: game.startRun,
             ),
             const SizedBox(height: 14),
-            _MenuButton(
+            GameButton(
               label:     l10n.menuBook,
               color:     Colors.teal.shade700,
               onPressed: game.openBook,
             ),
             const SizedBox(height: 14),
-            _MenuButton(
+            GameButton(
               label: game.audio.enabled ? l10n.menuSoundOn : l10n.menuSoundOff,
-              color: Colors.blueGrey.shade700,
               onPressed: () {
                 final on = !game.audio.enabled;
                 if (!on) Telemetry.feature('sound_off');
@@ -88,9 +83,8 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
             // Vypnutí hned smaže frontu.
             if (Telemetry.isConfigured) ...[
               const SizedBox(height: 14),
-              _MenuButton(
+              GameButton(
                 label: Telemetry.isEnabled ? l10n.menuStatsOn : l10n.menuStatsOff,
-                color: Colors.blueGrey.shade800,
                 onPressed: () async {
                   await Telemetry.setEnabled(!Telemetry.isEnabled);
                   if (mounted) setState(() {});
@@ -100,41 +94,13 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
             // Hodnocení: vždy jen stránka hry v obchodě, nikdy nativní dialog.
             if (canRateGame) ...[
               const SizedBox(height: 14),
-              _MenuButton(
+              GameButton(
                 label:     l10n.menuRate,
-                color:     Colors.blueGrey.shade800,
                 onPressed: Ol1nLiveOps.review.openStorePage,
               ),
             ],
           ],
         ),
-      ),
-    );
-  }
-}
-
-class _MenuButton extends StatelessWidget {
-  const _MenuButton({
-    required this.label,
-    required this.color,
-    required this.onPressed,
-  });
-
-  final String       label;
-  final Color        color;
-  final VoidCallback onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    return ElevatedButton(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: color,
-        padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 16),
-      ),
-      onPressed: onPressed,
-      child: Text(
-        label,
-        style: const TextStyle(fontSize: 18, letterSpacing: 2),
       ),
     );
   }

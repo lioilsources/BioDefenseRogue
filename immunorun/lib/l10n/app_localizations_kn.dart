@@ -128,4 +128,16 @@ class AppLocalizationsKn extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'ಪುಸ್ತಕದಲ್ಲಿ ಹೊಸ ಪುಟಗಳು: $name ಮತ್ತು ಇನ್ನಷ್ಟು ($count)';
   }
+
+  @override
+  String get tutorialMove => 'ಈಜಲು ಬೆರಳನ್ನು ಎಳೆಯಿರಿ';
+
+  @override
+  String get tutorialDash => 'ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ವೇಗವಾಗಿ ಸ್ವೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get tutorialNova => 'ಎಲ್ಲ ಕಡೆ ದಾಳಿಗೆ ವೃತ್ತ ಬರೆಯಿರಿ';
+
+  @override
+  String get tutorialGate => 'ಎಲ್ಲವೂ ಸ್ವಚ್ಛ! ಬಾಣವನ್ನು ಅನುಸರಿಸಿ ದ್ವಾರಕ್ಕೆ ಹೋಗಿ';
 }

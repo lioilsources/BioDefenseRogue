@@ -31,5 +31,9 @@
   "hudWave": "ಅಲೆ {wave}",
   "hudWaveCleared": "ಅಲೆ {wave} — ಸ್ವಚ್ಛ!",
   "bookToastOne": "ಪುಸ್ತಕದಲ್ಲಿ ಹೊಸ ಪುಟ: {name}",
-  "bookToastMany": "ಪುಸ್ತಕದಲ್ಲಿ ಹೊಸ ಪುಟಗಳು: {name} ಮತ್ತು ಇನ್ನಷ್ಟು ({count})"
+  "bookToastMany": "ಪುಸ್ತಕದಲ್ಲಿ ಹೊಸ ಪುಟಗಳು: {name} ಮತ್ತು ಇನ್ನಷ್ಟು ({count})",
+  "tutorialMove": "ಈಜಲು ಬೆರಳನ್ನು ಎಳೆಯಿರಿ",
+  "tutorialDash": "ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ವೇಗವಾಗಿ ಸ್ವೈಪ್ ಮಾಡಿ",
+  "tutorialNova": "ಎಲ್ಲ ಕಡೆ ದಾಳಿಗೆ ವೃತ್ತ ಬರೆಯಿರಿ",
+  "tutorialGate": "ಎಲ್ಲವೂ ಸ್ವಚ್ಛ! ಬಾಣವನ್ನು ಅನುಸರಿಸಿ ದ್ವಾರಕ್ಕೆ ಹೋಗಿ"
 }

@@ -31,5 +31,9 @@
   "hudWave": "ХВИЛЯ {wave}",
   "hudWaveCleared": "ХВИЛЯ {wave} — ЗАЧИЩЕНО!",
   "bookToastOne": "Нова сторінка в книзі: {name}",
-  "bookToastMany": "Нові сторінки в книзі: {name} та інші ({count})"
+  "bookToastMany": "Нові сторінки в книзі: {name} та інші ({count})",
+  "tutorialMove": "Веди пальцем, щоб плисти",
+  "tutorialDash": "Різко змахни, щоб ухилитися",
+  "tutorialNova": "Намалюй коло: удар на всі боки",
+  "tutorialGate": "Чисто! Пливи за стрілкою до брами"
 }

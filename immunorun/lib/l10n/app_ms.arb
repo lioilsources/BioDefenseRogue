@@ -31,5 +31,9 @@
   "hudWave": "GELOMBANG {wave}",
   "hudWaveCleared": "GELOMBANG {wave} — DIBERSIHKAN!",
   "bookToastOne": "Halaman baharu dalam buku: {name}",
-  "bookToastMany": "Halaman baharu dalam buku: {name} dan lain-lain ({count})"
+  "bookToastMany": "Halaman baharu dalam buku: {name} dan lain-lain ({count})",
+  "tutorialMove": "Seret untuk berenang",
+  "tutorialDash": "Leret pantas untuk mengelak",
+  "tutorialNova": "Lukis bulatan untuk menyerang semua arah",
+  "tutorialGate": "Bersih! Ikut anak panah ke pintu gerbang"
 }

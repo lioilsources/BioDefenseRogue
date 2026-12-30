@@ -31,5 +31,9 @@
   "hudWave": "BØLGE {wave}",
   "hudWaveCleared": "BØLGE {wave} — RYDDET!",
   "bookToastOne": "Ny side i bogen: {name}",
-  "bookToastMany": "Nye sider i bogen: {name} og flere ({count})"
+  "bookToastMany": "Nye sider i bogen: {name} og flere ({count})",
+  "tutorialMove": "Træk for at svømme",
+  "tutorialDash": "Svirp for at undvige",
+  "tutorialNova": "Tegn en cirkel for at skyde til alle sider",
+  "tutorialGate": "Ryddet! Følg pilen til porten"
 }

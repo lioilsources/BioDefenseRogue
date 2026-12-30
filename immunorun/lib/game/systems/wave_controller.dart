@@ -48,6 +48,9 @@ class WaveController extends Component {
   int       _difficulty = 0; // číslo místnosti pro škálování obtížnosti
   final     _rng        = Random();
 
+  /// Návod drží odpočet první vlny, dokud hráč zkouší gesta.
+  bool hold = false;
+
   int       get wave  => _wave;
   WavePhase get phase => _phase;
 
@@ -84,6 +87,7 @@ class WaveController extends Component {
   void update(double dt) {
     switch (_phase) {
       case WavePhase.countdown:
+        if (hold) return;
         _timer -= dt;
         if (_timer <= 0) _startWave();
 

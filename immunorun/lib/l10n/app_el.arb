@@ -31,5 +31,9 @@
   "hudWave": "ΚΥΜΑ {wave}",
   "hudWaveCleared": "ΚΥΜΑ {wave} — ΚΑΘΑΡΙΣΕ!",
   "bookToastOne": "Νέα σελίδα στο βιβλίο: {name}",
-  "bookToastMany": "Νέες σελίδες στο βιβλίο: {name} και άλλες ({count})"
+  "bookToastMany": "Νέες σελίδες στο βιβλίο: {name} και άλλες ({count})",
+  "tutorialMove": "Σύρε το δάχτυλο για να κολυμπήσεις",
+  "tutorialDash": "Σύρε γρήγορα για να ξεφύγεις",
+  "tutorialNova": "Σχεδίασε κύκλο για βολή προς όλες τις πλευρές",
+  "tutorialGate": "Καθαρά! Ακολούθησε το βέλος ως την πύλη"
 }

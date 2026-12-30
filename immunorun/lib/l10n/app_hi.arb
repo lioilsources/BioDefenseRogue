@@ -31,5 +31,9 @@
   "hudWave": "लहर {wave}",
   "hudWaveCleared": "लहर {wave} — साफ़!",
   "bookToastOne": "किताब में नया पन्ना: {name}",
-  "bookToastMany": "किताब में नए पन्ने: {name} और अन्य ({count})"
+  "bookToastMany": "किताब में नए पन्ने: {name} और अन्य ({count})",
+  "tutorialMove": "तैरने के लिए उंगली खींचें",
+  "tutorialDash": "तेज़ी से बचने के लिए झटके से स्वाइप करें",
+  "tutorialNova": "चारों ओर वार के लिए गोला बनाएँ",
+  "tutorialGate": "सब साफ़! तीर के पीछे द्वार तक जाएँ"
 }

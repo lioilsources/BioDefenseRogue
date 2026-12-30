@@ -128,4 +128,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Trang mới trong sách: $name và thêm ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Kéo ngón tay để bơi';
+
+  @override
+  String get tutorialDash => 'Vuốt nhanh để né';
+
+  @override
+  String get tutorialNova => 'Vẽ vòng tròn để bắn ra mọi hướng';
+
+  @override
+  String get tutorialGate => 'Sạch rồi! Theo mũi tên đến cổng';
 }

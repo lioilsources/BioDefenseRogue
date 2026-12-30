@@ -128,4 +128,16 @@ class AppLocalizationsId extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Halaman baru di buku: $name dan lainnya ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Seret untuk berenang';
+
+  @override
+  String get tutorialDash => 'Jentik cepat untuk menghindar';
+
+  @override
+  String get tutorialNova => 'Gambar lingkaran untuk menyerang ke segala arah';
+
+  @override
+  String get tutorialGate => 'Bersih! Ikuti panah ke gerbang';
 }

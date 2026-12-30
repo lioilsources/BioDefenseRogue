@@ -31,5 +31,9 @@
   "hudWave": "{wave}. HULLÁM",
   "hudWaveCleared": "{wave}. HULLÁM — MEGTISZTÍTVA!",
   "bookToastOne": "Új oldal a könyvben: {name}",
-  "bookToastMany": "Új oldalak a könyvben: {name} és még ({count})"
+  "bookToastMany": "Új oldalak a könyvben: {name} és még ({count})",
+  "tutorialMove": "Húzd az ujjad az úszáshoz",
+  "tutorialDash": "Suhints gyorsan a kitéréshez",
+  "tutorialNova": "Rajzolj kört: lövés minden irányba",
+  "tutorialGate": "Tiszta! Kövesd a nyilat a kapuig"
 }

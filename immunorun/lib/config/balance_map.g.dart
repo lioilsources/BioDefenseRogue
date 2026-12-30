@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 196 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 202 konstant.
 
 import 'balance.dart';
 
@@ -84,6 +84,12 @@ const Map<String, num> balanceLookup = {
   'waveBaseEnemies': Balance.waveBaseEnemies,
   'waveEnemiesPerWave': Balance.waveEnemiesPerWave,
   'gateSize': Balance.gateSize,
+  'gatePointerDistance': Balance.gatePointerDistance,
+  'gatePointerSize': Balance.gatePointerSize,
+  'gatePointerPulse': Balance.gatePointerPulse,
+  'gatePointerPulseHz': Balance.gatePointerPulseHz,
+  'tutorialMoveSeconds': Balance.tutorialMoveSeconds,
+  'tutorialStepTimeout': Balance.tutorialStepTimeout,
   'bossOrbitRadius': Balance.bossOrbitRadius,
   'bossPhase1OrbitSpeed': Balance.bossPhase1OrbitSpeed,
   'bossPhase1FireRate': Balance.bossPhase1FireRate,

@@ -67,7 +67,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get gameOverRetry => 'ZKUSIT ZNOVU';
 
   @override
-  String get runWonTitle => 'IMMUNITA DOSAŽENA';
+  String get runWonTitle => 'IMUNITA DOSAŽENA';
 
   @override
   String get runWonSubtitle => 'Patogen zničen. Host přežil.';
@@ -130,4 +130,16 @@ class AppLocalizationsCs extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nové stránky v knize: $name a další ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Táhni prstem a plav';
+
+  @override
+  String get tutorialDash => 'Švihni a uhni';
+
+  @override
+  String get tutorialNova => 'Nakresli kruh: výboj na všechny strany';
+
+  @override
+  String get tutorialGate => 'Čisto! Plav za šipkou k bráně';
 }

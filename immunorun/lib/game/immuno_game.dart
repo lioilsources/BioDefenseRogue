@@ -15,7 +15,8 @@ import '../domain/enemy_archetype.dart';
 import '../domain/lore.dart';
 import '../domain/meta_progress.dart';
 import '../domain/upgrade.dart';
-import '../ui/hud/hud_overlay.dart' show feverProvider, playerHpProvider, waveProvider, atpProvider;
+import '../ui/hud/hud_overlay.dart' 
+    show feverProvider, playerHpProvider, waveProvider, atpProvider, tutorialProvider;
 import 'components/enemies/enemy.dart';
 import 'components/enemies/mini_boss.dart';
 import 'components/enemies/swarmer.dart';
@@ -24,6 +25,7 @@ import 'components/fx_sprite.dart';
 import 'components/microscope_overlay.dart';
 import 'components/movement_trail.dart';
 import 'components/pickup.dart';
+import 'components/player/gate_pointer.dart';
 import 'components/player/player.dart';
 import 'components/player/player_controller.dart';
 import 'components/swim_sprite.dart';
@@ -31,10 +33,12 @@ import 'game_observer.dart';
 import 'rooms/room_graph.dart';
 import 'systems/audio_controller.dart';
 import 'systems/fever_controller.dart';
+import 'systems/haptics.dart';
 import 'systems/lore_encounters.dart';
 import 'systems/object_pool.dart';
 import 'systems/swarmer_pool.dart';
 import 'systems/swim_controller.dart';
+import 'systems/tutorial_controller.dart';
 import 'systems/upgrade_controller.dart';
 import 'systems/wave_controller.dart';
 import 'world/arena.dart';
@@ -121,6 +125,11 @@ class ImmunoGame extends FlameGame
 
   // Audio (SFX)
   final AudioController audio = AudioController();
+  final Haptics _haptics = const Haptics();
+
+  /// Návod gest v první místnosti; na klávesnici se neukazuje.
+  late final TutorialController _tutorial =
+      TutorialController(done: !_usesGestures || meta.tutorialDone);
 
   @override
   Color backgroundColor() => const Color(0xFF0D1F0D);
@@ -157,11 +166,24 @@ class ImmunoGame extends FlameGame
     _cam.follow(_player);
     _fever = FeverController();
 
-    _player.onAbilityUsed = _fever.onAbility;
+    _player.onAbilityUsed = () {
+      _fever.onAbility();
+      _haptics.nova();
+      _tutorial.onNova();
+    };
     _player.feverGetter   = () => _fever.snapshot;
     _player.upgrades      = upgrades;
     _player.onFeverRise   = _fever.riseBy;
-    _player.onDash        = () => audio.play(Sfx.dash);
+    _player.onDash        = () {
+      audio.play(Sfx.dash);
+      _haptics.dash();
+      _tutorial.onDash();
+    };
+    await _player.add(GatePointer(
+      playerPosition: () => _player.position,
+      active:         () => _gateOpen,
+      center:         _player.size / 2,
+    ));
 
     _swarmerPool =
         SwarmerPool(onPlayerContact: () => _onEnemyHitPlayerFrom('swarmer'));
@@ -267,7 +289,7 @@ class ImmunoGame extends FlameGame
   void startRun() {
     overlays.remove('mainMenu');
     // Gesta až po inicializaci controlleru (ochrana před LateInitializationError)
-    if (!kIsWeb && !_isDesktop) overlays.add('gesture');
+    if (_usesGestures) overlays.add('gesture');
     overlays.add('hud');
     resumeEngine();
     _runStarted(RunFrom.menu);
@@ -415,6 +437,8 @@ class ImmunoGame extends FlameGame
     return KeyEventResult.ignored;
   }
 
+  static bool get _usesGestures => !kIsWeb && !_isDesktop;
+
   static bool get _isDesktop =>
       defaultTargetPlatform == TargetPlatform.macOS ||
       defaultTargetPlatform == TargetPlatform.windows ||
@@ -461,6 +485,7 @@ class ImmunoGame extends FlameGame
   }
 
   void chooseUpgrade(UpgradeDef def) {
+    _haptics.pick();
     upgrades.acquire(def.id);
     encounters.reportRef(def.id);
     _pendingUpgrades = [];
@@ -471,13 +496,17 @@ class ImmunoGame extends FlameGame
     _notifyScreen();
   }
 
+  /// Místnost je čistá, nic se nevybírá (i upgrade) a hráč může odejít bránou.
+  bool get _gateOpen =>
+      _waves.phase == WavePhase.cleared &&
+      !_transitioning &&
+      _pendingChoices.isEmpty &&
+      !_upgradePending &&
+      !_runWon &&
+      !_gameOver;
+
   void _checkGateEntry() {
-    if (_waves.phase != WavePhase.cleared) return;
-    if (_transitioning) return;
-    if (_pendingChoices.isNotEmpty) return;
-    if (_upgradePending) return; // nejdřív vybrat upgrade
-    if (_runWon || _gameOver) return;
-    if (!_isPlayerAtGate()) return;
+    if (!_gateOpen || !_isPlayerAtGate()) return;
 
     final node = _currentNode!;
     if (node.children.isEmpty) {
@@ -563,6 +592,10 @@ class ImmunoGame extends FlameGame
   void _doRoomReset(RoomNode next) {
     _currentNode = next;
     _roomNumber++;
+    if (_tutorial.onRoomLeft() && !meta.tutorialDone) {
+      meta = meta.copyWith(tutorialDone: true);
+      onMetaChanged?.call(meta);
+    }
 
     _clearRoomEntities();
 
@@ -582,6 +615,7 @@ class ImmunoGame extends FlameGame
         onPlayerContact: () => _onEnemyHitPlayerFrom('boss'),
       )..onPhaseShift = () {
           audio.play(Sfx.bossPhase);
+          _haptics.bossRage();
           encounters.report('enemy.boss.phase2');
         })
         ..position = Vector2(
@@ -597,6 +631,7 @@ class ImmunoGame extends FlameGame
     _fever.onHit();
     triggerHitStop();
     audio.play(Sfx.playerHurt);
+    _haptics.hurt();
   }
 
   /// Zásah hráče se zdrojem — kvůli vakcinaci (meta) víme, kdo zabil.
@@ -652,6 +687,7 @@ class ImmunoGame extends FlameGame
   void _triggerGameOver() {
     if (_gameOver || _debugImmortal) return;
     _gameOver = true;
+    _haptics.runEnd();
     final killedBy = _fever.isDead ? 'fever' : _lastDamageSource;
     _finishRun(won: false, killedBy: killedBy);
     _runEnded(RunEnd.death,
@@ -663,6 +699,7 @@ class ImmunoGame extends FlameGame
   void _triggerRunWon() {
     if (_runWon) return;
     _runWon = true;
+    _haptics.runEnd();
     _finishRun(won: true, killedBy: null);
     _runEnded(RunEnd.won, cellsEarned: lastRunCellsEarned);
     overlays.add('runWon');
@@ -710,6 +747,9 @@ class ImmunoGame extends FlameGame
       return;
     }
 
+    _tutorial.update(dt, moving: _controller.driftDelta.length2 > 0);
+    _waves.hold = _tutorial.holdsWave;
+
     super.update(dt);
 
     // Plavání v roztoku — follow už snapnul viewfinder na hráče,
@@ -747,6 +787,7 @@ class ImmunoGame extends FlameGame
     final snap   = _fever.snapshot;
     final hpNorm = _player.hp / _player.maxHp;
     final waveSn = _waves.snapshot;
+    final hint   = _tutorial.hint(roomCleared: _gateOpen);
 
     _feverOverlay.setFever(snap.normalized);
 
@@ -755,6 +796,7 @@ class ImmunoGame extends FlameGame
       providerContainer.read(playerHpProvider.notifier).set(hpNorm);
       providerContainer.read(waveProvider.notifier).set(waveSn);
       providerContainer.read(atpProvider.notifier).set(_player.atpNorm);
+      providerContainer.read(tutorialProvider.notifier).set(hint);
     });
   }
 

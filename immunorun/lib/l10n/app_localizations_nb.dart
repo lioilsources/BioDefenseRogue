@@ -129,4 +129,16 @@ class AppLocalizationsNb extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nye sider i boka: $name og flere ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Dra for å svømme';
+
+  @override
+  String get tutorialDash => 'Sveip raskt for å unnvike';
+
+  @override
+  String get tutorialNova => 'Tegn en sirkel for å skyte i alle retninger';
+
+  @override
+  String get tutorialGate => 'Ryddet! Følg pilen til porten';
 }

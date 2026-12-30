@@ -31,5 +31,9 @@
   "hudWave": "WELLE {wave}",
   "hudWaveCleared": "WELLE {wave} — GESÄUBERT!",
   "bookToastOne": "Neue Seite im Buch: {name}",
-  "bookToastMany": "Neue Seiten im Buch: {name} und weitere ({count})"
+  "bookToastMany": "Neue Seiten im Buch: {name} und weitere ({count})",
+  "tutorialMove": "Ziehen zum Schwimmen",
+  "tutorialDash": "Schnell wischen zum Ausweichen",
+  "tutorialNova": "Kreis zeichnen: Schuss in alle Richtungen",
+  "tutorialGate": "Alles sauber! Folge dem Pfeil zum Tor"
 }

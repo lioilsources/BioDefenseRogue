@@ -31,5 +31,9 @@
   "hudWave": "VÅG {wave}",
   "hudWaveCleared": "VÅG {wave} — RENSAD!",
   "bookToastOne": "Ny sida i boken: {name}",
-  "bookToastMany": "Nya sidor i boken: {name} med flera ({count})"
+  "bookToastMany": "Nya sidor i boken: {name} med flera ({count})",
+  "tutorialMove": "Dra för att simma",
+  "tutorialDash": "Svep snabbt för att väja",
+  "tutorialNova": "Rita en cirkel för att skjuta åt alla håll",
+  "tutorialGate": "Rensat! Följ pilen till porten"
 }

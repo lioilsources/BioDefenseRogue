@@ -31,5 +31,9 @@
   "hudWave": "ଢେଉ {wave}",
   "hudWaveCleared": "ଢେଉ {wave} — ସଫା!",
   "bookToastOne": "ବହିରେ ନୂଆ ପୃଷ୍ଠା: {name}",
-  "bookToastMany": "ବହିରେ ନୂଆ ପୃଷ୍ଠା: {name} ଓ ଅଧିକ ({count})"
+  "bookToastMany": "ବହିରେ ନୂଆ ପୃଷ୍ଠା: {name} ଓ ଅଧିକ ({count})",
+  "tutorialMove": "ପହଁରିବାକୁ ଆଙ୍ଗୁଠି ଟାଣନ୍ତୁ",
+  "tutorialDash": "ବଞ୍ଚିବାକୁ ଶୀଘ୍ର ସ୍ୱାଇପ୍ କରନ୍ତୁ",
+  "tutorialNova": "ଚାରିଆଡ଼େ ଆକ୍ରମଣ ପାଇଁ ବୃତ୍ତ ଆଙ୍କନ୍ତୁ",
+  "tutorialGate": "ସବୁ ସଫା! ତୀରକୁ ଅନୁସରଣ କରି ଫାଟକକୁ ଯାଆନ୍ତୁ"
 }

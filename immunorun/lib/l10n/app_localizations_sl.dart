@@ -131,4 +131,16 @@ class AppLocalizationsSl extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nove strani v knjigi: $name in druge ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Povleci s prstom za plavanje';
+
+  @override
+  String get tutorialDash => 'Hitro podrsaj za izmik';
+
+  @override
+  String get tutorialNova => 'Nariši krog za udar na vse strani';
+
+  @override
+  String get tutorialGate => 'Čisto! Sledi puščici do vrat';
 }

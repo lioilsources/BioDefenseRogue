@@ -31,5 +31,9 @@
   "hudWave": "גל {wave}",
   "hudWaveCleared": "גל {wave} — נוקה!",
   "bookToastOne": "עמוד חדש בספר: {name}",
-  "bookToastMany": "עמודים חדשים בספר: {name} ועוד ({count})"
+  "bookToastMany": "עמודים חדשים בספר: {name} ועוד ({count})",
+  "tutorialMove": "גררו את האצבע כדי לשחות",
+  "tutorialDash": "החליקו מהר כדי להתחמק",
+  "tutorialNova": "ציירו עיגול לירי לכל הכיוונים",
+  "tutorialGate": "הכול נקי! עקבו אחרי החץ אל השער"
 }

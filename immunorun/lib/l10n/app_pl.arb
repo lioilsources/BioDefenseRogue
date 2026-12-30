@@ -31,5 +31,9 @@
   "hudWave": "FALA {wave}",
   "hudWaveCleared": "FALA {wave} — OCZYSZCZONA!",
   "bookToastOne": "Nowa strona w książce: {name}",
-  "bookToastMany": "Nowe strony w książce: {name} i inne ({count})"
+  "bookToastMany": "Nowe strony w książce: {name} i inne ({count})",
+  "tutorialMove": "Przeciągnij palcem, by płynąć",
+  "tutorialDash": "Machnij szybko, by uniknąć ciosu",
+  "tutorialNova": "Narysuj okrąg: strzał na wszystkie strony",
+  "tutorialGate": "Czysto! Płyń za strzałką do bramy"
 }

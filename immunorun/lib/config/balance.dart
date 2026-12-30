@@ -136,6 +136,17 @@ abstract final class Balance {
   // ── Arena brány ───────────────────────────────────────────────────────────
   static const double gateSize            = 120.0;  // šířka/výška brány
 
+  // Šipka u hráče k nejbližší bráně (po vyčištění místnosti)
+  static const double gatePointerDistance = 78.0;   // px od středu hráče
+  static const double gatePointerSize     = 15.0;   // px
+  static const double gatePointerPulse    = 5.0;    // px, kývání šipky
+  static const double gatePointerPulseHz  = 1.2;    // Hz
+  static const Color  gatePointerColor    = Color(0xFF2ECC71);
+
+  // ── Návod v první místnosti ───────────────────────────────────────────────
+  static const double tutorialMoveSeconds = 0.6;    // s plavání = krok splněn
+  static const double tutorialStepTimeout = 12.0;   // s, pak návod pokračuje sám
+
   // ── Mini-boss ─────────────────────────────────────────────────────────────
   static const double bossOrbitRadius       = 300.0;  // px od středu arény
   static const double bossPhase1OrbitSpeed  = 80.0;   // px/s po obvodu

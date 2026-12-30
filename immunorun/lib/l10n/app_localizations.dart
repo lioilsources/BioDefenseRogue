@@ -293,7 +293,7 @@ abstract class AppLocalizations {
   /// Nadpis po výhře runu (boss poražen).
   ///
   /// In cs, this message translates to:
-  /// **'IMMUNITA DOSAŽENA'**
+  /// **'IMUNITA DOSAŽENA'**
   String get runWonTitle;
 
   /// Podtitul po výhře. Host = hostitel, tělo, které imunita chrání.
@@ -373,6 +373,30 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Nové stránky v knize: {name} a další ({count})'**
   String bookToastMany(String name, int count);
+
+  /// Návod v první místnosti: pomalé tažení prstem = plavání. Krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'Táhni prstem a plav'**
+  String get tutorialMove;
+
+  /// Návod: rychlé švihnutí prstem = úskok (dash). Krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'Švihni a uhni'**
+  String get tutorialDash;
+
+  /// Návod: kruh prstem = výstřel do všech stran.
+  ///
+  /// In cs, this message translates to:
+  /// **'Nakresli kruh: výboj na všechny strany'**
+  String get tutorialNova;
+
+  /// Návod: místnost je vyčištěná, šipka ukazuje k bráně do další.
+  ///
+  /// In cs, this message translates to:
+  /// **'Čisto! Plav za šipkou k bráně'**
+  String get tutorialGate;
 }
 
 class _AppLocalizationsDelegate

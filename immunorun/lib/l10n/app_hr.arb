@@ -31,5 +31,9 @@
   "hudWave": "VAL {wave}",
   "hudWaveCleared": "VAL {wave} — OČIŠĆENO!",
   "bookToastOne": "Nova stranica u knjizi: {name}",
-  "bookToastMany": "Nove stranice u knjizi: {name} i druge ({count})"
+  "bookToastMany": "Nove stranice u knjizi: {name} i druge ({count})",
+  "tutorialMove": "Povuci prstom za plivanje",
+  "tutorialDash": "Brzo zamahni za izmicanje",
+  "tutorialNova": "Nacrtaj krug za udar na sve strane",
+  "tutorialGate": "Čisto! Prati strelicu do vrata"
 }

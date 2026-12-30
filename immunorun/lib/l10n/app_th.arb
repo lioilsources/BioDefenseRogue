@@ -31,5 +31,9 @@
   "hudWave": "ระลอก {wave}",
   "hudWaveCleared": "ระลอก {wave} — เคลียร์แล้ว!",
   "bookToastOne": "หน้าใหม่ในหนังสือ: {name}",
-  "bookToastMany": "หน้าใหม่ในหนังสือ: {name} และอื่นๆ ({count})"
+  "bookToastMany": "หน้าใหม่ในหนังสือ: {name} และอื่นๆ ({count})",
+  "tutorialMove": "ลากนิ้วเพื่อว่ายน้ำ",
+  "tutorialDash": "ปัดเร็ว ๆ เพื่อหลบ",
+  "tutorialNova": "วาดวงกลมเพื่อยิงรอบทิศ",
+  "tutorialGate": "เคลียร์แล้ว! ตามลูกศรไปที่ประตู"
 }

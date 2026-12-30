@@ -131,4 +131,16 @@ class AppLocalizationsUk extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Нові сторінки в книзі: $name та інші ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Веди пальцем, щоб плисти';
+
+  @override
+  String get tutorialDash => 'Різко змахни, щоб ухилитися';
+
+  @override
+  String get tutorialNova => 'Намалюй коло: удар на всі боки';
+
+  @override
+  String get tutorialGate => 'Чисто! Пливи за стрілкою до брами';
 }

@@ -31,5 +31,9 @@
   "hudWave": "ウェーブ{wave}",
   "hudWaveCleared": "ウェーブ{wave} — クリア！",
   "bookToastOne": "本に新しいページ：{name}",
-  "bookToastMany": "本に新しいページ：{name}ほか（{count}）"
+  "bookToastMany": "本に新しいページ：{name}ほか（{count}）",
+  "tutorialMove": "指でなぞって泳ぐ",
+  "tutorialDash": "すばやくはじいて回避",
+  "tutorialNova": "円を描いて全方向に攻撃",
+  "tutorialGate": "クリア！矢印をたどってゲートへ"
 }

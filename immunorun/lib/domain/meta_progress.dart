@@ -17,6 +17,7 @@ class MetaProgress {
     this.seenLore         = const {},
     this.lastChapter,
     this.quizDone         = const {},
+    this.tutorialDone     = false,
   });
 
   final int     memoryCells;
@@ -32,6 +33,8 @@ class MetaProgress {
   final String? lastChapter;
   /// Kapitoly s dokončeným kvízem → razítko „kvíz hotov" (jen kosmetika, ADR 0002).
   final Set<String> quizDone;
+  /// Návod gest v první místnosti už proběhl.
+  final bool    tutorialDone;
 
   static const empty = MetaProgress();
 
@@ -49,6 +52,7 @@ class MetaProgress {
     Set<String>? seenLore,
     String?  lastChapter,
     Set<String>? quizDone,
+    bool?    tutorialDone,
   }) =>
       MetaProgress(
         memoryCells: memoryCells ?? this.memoryCells,
@@ -61,6 +65,7 @@ class MetaProgress {
         seenLore:     seenLore ?? this.seenLore,
         lastChapter:  lastChapter ?? this.lastChapter,
         quizDone:     quizDone ?? this.quizDone,
+        tutorialDone: tutorialDone ?? this.tutorialDone,
       );
 
   Map<String, Object?> toMap() => {
@@ -72,6 +77,7 @@ class MetaProgress {
         'seenLore':         seenLore.toList()..sort(),
         'lastChapter':      lastChapter,
         'quizDone':         quizDone.toList()..sort(),
+        'tutorialDone':     tutorialDone,
       };
 
   factory MetaProgress.fromMap(Map<String, Object?> map) => MetaProgress(
@@ -83,6 +89,9 @@ class MetaProgress {
         seenLore:         {...?(map['seenLore'] as List?)?.cast<String>()},
         lastChapter:      map['lastChapter'] as String?,
         quizDone:         {...?(map['quizDone'] as List?)?.cast<String>()},
+        // Kdo hrál před návodem, gesta už zná.
+        tutorialDone:     (map['tutorialDone'] as bool?) ??
+            ((map['totalRuns'] as int?) ?? 0) > 0,
       );
 }
 

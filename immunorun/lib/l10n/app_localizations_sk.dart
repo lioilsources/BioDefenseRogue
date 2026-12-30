@@ -130,4 +130,16 @@ class AppLocalizationsSk extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nové strany v knihe: $name a ďalšie ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Ťahaj prstom a plávaj';
+
+  @override
+  String get tutorialDash => 'Švihni a uhni';
+
+  @override
+  String get tutorialNova => 'Nakresli kruh: výboj na všetky strany';
+
+  @override
+  String get tutorialGate => 'Čisto! Plávaj za šípkou k bráne';
 }

@@ -31,5 +31,9 @@
   "hudWave": "लाट {wave}",
   "hudWaveCleared": "लाट {wave} — साफ!",
   "bookToastOne": "पुस्तकात नवे पान: {name}",
-  "bookToastMany": "पुस्तकात नवी पाने: {name} आणि इतर ({count})"
+  "bookToastMany": "पुस्तकात नवी पाने: {name} आणि इतर ({count})",
+  "tutorialMove": "पोहण्यासाठी बोट ओढा",
+  "tutorialDash": "चुकवण्यासाठी झटकन स्वाइप करा",
+  "tutorialNova": "सर्व दिशांना हल्ल्यासाठी वर्तुळ काढा",
+  "tutorialGate": "सगळे साफ! बाणाच्या मागे दारापर्यंत जा"
 }

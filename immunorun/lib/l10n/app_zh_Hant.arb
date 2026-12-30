@@ -31,5 +31,9 @@
   "hudWave": "第 {wave} 波",
   "hudWaveCleared": "第 {wave} 波 — 已清除！",
   "bookToastOne": "書中新頁面：{name}",
-  "bookToastMany": "書中新頁面：{name} 等（{count}）"
+  "bookToastMany": "書中新頁面：{name} 等（{count}）",
+  "tutorialMove": "拖曳手指來游動",
+  "tutorialDash": "快速輕掃來閃避",
+  "tutorialNova": "畫圈向四周發射",
+  "tutorialGate": "已清除！跟著箭頭前往大門"
 }

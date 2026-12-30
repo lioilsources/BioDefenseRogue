@@ -31,5 +31,9 @@
   "hudWave": "મોજું {wave}",
   "hudWaveCleared": "મોજું {wave} — સાફ!",
   "bookToastOne": "પુસ્તકમાં નવું પાનું: {name}",
-  "bookToastMany": "પુસ્તકમાં નવાં પાનાં: {name} અને વધુ ({count})"
+  "bookToastMany": "પુસ્તકમાં નવાં પાનાં: {name} અને વધુ ({count})",
+  "tutorialMove": "તરવા માટે આંગળી ખેંચો",
+  "tutorialDash": "ઝડપથી ખસવા ઝટકો આપો",
+  "tutorialNova": "ચારે બાજુ હુમલો કરવા વર્તુળ દોરો",
+  "tutorialGate": "બધું સાફ! તીરને અનુસરી દરવાજે જાઓ"
 }

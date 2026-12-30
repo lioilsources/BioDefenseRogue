@@ -128,6 +128,18 @@ class AppLocalizationsZh extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return '书中新页面：$name 等（$count）';
   }
+
+  @override
+  String get tutorialMove => '拖动手指来游动';
+
+  @override
+  String get tutorialDash => '快速轻扫来闪避';
+
+  @override
+  String get tutorialNova => '画圈向四周发射';
+
+  @override
+  String get tutorialGate => '已清除！跟着箭头前往大门';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -254,4 +266,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String bookToastMany(String name, int count) {
     return '書中新頁面：$name 等（$count）';
   }
+
+  @override
+  String get tutorialMove => '拖曳手指來游動';
+
+  @override
+  String get tutorialDash => '快速輕掃來閃避';
+
+  @override
+  String get tutorialNova => '畫圈向四周發射';
+
+  @override
+  String get tutorialGate => '已清除！跟著箭頭前往大門';
 }

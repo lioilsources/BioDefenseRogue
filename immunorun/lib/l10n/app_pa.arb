@@ -31,5 +31,9 @@
   "hudWave": "ਲਹਿਰ {wave}",
   "hudWaveCleared": "ਲਹਿਰ {wave} — ਸਾਫ਼!",
   "bookToastOne": "ਕਿਤਾਬ ਵਿੱਚ ਨਵਾਂ ਪੰਨਾ: {name}",
-  "bookToastMany": "ਕਿਤਾਬ ਵਿੱਚ ਨਵੇਂ ਪੰਨੇ: {name} ਅਤੇ ਹੋਰ ({count})"
+  "bookToastMany": "ਕਿਤਾਬ ਵਿੱਚ ਨਵੇਂ ਪੰਨੇ: {name} ਅਤੇ ਹੋਰ ({count})",
+  "tutorialMove": "ਤੈਰਨ ਲਈ ਉਂਗਲ ਖਿੱਚੋ",
+  "tutorialDash": "ਬਚਣ ਲਈ ਤੇਜ਼ੀ ਨਾਲ ਸਵਾਈਪ ਕਰੋ",
+  "tutorialNova": "ਚਾਰੇ ਪਾਸੇ ਹਮਲੇ ਲਈ ਚੱਕਰ ਬਣਾਓ",
+  "tutorialGate": "ਸਭ ਸਾਫ਼! ਤੀਰ ਦੇ ਪਿੱਛੇ ਦਰਵਾਜ਼ੇ ਤੱਕ ਜਾਓ"
 }

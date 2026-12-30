@@ -131,4 +131,16 @@ class AppLocalizationsPl extends AppLocalizations {
   String bookToastMany(String name, int count) {
     return 'Nowe strony w książce: $name i inne ($count)';
   }
+
+  @override
+  String get tutorialMove => 'Przeciągnij palcem, by płynąć';
+
+  @override
+  String get tutorialDash => 'Machnij szybko, by uniknąć ciosu';
+
+  @override
+  String get tutorialNova => 'Narysuj okrąg: strzał na wszystkie strony';
+
+  @override
+  String get tutorialGate => 'Czysto! Płyń za strzałką do bramy';
 }
