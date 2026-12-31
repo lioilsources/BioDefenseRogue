@@ -141,4 +141,32 @@ class AppLocalizationsMl extends AppLocalizations {
   @override
   String get tutorialGate =>
       'എല്ലാം വൃത്തിയായി! അമ്പടയാളം പിന്തുടർന്ന് കവാടത്തിലേക്ക്';
+
+  @override
+  String shopBuy(String price) {
+    return '$price-ന് വാങ്ങുക';
+  }
+
+  @override
+  String get shopOnce => 'ഒറ്റത്തവണ വാങ്ങൽ, സബ്‌സ്ക്രിപ്ഷൻ ഇല്ല.';
+
+  @override
+  String get shopRestore => 'വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കുക';
+
+  @override
+  String get shopPassInfo =>
+      'ഒറ്റ വാങ്ങൽ Pass പിന്തുണയ്ക്കുന്ന എല്ലാ Ol1n ആപ്പുകളിലെയും പണമടച്ചുള്ള ഉള്ളടക്കം തുറക്കുന്നു.';
+
+  @override
+  String get shopPending =>
+      'പേയ്‌മെന്റ് അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു. പൂർത്തിയായാൽ ഉള്ളടക്കം തുറക്കും.';
+
+  @override
+  String get shopFailed => 'വാങ്ങൽ പൂർത്തിയായില്ല. വീണ്ടും ശ്രമിക്കുക.';
+
+  @override
+  String get shopNothing => 'പുനഃസ്ഥാപിക്കാൻ വാങ്ങലുകളില്ല.';
+
+  @override
+  String get shopLocked => 'ലോക്ക് ചെയ്തു';
 }

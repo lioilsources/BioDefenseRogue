@@ -142,4 +142,32 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tiszta! Kövesd a nyilat a kapuig';
+
+  @override
+  String shopBuy(String price) {
+    return 'MEGVESZEM: $price';
+  }
+
+  @override
+  String get shopOnce => 'Egyszeri vásárlás, nincs előfizetés.';
+
+  @override
+  String get shopRestore => 'VÁSÁRLÁSOK VISSZAÁLLÍTÁSA';
+
+  @override
+  String get shopPassInfo =>
+      'Egyetlen vásárlás feloldja a fizetős tartalmat minden Ol1n-alkalmazásban, amely támogatja a Passt.';
+
+  @override
+  String get shopPending =>
+      'A fizetés jóváhagyásra vár. A tartalom utána feloldódik.';
+
+  @override
+  String get shopFailed => 'A vásárlás nem sikerült. Próbáld újra.';
+
+  @override
+  String get shopNothing => 'Nincs visszaállítható vásárlás.';
+
+  @override
+  String get shopLocked => 'Zárolva';
 }

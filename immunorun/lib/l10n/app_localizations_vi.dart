@@ -140,4 +140,32 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Sạch rồi! Theo mũi tên đến cổng';
+
+  @override
+  String shopBuy(String price) {
+    return 'MUA VỚI GIÁ $price';
+  }
+
+  @override
+  String get shopOnce => 'Mua một lần, không cần đăng ký.';
+
+  @override
+  String get shopRestore => 'KHÔI PHỤC GIAO DỊCH MUA';
+
+  @override
+  String get shopPassInfo =>
+      'Một lần mua mở khóa nội dung trả phí trong mọi ứng dụng Ol1n có hỗ trợ Pass.';
+
+  @override
+  String get shopPending =>
+      'Khoản thanh toán đang chờ phê duyệt. Nội dung sẽ mở khóa khi hoàn tất.';
+
+  @override
+  String get shopFailed => 'Giao dịch mua không thành công. Hãy thử lại.';
+
+  @override
+  String get shopNothing => 'Không có giao dịch mua nào để khôi phục.';
+
+  @override
+  String get shopLocked => 'Đã khóa';
 }

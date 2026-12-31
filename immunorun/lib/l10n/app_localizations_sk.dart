@@ -142,4 +142,32 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Plávaj za šípkou k bráne';
+
+  @override
+  String shopBuy(String price) {
+    return 'KÚPIŤ ZA $price';
+  }
+
+  @override
+  String get shopOnce => 'Jednorazový nákup, žiadne predplatné.';
+
+  @override
+  String get shopRestore => 'OBNOVIŤ NÁKUPY';
+
+  @override
+  String get shopPassInfo =>
+      'Jeden nákup odomkne platený obsah vo všetkých aplikáciách Ol1n, ktoré Pass podporujú.';
+
+  @override
+  String get shopPending =>
+      'Platba čaká na potvrdenie. Keď prejde, obsah sa odomkne sám.';
+
+  @override
+  String get shopFailed => 'Nákup sa nepodaril. Skús to znova.';
+
+  @override
+  String get shopNothing => 'Žiadny nákup na obnovenie.';
+
+  @override
+  String get shopLocked => 'Zamknuté';
 }

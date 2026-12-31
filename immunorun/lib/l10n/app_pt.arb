@@ -35,5 +35,13 @@
   "tutorialMove": "Arrasta o dedo para nadar",
   "tutorialDash": "Desliza depressa para te esquivares",
   "tutorialNova": "Desenha um círculo para atacar em redor",
-  "tutorialGate": "Tudo limpo! Segue a seta até ao portão"
+  "tutorialGate": "Tudo limpo! Segue a seta até ao portão",
+  "shopBuy": "COMPRAR POR {price}",
+  "shopOnce": "Compra única, sem subscrição.",
+  "shopRestore": "RESTAURAR COMPRAS",
+  "shopPassInfo": "Uma só compra desbloqueia o conteúdo pago em todas as apps Ol1n que suportam o Pass.",
+  "shopPending": "O pagamento aguarda aprovação. O conteúdo será desbloqueado quando for concluído.",
+  "shopFailed": "A compra não foi concluída. Tenta novamente.",
+  "shopNothing": "Não há compras para restaurar.",
+  "shopLocked": "Bloqueado"
 }

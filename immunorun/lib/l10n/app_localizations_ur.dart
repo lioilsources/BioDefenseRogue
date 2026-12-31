@@ -140,4 +140,32 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'سب صاف! تیر کے پیچھے دروازے تک جائیں';
+
+  @override
+  String shopBuy(String price) {
+    return '$price میں خریدیں';
+  }
+
+  @override
+  String get shopOnce => 'ایک بار کی خریداری، کوئی سبسکرپشن نہیں۔';
+
+  @override
+  String get shopRestore => 'خریداریاں بحال کریں';
+
+  @override
+  String get shopPassInfo =>
+      'ایک خریداری سے Pass کو سپورٹ کرنے والی تمام Ol1n ایپس کا بامعاوضہ مواد کھل جاتا ہے۔';
+
+  @override
+  String get shopPending =>
+      'ادائیگی منظوری کی منتظر ہے۔ مکمل ہونے پر مواد کھل جائے گا۔';
+
+  @override
+  String get shopFailed => 'خریداری مکمل نہیں ہوئی۔ دوبارہ کوشش کریں۔';
+
+  @override
+  String get shopNothing => 'بحال کرنے کے لیے کوئی خریداری نہیں۔';
+
+  @override
+  String get shopLocked => 'مقفل';
 }

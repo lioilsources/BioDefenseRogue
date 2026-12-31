@@ -143,4 +143,32 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Чисто! Пливи за стрілкою до брами';
+
+  @override
+  String shopBuy(String price) {
+    return 'КУПИТИ ЗА $price';
+  }
+
+  @override
+  String get shopOnce => 'Одноразова покупка, без підписки.';
+
+  @override
+  String get shopRestore => 'ВІДНОВИТИ ПОКУПКИ';
+
+  @override
+  String get shopPassInfo =>
+      'Одна покупка відкриває платний вміст у всіх застосунках Ol1n, які підтримують Pass.';
+
+  @override
+  String get shopPending =>
+      'Платіж очікує на підтвердження. Після цього вміст відкриється.';
+
+  @override
+  String get shopFailed => 'Покупка не вдалася. Спробуй ще раз.';
+
+  @override
+  String get shopNothing => 'Немає покупок для відновлення.';
+
+  @override
+  String get shopLocked => 'Заблоковано';
 }

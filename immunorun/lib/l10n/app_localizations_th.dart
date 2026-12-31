@@ -140,4 +140,32 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get tutorialGate => 'เคลียร์แล้ว! ตามลูกศรไปที่ประตู';
+
+  @override
+  String shopBuy(String price) {
+    return 'ซื้อในราคา $price';
+  }
+
+  @override
+  String get shopOnce => 'ซื้อครั้งเดียว ไม่มีการสมัครสมาชิก';
+
+  @override
+  String get shopRestore => 'กู้คืนการซื้อ';
+
+  @override
+  String get shopPassInfo =>
+      'ซื้อครั้งเดียว ปลดล็อกเนื้อหาแบบชำระเงินในทุกแอปของ Ol1n ที่รองรับ Pass';
+
+  @override
+  String get shopPending =>
+      'การชำระเงินกำลังรอการอนุมัติ เนื้อหาจะปลดล็อกเมื่อเสร็จสิ้น';
+
+  @override
+  String get shopFailed => 'ซื้อไม่สำเร็จ ลองอีกครั้ง';
+
+  @override
+  String get shopNothing => 'ไม่มีรายการซื้อให้กู้คืน';
+
+  @override
+  String get shopLocked => 'ล็อกอยู่';
 }

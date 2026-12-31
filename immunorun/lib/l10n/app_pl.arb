@@ -35,5 +35,13 @@
   "tutorialMove": "Przeciągnij palcem, by płynąć",
   "tutorialDash": "Machnij szybko, by uniknąć ciosu",
   "tutorialNova": "Narysuj okrąg: strzał na wszystkie strony",
-  "tutorialGate": "Czysto! Płyń za strzałką do bramy"
+  "tutorialGate": "Czysto! Płyń za strzałką do bramy",
+  "shopBuy": "KUP ZA {price}",
+  "shopOnce": "Jednorazowy zakup, bez subskrypcji.",
+  "shopRestore": "PRZYWRÓĆ ZAKUPY",
+  "shopPassInfo": "Jeden zakup odblokowuje płatne treści we wszystkich aplikacjach Ol1n, które obsługują Pass.",
+  "shopPending": "Płatność czeka na zatwierdzenie. Potem zawartość się odblokuje.",
+  "shopFailed": "Zakup się nie udał. Spróbuj ponownie.",
+  "shopNothing": "Brak zakupów do przywrócenia.",
+  "shopLocked": "Zablokowane"
 }

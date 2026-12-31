@@ -35,5 +35,13 @@
   "tutorialMove": "Drag to swim",
   "tutorialDash": "Flick to dash",
   "tutorialNova": "Draw a circle to blast all around",
-  "tutorialGate": "All clear! Follow the arrow to the gate"
+  "tutorialGate": "All clear! Follow the arrow to the gate",
+  "shopBuy": "BUY FOR {price}",
+  "shopOnce": "One-time purchase, no subscription.",
+  "shopRestore": "RESTORE PURCHASES",
+  "shopPassInfo": "One purchase unlocks the paid content in every Ol1n app that supports the Pass.",
+  "shopPending": "The payment is waiting for approval. The content unlocks once it goes through.",
+  "shopFailed": "The purchase didn't go through. Try again.",
+  "shopNothing": "No purchases to restore.",
+  "shopLocked": "Locked"
 }

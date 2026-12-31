@@ -140,4 +140,32 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Bersih! Ikut anak panah ke pintu gerbang';
+
+  @override
+  String shopBuy(String price) {
+    return 'BELI PADA $price';
+  }
+
+  @override
+  String get shopOnce => 'Pembelian sekali sahaja, tiada langganan.';
+
+  @override
+  String get shopRestore => 'PULIHKAN PEMBELIAN';
+
+  @override
+  String get shopPassInfo =>
+      'Satu pembelian membuka kandungan berbayar dalam semua apl Ol1n yang menyokong Pass.';
+
+  @override
+  String get shopPending =>
+      'Pembayaran menunggu kelulusan. Kandungan akan dibuka setelah selesai.';
+
+  @override
+  String get shopFailed => 'Pembelian tidak berjaya. Cuba lagi.';
+
+  @override
+  String get shopNothing => 'Tiada pembelian untuk dipulihkan.';
+
+  @override
+  String get shopLocked => 'Berkunci';
 }

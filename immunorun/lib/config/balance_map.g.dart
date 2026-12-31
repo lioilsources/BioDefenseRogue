@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 250 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 253 konstant.
 
 import 'balance.dart';
 
@@ -193,6 +193,7 @@ const Map<String, num> balanceLookup = {
   'virusSpriteHeight': Balance.virusSpriteHeight,
   'biomeCardIconSize': Balance.biomeCardIconSize,
   'fluBossSpriteHeight': Balance.fluBossSpriteHeight,
+  'fluFirstDrift': Balance.fluFirstDrift,
   'fluDriftInterval': Balance.fluDriftInterval,
   'fluPhase2DriftInterval': Balance.fluPhase2DriftInterval,
   'fluDisguiseDuration': Balance.fluDisguiseDuration,
@@ -200,6 +201,8 @@ const Map<String, num> balanceLookup = {
   'fluDisguiseOpacity': Balance.fluDisguiseOpacity,
   'fluPhase2SpeedMulti': Balance.fluPhase2SpeedMulti,
   'fluDriftRingRadius': Balance.fluDriftRingRadius,
+  'fluShockRadius': Balance.fluShockRadius,
+  'fluShockDamage': Balance.fluShockDamage,
   'fluRingCount': Balance.fluRingCount,
   'fluRingEchoDelay': Balance.fluRingEchoDelay,
   'fluRingSpeed': Balance.fluRingSpeed,

@@ -287,13 +287,16 @@ abstract final class Balance {
 
   // ── Boss: chřipkový virus ─────────────────────────────────────────────────
   static const double fluBossSpriteHeight    = 104.0; // px
-  static const double fluDriftInterval       = 3.5;   // s mezi změnami povrchu
-  static const double fluPhase2DriftInterval = 2.8;   // s
+  static const double fluFirstDrift          = 1.0;   // s po objevení
+  static const double fluDriftInterval       = 3.0;   // s mezi změnami povrchu
+  static const double fluPhase2DriftInterval = 2.4;   // s
   static const double fluDisguiseDuration    = 1.0;   // s po změně skoro nezranitelný
   static const double fluDisguiseDamageMulti = 0.25;
   static const double fluDisguiseOpacity     = 0.55;
-  static const double fluPhase2SpeedMulti    = 1.7;
+  static const double fluPhase2SpeedMulti    = 1.4;
   static const double fluDriftRingRadius     = 120.0; // px, jen vizuál
+  static const double fluShockRadius         = 125.0; // px, výboj na konci změny povrchu
+  static const double fluShockDamage         = 22.0;  // HP; včas ucouvnout nebo uhnout
   static const int    fluRingCount           = 18;    // částic v kruhu
   static const double fluRingEchoDelay       = 0.5;   // s, druhý kruh ve fázi 2 jde do mezer
   static const double fluRingSpeed           = 320.0; // px/s

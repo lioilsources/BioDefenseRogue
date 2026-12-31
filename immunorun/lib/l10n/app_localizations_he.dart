@@ -142,4 +142,31 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get tutorialGate => 'הכול נקי! עקבו אחרי החץ אל השער';
+
+  @override
+  String shopBuy(String price) {
+    return 'קנייה ב-$price';
+  }
+
+  @override
+  String get shopOnce => 'רכישה חד-פעמית, ללא מינוי.';
+
+  @override
+  String get shopRestore => 'שחזור רכישות';
+
+  @override
+  String get shopPassInfo =>
+      'רכישה אחת פותחת את התוכן בתשלום בכל האפליקציות של Ol1n שתומכות ב-Pass.';
+
+  @override
+  String get shopPending => 'התשלום ממתין לאישור. התוכן ייפתח כשהוא יושלם.';
+
+  @override
+  String get shopFailed => 'הרכישה לא הושלמה. נסו שוב.';
+
+  @override
+  String get shopNothing => 'אין רכישות לשחזור.';
+
+  @override
+  String get shopLocked => 'נעול';
 }

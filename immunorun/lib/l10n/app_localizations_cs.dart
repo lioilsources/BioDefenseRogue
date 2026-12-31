@@ -142,4 +142,32 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Plav za šipkou k bráně';
+
+  @override
+  String shopBuy(String price) {
+    return 'KOUPIT ZA $price';
+  }
+
+  @override
+  String get shopOnce => 'Jednorázový nákup, žádné předplatné.';
+
+  @override
+  String get shopRestore => 'OBNOVIT NÁKUPY';
+
+  @override
+  String get shopPassInfo =>
+      'Jeden nákup odemkne placený obsah ve všech aplikacích Ol1n, které Pass podporují.';
+
+  @override
+  String get shopPending =>
+      'Platba čeká na potvrzení. Až projde, obsah se odemkne sám.';
+
+  @override
+  String get shopFailed => 'Nákup se nepovedl. Zkus to znovu.';
+
+  @override
+  String get shopNothing => 'Žádný nákup k obnovení.';
+
+  @override
+  String get shopLocked => 'Zamčeno';
 }

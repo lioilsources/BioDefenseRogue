@@ -35,5 +35,13 @@
   "tutorialMove": "Trage cu degetul ca să înoți",
   "tutorialDash": "Glisează rapid ca să te ferești",
   "tutorialNova": "Desenează un cerc ca să lovești în jur",
-  "tutorialGate": "Curat! Urmează săgeata până la poartă"
+  "tutorialGate": "Curat! Urmează săgeata până la poartă",
+  "shopBuy": "CUMPĂRĂ CU {price}",
+  "shopOnce": "Achiziție unică, fără abonament.",
+  "shopRestore": "RESTABILEȘTE ACHIZIȚIILE",
+  "shopPassInfo": "O singură achiziție deblochează conținutul plătit din toate aplicațiile Ol1n compatibile cu Pass.",
+  "shopPending": "Plata așteaptă aprobarea. Conținutul se va debloca după finalizare.",
+  "shopFailed": "Achiziția nu a reușit. Încearcă din nou.",
+  "shopNothing": "Nu există achiziții de restabilit.",
+  "shopLocked": "Blocat"
 }

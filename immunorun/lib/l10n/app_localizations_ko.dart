@@ -140,4 +140,30 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get tutorialGate => '정리 완료! 화살표를 따라 문으로';
+
+  @override
+  String shopBuy(String price) {
+    return '$price에 구매';
+  }
+
+  @override
+  String get shopOnce => '한 번만 결제하며 구독이 아닙니다.';
+
+  @override
+  String get shopRestore => '구매 복원';
+
+  @override
+  String get shopPassInfo => '한 번 구매하면 Pass를 지원하는 모든 Ol1n 앱의 유료 콘텐츠가 열립니다.';
+
+  @override
+  String get shopPending => '결제 승인을 기다리는 중입니다. 완료되면 콘텐츠가 열립니다.';
+
+  @override
+  String get shopFailed => '구매하지 못했습니다. 다시 시도해 주세요.';
+
+  @override
+  String get shopNothing => '복원할 구매가 없습니다.';
+
+  @override
+  String get shopLocked => '잠김';
 }

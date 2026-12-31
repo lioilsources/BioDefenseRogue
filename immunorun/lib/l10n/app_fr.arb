@@ -35,5 +35,13 @@
   "tutorialMove": "Fais glisser ton doigt pour nager",
   "tutorialDash": "Balaie vite pour esquiver",
   "tutorialNova": "Trace un cercle pour tirer tout autour",
-  "tutorialGate": "Zone nettoyée ! Suis la flèche jusqu’à la porte"
+  "tutorialGate": "Zone nettoyée ! Suis la flèche jusqu’à la porte",
+  "shopBuy": "ACHETER POUR {price}",
+  "shopOnce": "Achat unique, sans abonnement.",
+  "shopRestore": "RESTAURER LES ACHATS",
+  "shopPassInfo": "Un seul achat débloque le contenu payant de toutes les applis Ol1n compatibles avec le Pass.",
+  "shopPending": "Le paiement attend d'être approuvé. Le contenu se débloquera ensuite.",
+  "shopFailed": "L'achat n'a pas abouti. Réessaie.",
+  "shopNothing": "Aucun achat à restaurer.",
+  "shopLocked": "Verrouillé"
 }

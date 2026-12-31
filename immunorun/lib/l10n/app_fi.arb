@@ -35,5 +35,13 @@
   "tutorialMove": "Ui vetämällä sormea",
   "tutorialDash": "Väistä pyyhkäisemällä nopeasti",
   "tutorialNova": "Piirrä ympyrä: isku joka suuntaan",
-  "tutorialGate": "Puhdasta! Seuraa nuolta portille"
+  "tutorialGate": "Puhdasta! Seuraa nuolta portille",
+  "shopBuy": "OSTA HINTAAN {price}",
+  "shopOnce": "Kertaostos, ei tilausta.",
+  "shopRestore": "PALAUTA OSTOT",
+  "shopPassInfo": "Yksi ostos avaa maksullisen sisällön kaikissa Ol1n-sovelluksissa, jotka tukevat Passia.",
+  "shopPending": "Maksu odottaa hyväksyntää. Sisältö avautuu, kun maksu menee läpi.",
+  "shopFailed": "Osto ei onnistunut. Yritä uudelleen.",
+  "shopNothing": "Ei palautettavia ostoja.",
+  "shopLocked": "Lukittu"
 }

@@ -35,5 +35,13 @@
   "tutorialMove": "Dra för att simma",
   "tutorialDash": "Svep snabbt för att väja",
   "tutorialNova": "Rita en cirkel för att skjuta åt alla håll",
-  "tutorialGate": "Rensat! Följ pilen till porten"
+  "tutorialGate": "Rensat! Följ pilen till porten",
+  "shopBuy": "KÖP FÖR {price}",
+  "shopOnce": "Engångsköp, ingen prenumeration.",
+  "shopRestore": "ÅTERSTÄLL KÖP",
+  "shopPassInfo": "Ett köp låser upp betalt innehåll i alla Ol1n-appar som stöder Pass.",
+  "shopPending": "Betalningen väntar på godkännande. Innehållet låses upp när den gått igenom.",
+  "shopFailed": "Köpet gick inte igenom. Försök igen.",
+  "shopNothing": "Inga köp att återställa.",
+  "shopLocked": "Låst"
 }

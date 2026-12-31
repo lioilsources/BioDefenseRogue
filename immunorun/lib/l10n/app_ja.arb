@@ -35,5 +35,13 @@
   "tutorialMove": "指でなぞって泳ぐ",
   "tutorialDash": "すばやくはじいて回避",
   "tutorialNova": "円を描いて全方向に攻撃",
-  "tutorialGate": "クリア！矢印をたどってゲートへ"
+  "tutorialGate": "クリア！矢印をたどってゲートへ",
+  "shopBuy": "{price}で購入",
+  "shopOnce": "買い切りです。定期購入ではありません。",
+  "shopRestore": "購入を復元",
+  "shopPassInfo": "一度の購入で、Pass対応のすべてのOl1nアプリの有料コンテンツが使えます。",
+  "shopPending": "支払いは承認待ちです。完了するとコンテンツが解放されます。",
+  "shopFailed": "購入できませんでした。もう一度お試しください。",
+  "shopNothing": "復元できる購入はありません。",
+  "shopLocked": "ロック中"
 }

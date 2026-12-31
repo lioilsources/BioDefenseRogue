@@ -35,5 +35,13 @@
   "tutorialMove": "拖动手指来游动",
   "tutorialDash": "快速轻扫来闪避",
   "tutorialNova": "画圈向四周发射",
-  "tutorialGate": "已清除！跟着箭头前往大门"
+  "tutorialGate": "已清除！跟着箭头前往大门",
+  "shopBuy": "以 {price} 购买",
+  "shopOnce": "一次性购买，无需订阅。",
+  "shopRestore": "恢复购买",
+  "shopPassInfo": "一次购买即可解锁所有支持 Pass 的 Ol1n 应用中的付费内容。",
+  "shopPending": "付款正在等待批准，完成后内容会自动解锁。",
+  "shopFailed": "购买未成功，请重试。",
+  "shopNothing": "没有可恢复的购买。",
+  "shopLocked": "已锁定"
 }

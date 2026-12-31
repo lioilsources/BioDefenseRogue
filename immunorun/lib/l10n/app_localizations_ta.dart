@@ -141,4 +141,32 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get tutorialGate =>
       'எல்லாம் சுத்தம்! அம்பைப் பின்தொடர்ந்து வாயிலுக்குச் செல்லவும்';
+
+  @override
+  String shopBuy(String price) {
+    return '$price-க்கு வாங்கு';
+  }
+
+  @override
+  String get shopOnce => 'ஒருமுறை வாங்குதல், சந்தா இல்லை.';
+
+  @override
+  String get shopRestore => 'வாங்கியவற்றை மீட்டெடு';
+
+  @override
+  String get shopPassInfo =>
+      'ஒரு முறை வாங்கினால், Pass-ஐ ஆதரிக்கும் எல்லா Ol1n ஆப்ஸிலும் கட்டண உள்ளடக்கம் திறக்கும்.';
+
+  @override
+  String get shopPending =>
+      'கட்டணம் ஒப்புதலுக்காகக் காத்திருக்கிறது. முடிந்ததும் உள்ளடக்கம் திறக்கும்.';
+
+  @override
+  String get shopFailed => 'வாங்க முடியவில்லை. மீண்டும் முயலவும்.';
+
+  @override
+  String get shopNothing => 'மீட்டெடுக்க எதுவும் இல்லை.';
+
+  @override
+  String get shopLocked => 'பூட்டப்பட்டது';
 }

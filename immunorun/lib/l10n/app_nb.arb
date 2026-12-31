@@ -35,5 +35,13 @@
   "tutorialMove": "Dra for å svømme",
   "tutorialDash": "Sveip raskt for å unnvike",
   "tutorialNova": "Tegn en sirkel for å skyte i alle retninger",
-  "tutorialGate": "Ryddet! Følg pilen til porten"
+  "tutorialGate": "Ryddet! Følg pilen til porten",
+  "shopBuy": "KJØP FOR {price}",
+  "shopOnce": "Engangskjøp, ikke abonnement.",
+  "shopRestore": "GJENOPPRETT KJØP",
+  "shopPassInfo": "Ett kjøp låser opp betalt innhold i alle Ol1n-apper som støtter Pass.",
+  "shopPending": "Betalingen venter på godkjenning. Innholdet låses opp når den er fullført.",
+  "shopFailed": "Kjøpet gikk ikke gjennom. Prøv igjen.",
+  "shopNothing": "Ingen kjøp å gjenopprette.",
+  "shopLocked": "Låst"
 }

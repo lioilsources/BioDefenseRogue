@@ -142,4 +142,32 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Alles schoon! Volg de pijl naar de poort';
+
+  @override
+  String shopBuy(String price) {
+    return 'KOOP VOOR $price';
+  }
+
+  @override
+  String get shopOnce => 'Eenmalige aankoop, geen abonnement.';
+
+  @override
+  String get shopRestore => 'AANKOPEN HERSTELLEN';
+
+  @override
+  String get shopPassInfo =>
+      'Eén aankoop ontgrendelt de betaalde inhoud in alle Ol1n-apps die de Pass ondersteunen.';
+
+  @override
+  String get shopPending =>
+      'De betaling wacht op goedkeuring. Daarna wordt de inhoud ontgrendeld.';
+
+  @override
+  String get shopFailed => 'De aankoop is niet gelukt. Probeer het opnieuw.';
+
+  @override
+  String get shopNothing => 'Geen aankopen om te herstellen.';
+
+  @override
+  String get shopLocked => 'Vergrendeld';
 }

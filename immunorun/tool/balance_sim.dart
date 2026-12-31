@@ -21,6 +21,7 @@ import 'package:immunorun/domain/biome.dart';
 import 'package:immunorun/domain/hero.dart';
 import 'package:immunorun/domain/meta_progress.dart';
 import 'package:immunorun/game/components/enemies/enemy.dart';
+import 'package:immunorun/game/components/enemies/flu_boss.dart';
 import 'package:immunorun/game/components/enemies/mini_boss.dart';
 import 'package:immunorun/game/components/player/gate_pointer.dart';
 import 'package:immunorun/game/components/player/player.dart';
@@ -126,6 +127,13 @@ Vector2 _decide(Bot bot, Random rng, Player p, HeroDef hero,
   } else if (hero.flickBack == HeroReturn.net && p.atp >= Balance.netAtpCost &&
       within(Balance.netRadius) >= 3) {
     input.pushAction(const PlayerAction(PlayerActionKind.juke));
+  }
+
+  // Kruh kolem chřipkového bosse hlásí výboj: ven z něj, když si ho všimne.
+  if (near is FluBoss && near.disguised &&
+      dist(near) < Balance.fluShockRadius + Balance.playerRadius + 10 &&
+      rng.nextDouble() < bot.dodge) {
+    return away;
   }
 
   // Odstup: na dostřel, ale mimo dotyk; od velkého podle povahy bota.

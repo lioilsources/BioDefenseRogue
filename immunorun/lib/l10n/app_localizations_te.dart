@@ -141,4 +141,32 @@ class AppLocalizationsTe extends AppLocalizations {
   @override
   String get tutorialGate =>
       'అంతా శుభ్రం! బాణాన్ని అనుసరించి ద్వారానికి వెళ్లండి';
+
+  @override
+  String shopBuy(String price) {
+    return '$priceకు కొనండి';
+  }
+
+  @override
+  String get shopOnce => 'ఒక్కసారి కొనుగోలు, సబ్‌స్క్రిప్షన్ లేదు.';
+
+  @override
+  String get shopRestore => 'కొనుగోళ్లను పునరుద్ధరించండి';
+
+  @override
+  String get shopPassInfo =>
+      'ఒక్క కొనుగోలుతో Passకు సపోర్ట్ చేసే అన్ని Ol1n యాప్‌ల పెయిడ్ కంటెంట్ తెరుచుకుంటుంది.';
+
+  @override
+  String get shopPending =>
+      'చెల్లింపు ఆమోదం కోసం వేచి ఉంది. పూర్తయ్యాక కంటెంట్ తెరుచుకుంటుంది.';
+
+  @override
+  String get shopFailed => 'కొనుగోలు పూర్తి కాలేదు. మళ్లీ ప్రయత్నించండి.';
+
+  @override
+  String get shopNothing => 'పునరుద్ధరించడానికి కొనుగోళ్లు లేవు.';
+
+  @override
+  String get shopLocked => 'లాక్ చేయబడింది';
 }

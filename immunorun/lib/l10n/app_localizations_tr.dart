@@ -141,4 +141,32 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Temizlendi! Oku izleyip kapıya git';
+
+  @override
+  String shopBuy(String price) {
+    return '$price KARŞILIĞINDA AL';
+  }
+
+  @override
+  String get shopOnce => 'Tek seferlik satın alma, abonelik yok.';
+
+  @override
+  String get shopRestore => 'SATIN ALIMLARI GERİ YÜKLE';
+
+  @override
+  String get shopPassInfo =>
+      'Tek bir satın alma, Pass\'i destekleyen tüm Ol1n uygulamalarındaki ücretli içeriği açar.';
+
+  @override
+  String get shopPending =>
+      'Ödeme onay bekliyor. Tamamlanınca içerik açılacak.';
+
+  @override
+  String get shopFailed => 'Satın alma tamamlanamadı. Tekrar dene.';
+
+  @override
+  String get shopNothing => 'Geri yüklenecek satın alma yok.';
+
+  @override
+  String get shopLocked => 'Kilitli';
 }

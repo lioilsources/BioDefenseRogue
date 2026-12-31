@@ -86,8 +86,8 @@ const infectedCellArchetype = EnemyArchetype(
 const fluBossArchetype = EnemyArchetype(
   type:            EnemyType.fluBoss,
   maxHp:           600,
-  speed:           110.0,
-  contactDamage:   15.0,
+  speed:           130.0,
+  contactDamage:   8.0,
   feverRiseOnHit:  0.5,
   radius:          38.0,
   atpDrop:         50.0,

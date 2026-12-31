@@ -35,5 +35,13 @@
   "tutorialMove": "손가락을 끌어 헤엄치기",
   "tutorialDash": "빠르게 튕겨 피하기",
   "tutorialNova": "원을 그려 사방으로 공격",
-  "tutorialGate": "정리 완료! 화살표를 따라 문으로"
+  "tutorialGate": "정리 완료! 화살표를 따라 문으로",
+  "shopBuy": "{price}에 구매",
+  "shopOnce": "한 번만 결제하며 구독이 아닙니다.",
+  "shopRestore": "구매 복원",
+  "shopPassInfo": "한 번 구매하면 Pass를 지원하는 모든 Ol1n 앱의 유료 콘텐츠가 열립니다.",
+  "shopPending": "결제 승인을 기다리는 중입니다. 완료되면 콘텐츠가 열립니다.",
+  "shopFailed": "구매하지 못했습니다. 다시 시도해 주세요.",
+  "shopNothing": "복원할 구매가 없습니다.",
+  "shopLocked": "잠김"
 }

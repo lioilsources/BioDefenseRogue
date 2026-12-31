@@ -140,4 +140,32 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'सगळे साफ! बाणाच्या मागे दारापर्यंत जा';
+
+  @override
+  String shopBuy(String price) {
+    return '$price मध्ये खरेदी करा';
+  }
+
+  @override
+  String get shopOnce => 'एकदाच खरेदी, सदस्यता नाही.';
+
+  @override
+  String get shopRestore => 'खरेदी पुनर्संचयित करा';
+
+  @override
+  String get shopPassInfo =>
+      'एका खरेदीने Pass ला सपोर्ट करणाऱ्या सर्व Ol1n अॅप्समधील सशुल्क सामग्री उघडते.';
+
+  @override
+  String get shopPending =>
+      'पेमेंट मंजुरीची वाट पाहत आहे. पूर्ण झाल्यावर सामग्री उघडेल.';
+
+  @override
+  String get shopFailed => 'खरेदी पूर्ण झाली नाही. पुन्हा प्रयत्न करा.';
+
+  @override
+  String get shopNothing => 'पुनर्संचयित करण्यासाठी खरेदी नाही.';
+
+  @override
+  String get shopLocked => 'लॉक केलेले';
 }

@@ -35,5 +35,13 @@
   "tutorialMove": "Kéo ngón tay để bơi",
   "tutorialDash": "Vuốt nhanh để né",
   "tutorialNova": "Vẽ vòng tròn để bắn ra mọi hướng",
-  "tutorialGate": "Sạch rồi! Theo mũi tên đến cổng"
+  "tutorialGate": "Sạch rồi! Theo mũi tên đến cổng",
+  "shopBuy": "MUA VỚI GIÁ {price}",
+  "shopOnce": "Mua một lần, không cần đăng ký.",
+  "shopRestore": "KHÔI PHỤC GIAO DỊCH MUA",
+  "shopPassInfo": "Một lần mua mở khóa nội dung trả phí trong mọi ứng dụng Ol1n có hỗ trợ Pass.",
+  "shopPending": "Khoản thanh toán đang chờ phê duyệt. Nội dung sẽ mở khóa khi hoàn tất.",
+  "shopFailed": "Giao dịch mua không thành công. Hãy thử lại.",
+  "shopNothing": "Không có giao dịch mua nào để khôi phục.",
+  "shopLocked": "Đã khóa"
 }

@@ -142,4 +142,32 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Curat! Urmează săgeata până la poartă';
+
+  @override
+  String shopBuy(String price) {
+    return 'CUMPĂRĂ CU $price';
+  }
+
+  @override
+  String get shopOnce => 'Achiziție unică, fără abonament.';
+
+  @override
+  String get shopRestore => 'RESTABILEȘTE ACHIZIȚIILE';
+
+  @override
+  String get shopPassInfo =>
+      'O singură achiziție deblochează conținutul plătit din toate aplicațiile Ol1n compatibile cu Pass.';
+
+  @override
+  String get shopPending =>
+      'Plata așteaptă aprobarea. Conținutul se va debloca după finalizare.';
+
+  @override
+  String get shopFailed => 'Achiziția nu a reușit. Încearcă din nou.';
+
+  @override
+  String get shopNothing => 'Nu există achiziții de restabilit.';
+
+  @override
+  String get shopLocked => 'Blocat';
 }

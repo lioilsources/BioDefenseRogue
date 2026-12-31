@@ -35,5 +35,13 @@
   "tutorialMove": "Yüzmek için parmağını sürükle",
   "tutorialDash": "Kaçmak için hızla kaydır",
   "tutorialNova": "Her yöne saldırmak için daire çiz",
-  "tutorialGate": "Temizlendi! Oku izleyip kapıya git"
+  "tutorialGate": "Temizlendi! Oku izleyip kapıya git",
+  "shopBuy": "{price} KARŞILIĞINDA AL",
+  "shopOnce": "Tek seferlik satın alma, abonelik yok.",
+  "shopRestore": "SATIN ALIMLARI GERİ YÜKLE",
+  "shopPassInfo": "Tek bir satın alma, Pass'i destekleyen tüm Ol1n uygulamalarındaki ücretli içeriği açar.",
+  "shopPending": "Ödeme onay bekliyor. Tamamlanınca içerik açılacak.",
+  "shopFailed": "Satın alma tamamlanamadı. Tekrar dene.",
+  "shopNothing": "Geri yüklenecek satın alma yok.",
+  "shopLocked": "Kilitli"
 }

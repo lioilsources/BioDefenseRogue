@@ -35,5 +35,13 @@
   "tutorialMove": "Seret untuk berenang",
   "tutorialDash": "Jentik cepat untuk menghindar",
   "tutorialNova": "Gambar lingkaran untuk menyerang ke segala arah",
-  "tutorialGate": "Bersih! Ikuti panah ke gerbang"
+  "tutorialGate": "Bersih! Ikuti panah ke gerbang",
+  "shopBuy": "BELI SEHARGA {price}",
+  "shopOnce": "Pembelian sekali saja, tanpa langganan.",
+  "shopRestore": "PULIHKAN PEMBELIAN",
+  "shopPassInfo": "Satu pembelian membuka konten berbayar di semua aplikasi Ol1n yang mendukung Pass.",
+  "shopPending": "Pembayaran menunggu persetujuan. Konten akan terbuka setelah selesai.",
+  "shopFailed": "Pembelian gagal. Coba lagi.",
+  "shopNothing": "Tidak ada pembelian untuk dipulihkan.",
+  "shopLocked": "Terkunci"
 }

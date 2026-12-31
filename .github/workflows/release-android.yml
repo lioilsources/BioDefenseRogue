@@ -87,7 +87,7 @@ jobs:
       # samotný secret TELEMETRY_KEY nestačí, bez proměnné je build tichý.
       - name: Build release AAB
         working-directory: immunorun
-        run: flutter build appbundle --release --dart-define=TELEMETRY_KEY=${{ vars.TELEMETRY_ANDROID == 'true' && secrets.TELEMETRY_KEY || '' }} --dart-define=TELEMETRY_HOST=${{ secrets.TELEMETRY_HOST }}
+        run: flutter build appbundle --release --dart-define=TELEMETRY_KEY=${{ vars.TELEMETRY_ANDROID == 'true' && secrets.TELEMETRY_KEY || '' }} --dart-define=TELEMETRY_HOST=${{ secrets.TELEMETRY_HOST }} --dart-define=RC_ANDROID_KEY=${{ secrets.RC_ANDROID_KEY }}
 
       - name: Build release APK
         working-directory: immunorun
