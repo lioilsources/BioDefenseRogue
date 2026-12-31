@@ -35,5 +35,13 @@
   "tutorialMove": "Povleci s prstom za plavanje",
   "tutorialDash": "Hitro podrsaj za izmik",
   "tutorialNova": "Nariši krog za udar na vse strani",
-  "tutorialGate": "Čisto! Sledi puščici do vrat"
+  "tutorialGate": "Čisto! Sledi puščici do vrat",
+  "shopBuy": "KUPI ZA {price}",
+  "shopOnce": "Enkraten nakup, brez naročnine.",
+  "shopRestore": "OBNOVI NAKUPE",
+  "shopPassInfo": "En nakup odklene plačljivo vsebino v vseh aplikacijah Ol1n, ki podpirajo Pass.",
+  "shopPending": "Plačilo čaka na potrditev. Vsebina se bo nato odklenila.",
+  "shopFailed": "Nakup ni uspel. Poskusi znova.",
+  "shopNothing": "Ni nakupov za obnovitev.",
+  "shopLocked": "Zaklenjeno"
 }

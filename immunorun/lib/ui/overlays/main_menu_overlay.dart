@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:cute_kid_fonts/cute_kid_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -9,11 +11,12 @@ import '../../game/immuno_game.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/lore_l10n.dart';
 import '../../liveops/review_prompt.dart';
+import '../../shop/shop.dart';
 import '../meta_providers.dart';
-import '../unlocks.dart';
 import 'biome_picker.dart';
 import 'game_button.dart';
 import 'hero_picker.dart';
+import 'pack_sheet.dart';
 import 'screen_background.dart';
 
 /// Hlavní menu — overlay, ne route (viz UX doc §12).
@@ -27,6 +30,15 @@ class MainMenuOverlay extends StatefulWidget {
 }
 
 class _MainMenuOverlayState extends State<MainMenuOverlay> {
+  @override
+  void initState() {
+    super.initState();
+    // Při startu mohl být telefon offline; za běhu hry se obchod neptá.
+    unawaited(ProviderScope.containerOf(context, listen: false)
+        .read(shopProvider.notifier)
+        .refresh());
+  }
+
   @override
   Widget build(BuildContext context) {
     final game = widget.game;
@@ -108,12 +120,12 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
       ],
     );
     final size = MediaQuery.sizeOf(context);
-    return ScreenBackground(
+    final menu = ScreenBackground(
       asset: ScreenImages.menu,
       child: Consumer(
         builder: (context, ref, _) {
-          final pickers = ref.watch(heroUnlocksProvider).length > 1 ||
-              ref.watch(biomeUnlocksProvider).length > 1;
+          final pickers = ref.watch(heroChoicesProvider).length > 1 ||
+              ref.watch(biomeChoicesProvider).length > 1;
           // Na šířku by se s volbami vešel jen moc malý sloupec: vedle sebe.
           if (pickers && size.width > size.height) {
             return FitColumn(
@@ -133,5 +145,6 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
         },
       ),
     );
+    return Stack(children: [menu, PackSheetLayer(game: game)]);
   }
 }

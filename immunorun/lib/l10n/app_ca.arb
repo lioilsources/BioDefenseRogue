@@ -35,5 +35,13 @@
   "tutorialMove": "Arrossega el dit per nedar",
   "tutorialDash": "Llisca ràpid per esquivar",
   "tutorialNova": "Dibuixa un cercle per disparar a tot arreu",
-  "tutorialGate": "Tot net! Segueix la fletxa fins a la porta"
+  "tutorialGate": "Tot net! Segueix la fletxa fins a la porta",
+  "shopBuy": "COMPRA PER {price}",
+  "shopOnce": "Compra única, sense subscripció.",
+  "shopRestore": "RESTAURA LES COMPRES",
+  "shopPassInfo": "Una sola compra desbloqueja el contingut de pagament de totes les apps d'Ol1n compatibles amb el Pass.",
+  "shopPending": "El pagament està pendent d'aprovació. El contingut es desbloquejarà quan es completi.",
+  "shopFailed": "La compra no s'ha completat. Torna-ho a provar.",
+  "shopNothing": "No hi ha cap compra per restaurar.",
+  "shopLocked": "Bloquejat"
 }

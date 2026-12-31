@@ -140,4 +140,32 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get tutorialGate => 'সব পরিষ্কার! তীর ধরে ফটকে যান';
+
+  @override
+  String shopBuy(String price) {
+    return '$price দিয়ে কিনুন';
+  }
+
+  @override
+  String get shopOnce => 'একবারের কেনাকাটা, কোনো সাবস্ক্রিপশন নেই।';
+
+  @override
+  String get shopRestore => 'কেনাকাটা পুনরুদ্ধার করুন';
+
+  @override
+  String get shopPassInfo =>
+      'একটি কেনাকাটায় Pass সমর্থন করে এমন সব Ol1n অ্যাপের পেইড কনটেন্ট খুলে যায়।';
+
+  @override
+  String get shopPending =>
+      'পেমেন্ট অনুমোদনের অপেক্ষায় আছে। সম্পন্ন হলে কনটেন্ট খুলে যাবে।';
+
+  @override
+  String get shopFailed => 'কেনাকাটা সম্পন্ন হয়নি। আবার চেষ্টা করুন।';
+
+  @override
+  String get shopNothing => 'পুনরুদ্ধার করার মতো কোনো কেনাকাটা নেই।';
+
+  @override
+  String get shopLocked => 'লক করা';
 }

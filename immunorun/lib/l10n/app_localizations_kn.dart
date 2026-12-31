@@ -140,4 +140,32 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get tutorialGate => 'ಎಲ್ಲವೂ ಸ್ವಚ್ಛ! ಬಾಣವನ್ನು ಅನುಸರಿಸಿ ದ್ವಾರಕ್ಕೆ ಹೋಗಿ';
+
+  @override
+  String shopBuy(String price) {
+    return '$price ಗೆ ಖರೀದಿಸಿ';
+  }
+
+  @override
+  String get shopOnce => 'ಒಂದು ಬಾರಿಯ ಖರೀದಿ, ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ.';
+
+  @override
+  String get shopRestore => 'ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ';
+
+  @override
+  String get shopPassInfo =>
+      'ಒಂದು ಖರೀದಿಯು Pass ಅನ್ನು ಬೆಂಬಲಿಸುವ ಎಲ್ಲಾ Ol1n ಆ್ಯಪ್‌ಗಳ ಪಾವತಿಸಿದ ವಿಷಯವನ್ನು ತೆರೆಯುತ್ತದೆ.';
+
+  @override
+  String get shopPending =>
+      'ಪಾವತಿಯು ಅನುಮೋದನೆಗಾಗಿ ಕಾಯುತ್ತಿದೆ. ಪೂರ್ಣಗೊಂಡ ನಂತರ ವಿಷಯ ತೆರೆಯುತ್ತದೆ.';
+
+  @override
+  String get shopFailed => 'ಖರೀದಿ ಪೂರ್ಣಗೊಳ್ಳಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String get shopNothing => 'ಮರುಸ್ಥಾಪಿಸಲು ಯಾವುದೇ ಖರೀದಿಗಳಿಲ್ಲ.';
+
+  @override
+  String get shopLocked => 'ಲಾಕ್ ಆಗಿದೆ';
 }

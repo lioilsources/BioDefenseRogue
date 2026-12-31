@@ -13,7 +13,9 @@ class GameButton extends StatelessWidget {
   });
 
   final String       label;
-  final VoidCallback onPressed;
+
+  /// null = tlačítko teď nejde stisknout.
+  final VoidCallback? onPressed;
 
   /// Výplň; null = vedlejší volba, jen obrys.
   final Color? color;
@@ -28,6 +30,8 @@ class GameButton extends StatelessWidget {
       child: FilledButton(
         style: FilledButton.styleFrom(
           backgroundColor: fill ?? Colors.black.withValues(alpha: 0.35),
+          disabledBackgroundColor: Colors.white10,
+          disabledForegroundColor: Colors.white38,
           foregroundColor: fill == null ? Colors.white70 : Colors.white,
           side: fill == null ? const BorderSide(color: Colors.white24) : null,
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),

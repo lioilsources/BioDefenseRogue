@@ -143,4 +143,32 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Sledi puščici do vrat';
+
+  @override
+  String shopBuy(String price) {
+    return 'KUPI ZA $price';
+  }
+
+  @override
+  String get shopOnce => 'Enkraten nakup, brez naročnine.';
+
+  @override
+  String get shopRestore => 'OBNOVI NAKUPE';
+
+  @override
+  String get shopPassInfo =>
+      'En nakup odklene plačljivo vsebino v vseh aplikacijah Ol1n, ki podpirajo Pass.';
+
+  @override
+  String get shopPending =>
+      'Plačilo čaka na potrditev. Vsebina se bo nato odklenila.';
+
+  @override
+  String get shopFailed => 'Nakup ni uspel. Poskusi znova.';
+
+  @override
+  String get shopNothing => 'Ni nakupov za obnovitev.';
+
+  @override
+  String get shopLocked => 'Zaklenjeno';
 }

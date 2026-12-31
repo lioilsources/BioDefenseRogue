@@ -14,6 +14,7 @@ import 'game/immuno_game.dart';
 import 'l10n/app_localizations.dart';
 import 'l10n/lore_l10n.dart';
 import 'liveops/review_prompt.dart';
+import 'shop/shop.dart';
 import 'telemetry/telemetry.dart';
 import 'ui/book/book_overlay.dart';
 import 'ui/book/book_toast.dart';
@@ -127,6 +128,8 @@ class _GameScreenState extends State<_GameScreen> {
     super.initState();
     _container  = ProviderContainer();
     _metaFuture = _loadMeta();
+    // Nákupy a Ol1n Pass; hra na ně nečeká.
+    unawaited(_container.read(shopProvider.notifier).start());
   }
 
   Future<MetaProgress> _loadMeta() async {

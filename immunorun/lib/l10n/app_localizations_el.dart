@@ -141,4 +141,32 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Καθαρά! Ακολούθησε το βέλος ως την πύλη';
+
+  @override
+  String shopBuy(String price) {
+    return 'ΑΓΟΡΑ ΜΕ $price';
+  }
+
+  @override
+  String get shopOnce => 'Εφάπαξ αγορά, χωρίς συνδρομή.';
+
+  @override
+  String get shopRestore => 'ΕΠΑΝΑΦΟΡΑ ΑΓΟΡΩΝ';
+
+  @override
+  String get shopPassInfo =>
+      'Μία αγορά ξεκλειδώνει το επί πληρωμή περιεχόμενο σε όλες τις εφαρμογές Ol1n που υποστηρίζουν το Pass.';
+
+  @override
+  String get shopPending =>
+      'Η πληρωμή περιμένει έγκριση. Το περιεχόμενο θα ξεκλειδωθεί μόλις ολοκληρωθεί.';
+
+  @override
+  String get shopFailed => 'Η αγορά δεν ολοκληρώθηκε. Δοκίμασε ξανά.';
+
+  @override
+  String get shopNothing => 'Δεν υπάρχουν αγορές για επαναφορά.';
+
+  @override
+  String get shopLocked => 'Κλειδωμένο';
 }

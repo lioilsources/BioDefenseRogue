@@ -140,4 +140,32 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'ସବୁ ସଫା! ତୀରକୁ ଅନୁସରଣ କରି ଫାଟକକୁ ଯାଆନ୍ତୁ';
+
+  @override
+  String shopBuy(String price) {
+    return '$price ରେ କିଣନ୍ତୁ';
+  }
+
+  @override
+  String get shopOnce => 'ଥରେ ମାତ୍ର କିଣା, କୌଣସି ସବସ୍କ୍ରିପସନ୍ ନାହିଁ।';
+
+  @override
+  String get shopRestore => 'କିଣା ପୁନଃସ୍ଥାପନ କରନ୍ତୁ';
+
+  @override
+  String get shopPassInfo =>
+      'ଗୋଟିଏ କିଣାରେ Pass ସମର୍ଥନ କରୁଥିବା ସମସ୍ତ Ol1n ଆପର ପେଡ୍ ବିଷୟବସ୍ତୁ ଖୋଲିଯାଏ।';
+
+  @override
+  String get shopPending =>
+      'ପେମେଣ୍ଟ ଅନୁମୋଦନ ଅପେକ୍ଷାରେ ଅଛି। ସମ୍ପୂର୍ଣ୍ଣ ହେଲେ ବିଷୟବସ୍ତୁ ଖୋଲିବ।';
+
+  @override
+  String get shopFailed => 'କିଣା ସଫଳ ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
+
+  @override
+  String get shopNothing => 'ପୁନଃସ୍ଥାପନ ପାଇଁ କୌଣସି କିଣା ନାହିଁ।';
+
+  @override
+  String get shopLocked => 'ଲକ୍ ହୋଇଛି';
 }

@@ -141,4 +141,32 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Ryddet! Følg pilen til porten';
+
+  @override
+  String shopBuy(String price) {
+    return 'KJØP FOR $price';
+  }
+
+  @override
+  String get shopOnce => 'Engangskjøp, ikke abonnement.';
+
+  @override
+  String get shopRestore => 'GJENOPPRETT KJØP';
+
+  @override
+  String get shopPassInfo =>
+      'Ett kjøp låser opp betalt innhold i alle Ol1n-apper som støtter Pass.';
+
+  @override
+  String get shopPending =>
+      'Betalingen venter på godkjenning. Innholdet låses opp når den er fullført.';
+
+  @override
+  String get shopFailed => 'Kjøpet gikk ikke gjennom. Prøv igjen.';
+
+  @override
+  String get shopNothing => 'Ingen kjøp å gjenopprette.';
+
+  @override
+  String get shopLocked => 'Låst';
 }

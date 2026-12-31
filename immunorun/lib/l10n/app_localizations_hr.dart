@@ -142,4 +142,32 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Prati strelicu do vrata';
+
+  @override
+  String shopBuy(String price) {
+    return 'KUPI ZA $price';
+  }
+
+  @override
+  String get shopOnce => 'Jednokratna kupnja, bez pretplate.';
+
+  @override
+  String get shopRestore => 'VRATI KUPNJE';
+
+  @override
+  String get shopPassInfo =>
+      'Jedna kupnja otključava plaćeni sadržaj u svim Ol1n aplikacijama koje podržavaju Pass.';
+
+  @override
+  String get shopPending =>
+      'Plaćanje čeka odobrenje. Sadržaj će se otključati kad prođe.';
+
+  @override
+  String get shopFailed => 'Kupnja nije uspjela. Pokušaj ponovno.';
+
+  @override
+  String get shopNothing => 'Nema kupnji za vraćanje.';
+
+  @override
+  String get shopLocked => 'Zaključano';
 }

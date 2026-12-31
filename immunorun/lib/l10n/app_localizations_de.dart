@@ -141,4 +141,33 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Alles sauber! Folge dem Pfeil zum Tor';
+
+  @override
+  String shopBuy(String price) {
+    return 'FÜR $price KAUFEN';
+  }
+
+  @override
+  String get shopOnce => 'Einmaliger Kauf, kein Abo.';
+
+  @override
+  String get shopRestore => 'KÄUFE WIEDERHERSTELLEN';
+
+  @override
+  String get shopPassInfo =>
+      'Ein Kauf schaltet die Bezahlinhalte in allen Ol1n-Apps frei, die den Pass unterstützen.';
+
+  @override
+  String get shopPending =>
+      'Die Zahlung wartet auf Bestätigung. Danach wird der Inhalt freigeschaltet.';
+
+  @override
+  String get shopFailed =>
+      'Der Kauf hat nicht geklappt. Versuch es noch einmal.';
+
+  @override
+  String get shopNothing => 'Keine Käufe zum Wiederherstellen.';
+
+  @override
+  String get shopLocked => 'Gesperrt';
 }

@@ -222,6 +222,26 @@ void main() {
         expect(hits, isEmpty);
       });
 
+      test('změna povrchu končí výbojem: zblízka zraní, zdálky ne', () async {
+        for (final near in [false, true]) {
+          while (!boss.disguised) {
+            boss.position = Vector2(1800, 1000); // ať se hráče nedotkne
+            await run(0.05);
+          }
+          for (final p in all<BossProjectile>().toList()) {
+            p.removeFromParent();
+          }
+          final reach = Balance.fluShockRadius + Balance.playerRadius;
+          final hp    = player.hp;
+          while (boss.disguised) {
+            boss.position =
+                player.position + Vector2(near ? reach - 20 : reach + 40, 0);
+            await run(0.05);
+          }
+          expect(hp - player.hp, near ? Balance.fluShockDamage : 0);
+        }
+      });
+
       test('pod polovinou zdraví začne pučet', () async {
         var shift = 0;
         boss.onPhaseShift = () => shift++;

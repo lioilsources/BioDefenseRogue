@@ -35,5 +35,13 @@
   "tutorialMove": "Arrastra el dedo para nadar",
   "tutorialDash": "Desliza rápido para esquivar",
   "tutorialNova": "Dibuja un círculo para disparar a todos lados",
-  "tutorialGate": "¡Despejado! Sigue la flecha hasta la puerta"
+  "tutorialGate": "¡Despejado! Sigue la flecha hasta la puerta",
+  "shopBuy": "COMPRAR POR {price}",
+  "shopOnce": "Compra única, sin suscripción.",
+  "shopRestore": "RESTAURAR COMPRAS",
+  "shopPassInfo": "Una sola compra desbloquea el contenido de pago en todas las apps de Ol1n compatibles con el Pass.",
+  "shopPending": "El pago está pendiente de aprobación. El contenido se desbloqueará cuando se complete.",
+  "shopFailed": "La compra no se ha completado. Inténtalo de nuevo.",
+  "shopNothing": "No hay compras que restaurar.",
+  "shopLocked": "Bloqueado"
 }

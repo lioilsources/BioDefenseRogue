@@ -140,4 +140,30 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'クリア！矢印をたどってゲートへ';
+
+  @override
+  String shopBuy(String price) {
+    return '$priceで購入';
+  }
+
+  @override
+  String get shopOnce => '買い切りです。定期購入ではありません。';
+
+  @override
+  String get shopRestore => '購入を復元';
+
+  @override
+  String get shopPassInfo => '一度の購入で、Pass対応のすべてのOl1nアプリの有料コンテンツが使えます。';
+
+  @override
+  String get shopPending => '支払いは承認待ちです。完了するとコンテンツが解放されます。';
+
+  @override
+  String get shopFailed => '購入できませんでした。もう一度お試しください。';
+
+  @override
+  String get shopNothing => '復元できる購入はありません。';
+
+  @override
+  String get shopLocked => 'ロック中';
 }

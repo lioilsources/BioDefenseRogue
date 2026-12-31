@@ -35,5 +35,13 @@
   "tutorialMove": "Ťahaj prstom a plávaj",
   "tutorialDash": "Švihni a uhni",
   "tutorialNova": "Nakresli kruh: výboj na všetky strany",
-  "tutorialGate": "Čisto! Plávaj za šípkou k bráne"
+  "tutorialGate": "Čisto! Plávaj za šípkou k bráne",
+  "shopBuy": "KÚPIŤ ZA {price}",
+  "shopOnce": "Jednorazový nákup, žiadne predplatné.",
+  "shopRestore": "OBNOVIŤ NÁKUPY",
+  "shopPassInfo": "Jeden nákup odomkne platený obsah vo všetkých aplikáciách Ol1n, ktoré Pass podporujú.",
+  "shopPending": "Platba čaká na potvrdenie. Keď prejde, obsah sa odomkne sám.",
+  "shopFailed": "Nákup sa nepodaril. Skús to znova.",
+  "shopNothing": "Žiadny nákup na obnovenie.",
+  "shopLocked": "Zamknuté"
 }

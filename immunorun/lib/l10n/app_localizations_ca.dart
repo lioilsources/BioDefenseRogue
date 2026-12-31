@@ -141,4 +141,32 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tot net! Segueix la fletxa fins a la porta';
+
+  @override
+  String shopBuy(String price) {
+    return 'COMPRA PER $price';
+  }
+
+  @override
+  String get shopOnce => 'Compra única, sense subscripció.';
+
+  @override
+  String get shopRestore => 'RESTAURA LES COMPRES';
+
+  @override
+  String get shopPassInfo =>
+      'Una sola compra desbloqueja el contingut de pagament de totes les apps d\'Ol1n compatibles amb el Pass.';
+
+  @override
+  String get shopPending =>
+      'El pagament està pendent d\'aprovació. El contingut es desbloquejarà quan es completi.';
+
+  @override
+  String get shopFailed => 'La compra no s\'ha completat. Torna-ho a provar.';
+
+  @override
+  String get shopNothing => 'No hi ha cap compra per restaurar.';
+
+  @override
+  String get shopLocked => 'Bloquejat';
 }

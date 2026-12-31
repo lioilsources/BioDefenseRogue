@@ -141,4 +141,32 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Puhdasta! Seuraa nuolta portille';
+
+  @override
+  String shopBuy(String price) {
+    return 'OSTA HINTAAN $price';
+  }
+
+  @override
+  String get shopOnce => 'Kertaostos, ei tilausta.';
+
+  @override
+  String get shopRestore => 'PALAUTA OSTOT';
+
+  @override
+  String get shopPassInfo =>
+      'Yksi ostos avaa maksullisen sisällön kaikissa Ol1n-sovelluksissa, jotka tukevat Passia.';
+
+  @override
+  String get shopPending =>
+      'Maksu odottaa hyväksyntää. Sisältö avautuu, kun maksu menee läpi.';
+
+  @override
+  String get shopFailed => 'Osto ei onnistunut. Yritä uudelleen.';
+
+  @override
+  String get shopNothing => 'Ei palautettavia ostoja.';
+
+  @override
+  String get shopLocked => 'Lukittu';
 }

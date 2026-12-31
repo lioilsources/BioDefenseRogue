@@ -513,8 +513,8 @@ const List<LoreEntry> allLore = [
     ref:       EnemyType.fluBoss,
     nameCz:    'Obří chřipkový virus (boss)',
     dativeCz:  'obřímu chřipkovému viru',
-    inGameCz:  'Pluje za tebou a mění povrch: setřese značky a chvíli ho '
-               'skoro nic nezraní.',
+    inGameCz:  'Pluje za tebou a mění povrch: setřese značky, chvíli ho '
+               'skoro nic nezraní a pak výbojem zraní každého poblízku.',
     realityCz: 'Virus se nezmění během boje. Povrch chřipky se mění drobnými '
                'chybami při množení, hlavně mezi sezonami, a staré protilátky '
                'pak pasují hůř.',

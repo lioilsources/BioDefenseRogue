@@ -14,6 +14,7 @@ import 'mini_boss.dart' show BossProjectile;
 /// Obří chřipkový virus. Na rozdíl od stafylokoka neobíhá a nemíří: pluje za
 /// hráčem a jednou za čas změní povrch (antigenní drift). Tím setřese značky,
 /// chvíli je skoro nezranitelný a vypustí kruh částic, kterým se dá proplout.
+/// Změna končí výbojem do okolí: kruh kolem bosse ukazuje, odkud ucouvnout.
 /// Pod polovinou zdraví mění povrch častěji a pučí z něj viry.
 class FluBoss extends Enemy {
   FluBoss({
@@ -33,7 +34,7 @@ class FluBoss extends Enemy {
   late final SwimSprite _body;
   int    _phase        = 1;
   int    _coat         = 0;
-  double _driftTimer   = Balance.fluDriftInterval;
+  double _driftTimer   = Balance.fluFirstDrift;
   double _disguise     = 0;
   double _contactTimer = 0;
   double _echo         = 0; // do druhého kruhu; 0 = žádný nečeká
@@ -69,7 +70,7 @@ class FluBoss extends Enemy {
 
     if (_disguise > 0) {
       _disguise -= dt;
-      if (_disguise <= 0) _body.opacity = 1;
+      if (_disguise <= 0) _shock();
     }
     if (_echo > 0) {
       _echo -= dt;
@@ -96,6 +97,40 @@ class FluBoss extends Enemy {
       _contactTimer = 0;
     }
   }
+
+  void _shock() {
+    _body.opacity = 1;
+    parent?.add(PulseRing(
+      center:   position.clone(),
+      radius:   Balance.fluShockRadius,
+      color:    Balance.fluCoatColors[_coat],
+      lifetime: Balance.burstFxLifetime,
+    ));
+    if (position.distanceTo(player.position) <
+        Balance.fluShockRadius + Balance.playerRadius) {
+      player.takeDamage(Balance.fluShockDamage.round());
+      onPlayerContact();
+    }
+  }
+
+  @override
+  void render(Canvas canvas) {
+    if (disguised) {
+      // Dosah výboje; čím blíž je, tím výraznější.
+      final t = 1 - _disguise / Balance.fluDisguiseDuration;
+      canvas.drawCircle(
+        Offset(size.x / 2, size.y / 2),
+        Balance.fluShockRadius,
+        _warning..color = Balance.fluCoatColors[_coat]
+            .withValues(alpha: 0.25 + 0.65 * t),
+      );
+    }
+    super.render(canvas);
+  }
+
+  final Paint _warning = Paint()
+    ..style       = PaintingStyle.stroke
+    ..strokeWidth = 3;
 
   void _drift() {
     _driftTimer = _phase == 1

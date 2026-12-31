@@ -35,5 +35,13 @@
   "tutorialMove": "Trascina il dito per nuotare",
   "tutorialDash": "Scorri veloce per schivare",
   "tutorialNova": "Disegna un cerchio per colpire tutto intorno",
-  "tutorialGate": "Tutto pulito! Segui la freccia fino alla porta"
+  "tutorialGate": "Tutto pulito! Segui la freccia fino alla porta",
+  "shopBuy": "ACQUISTA A {price}",
+  "shopOnce": "Acquisto unico, nessun abbonamento.",
+  "shopRestore": "RIPRISTINA ACQUISTI",
+  "shopPassInfo": "Un solo acquisto sblocca i contenuti a pagamento in tutte le app Ol1n che supportano il Pass.",
+  "shopPending": "Il pagamento è in attesa di approvazione. Il contenuto si sbloccherà al termine.",
+  "shopFailed": "L'acquisto non è riuscito. Riprova.",
+  "shopNothing": "Nessun acquisto da ripristinare.",
+  "shopLocked": "Bloccato"
 }

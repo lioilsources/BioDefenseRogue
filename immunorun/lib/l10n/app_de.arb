@@ -35,5 +35,13 @@
   "tutorialMove": "Ziehen zum Schwimmen",
   "tutorialDash": "Schnell wischen zum Ausweichen",
   "tutorialNova": "Kreis zeichnen: Schuss in alle Richtungen",
-  "tutorialGate": "Alles sauber! Folge dem Pfeil zum Tor"
+  "tutorialGate": "Alles sauber! Folge dem Pfeil zum Tor",
+  "shopBuy": "FÜR {price} KAUFEN",
+  "shopOnce": "Einmaliger Kauf, kein Abo.",
+  "shopRestore": "KÄUFE WIEDERHERSTELLEN",
+  "shopPassInfo": "Ein Kauf schaltet die Bezahlinhalte in allen Ol1n-Apps frei, die den Pass unterstützen.",
+  "shopPending": "Die Zahlung wartet auf Bestätigung. Danach wird der Inhalt freigeschaltet.",
+  "shopFailed": "Der Kauf hat nicht geklappt. Versuch es noch einmal.",
+  "shopNothing": "Keine Käufe zum Wiederherstellen.",
+  "shopLocked": "Gesperrt"
 }

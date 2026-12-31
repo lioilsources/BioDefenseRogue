@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show setEquals;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../domain/biome.dart';
@@ -8,7 +9,7 @@ import '../domain/hero.dart';
 const _unlockAll = bool.fromEnvironment('UNLOCK_PAID');
 
 /// Jediné místo, které rozhoduje, co z placeného obsahu smí hráč použít.
-/// [free] má každý; zbytek odemkne až nákup (zatím žádný není).
+/// [free] má každý; zbytek odemkne nákup nebo Ol1n Pass (lib/shop/shop.dart).
 class Unlocks<T> extends Notifier<Set<T>> {
   Unlocks({required this.free, required this.all});
 
@@ -18,7 +19,11 @@ class Unlocks<T> extends Notifier<Set<T>> {
   @override
   Set<T> build() => _unlockAll ? all.toSet() : {free};
 
-  void set(Set<T> unlocked) => state = {free, ...unlocked};
+  void set(Set<T> unlocked) {
+    final next = {free, ...unlocked};
+    if (_unlockAll || setEquals(next, state)) return;
+    state = next;
+  }
 }
 
 /// Postavy: makrofág je zdarma, neutrofil placený.

@@ -101,5 +101,21 @@
   "tutorialNova": "Nakresli kruh: výboj na všechny strany",
   "@tutorialNova": {"description": "Návod: kruh prstem = výstřel do všech stran."},
   "tutorialGate": "Čisto! Plav za šipkou k bráně",
-  "@tutorialGate": {"description": "Návod: místnost je vyčištěná, šipka ukazuje k bráně do další."}
+  "@tutorialGate": {"description": "Návod: místnost je vyčištěná, šipka ukazuje k bráně do další."},
+  "shopBuy": "KOUPIT ZA {price}",
+  "@shopBuy": {"description": "Tlačítko nákupu; price je cena z obchodu i s měnou. Verzálky, krátce.", "placeholders": {"price": {"type": "String"}}},
+  "shopOnce": "Jednorázový nákup, žádné předplatné.",
+  "@shopOnce": {"description": "Malý text pod cenou: platí se jednou, není to předplatné."},
+  "shopRestore": "OBNOVIT NÁKUPY",
+  "@shopRestore": {"description": "Tlačítko: obnovit dřívější nákupy (nové zařízení, reinstalace). Verzálky."},
+  "shopPassInfo": "Jeden nákup odemkne placený obsah ve všech aplikacích Ol1n, které Pass podporují.",
+  "@shopPassInfo": {"description": "Popis nákupu Ol1n Pass, který otevírá všechny appky značky Ol1n. Pass a Ol1n nepřekládat."},
+  "shopPending": "Platba čeká na potvrzení. Až projde, obsah se odemkne sám.",
+  "@shopPending": {"description": "Platba čeká na schválení (rodič, banka)."},
+  "shopFailed": "Nákup se nepovedl. Zkus to znovu.",
+  "@shopFailed": {"description": "Nákup skončil chybou."},
+  "shopNothing": "Žádný nákup k obnovení.",
+  "@shopNothing": {"description": "Obnovení nákupů nic nenašlo."},
+  "shopLocked": "Zamčeno",
+  "@shopLocked": {"description": "Popis ikony zámku pro čtečku obrazovky: postava nebo biom není koupený."}
 }

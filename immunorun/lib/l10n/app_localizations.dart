@@ -397,6 +397,54 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Čisto! Plav za šipkou k bráně'**
   String get tutorialGate;
+
+  /// Tlačítko nákupu; price je cena z obchodu i s měnou. Verzálky, krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'KOUPIT ZA {price}'**
+  String shopBuy(String price);
+
+  /// Malý text pod cenou: platí se jednou, není to předplatné.
+  ///
+  /// In cs, this message translates to:
+  /// **'Jednorázový nákup, žádné předplatné.'**
+  String get shopOnce;
+
+  /// Tlačítko: obnovit dřívější nákupy (nové zařízení, reinstalace). Verzálky.
+  ///
+  /// In cs, this message translates to:
+  /// **'OBNOVIT NÁKUPY'**
+  String get shopRestore;
+
+  /// Popis nákupu Ol1n Pass, který otevírá všechny appky značky Ol1n. Pass a Ol1n nepřekládat.
+  ///
+  /// In cs, this message translates to:
+  /// **'Jeden nákup odemkne placený obsah ve všech aplikacích Ol1n, které Pass podporují.'**
+  String get shopPassInfo;
+
+  /// Platba čeká na schválení (rodič, banka).
+  ///
+  /// In cs, this message translates to:
+  /// **'Platba čeká na potvrzení. Až projde, obsah se odemkne sám.'**
+  String get shopPending;
+
+  /// Nákup skončil chybou.
+  ///
+  /// In cs, this message translates to:
+  /// **'Nákup se nepovedl. Zkus to znovu.'**
+  String get shopFailed;
+
+  /// Obnovení nákupů nic nenašlo.
+  ///
+  /// In cs, this message translates to:
+  /// **'Žádný nákup k obnovení.'**
+  String get shopNothing;
+
+  /// Popis ikony zámku pro čtečku obrazovky: postava nebo biom není koupený.
+  ///
+  /// In cs, this message translates to:
+  /// **'Zamčeno'**
+  String get shopLocked;
 }
 
 class _AppLocalizationsDelegate

@@ -141,4 +141,32 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Rensat! Följ pilen till porten';
+
+  @override
+  String shopBuy(String price) {
+    return 'KÖP FÖR $price';
+  }
+
+  @override
+  String get shopOnce => 'Engångsköp, ingen prenumeration.';
+
+  @override
+  String get shopRestore => 'ÅTERSTÄLL KÖP';
+
+  @override
+  String get shopPassInfo =>
+      'Ett köp låser upp betalt innehåll i alla Ol1n-appar som stöder Pass.';
+
+  @override
+  String get shopPending =>
+      'Betalningen väntar på godkännande. Innehållet låses upp när den gått igenom.';
+
+  @override
+  String get shopFailed => 'Köpet gick inte igenom. Försök igen.';
+
+  @override
+  String get shopNothing => 'Inga köp att återställa.';
+
+  @override
+  String get shopLocked => 'Låst';
 }

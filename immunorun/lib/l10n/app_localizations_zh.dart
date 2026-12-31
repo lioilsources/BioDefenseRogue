@@ -140,6 +140,32 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get tutorialGate => '已清除！跟着箭头前往大门';
+
+  @override
+  String shopBuy(String price) {
+    return '以 $price 购买';
+  }
+
+  @override
+  String get shopOnce => '一次性购买，无需订阅。';
+
+  @override
+  String get shopRestore => '恢复购买';
+
+  @override
+  String get shopPassInfo => '一次购买即可解锁所有支持 Pass 的 Ol1n 应用中的付费内容。';
+
+  @override
+  String get shopPending => '付款正在等待批准，完成后内容会自动解锁。';
+
+  @override
+  String get shopFailed => '购买未成功，请重试。';
+
+  @override
+  String get shopNothing => '没有可恢复的购买。';
+
+  @override
+  String get shopLocked => '已锁定';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -278,4 +304,30 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get tutorialGate => '已清除！跟著箭頭前往大門';
+
+  @override
+  String shopBuy(String price) {
+    return '以 $price 購買';
+  }
+
+  @override
+  String get shopOnce => '一次性購買，無需訂閱。';
+
+  @override
+  String get shopRestore => '恢復購買';
+
+  @override
+  String get shopPassInfo => '一次購買即可解鎖所有支援 Pass 的 Ol1n App 中的付費內容。';
+
+  @override
+  String get shopPending => '付款正在等待核准，完成後內容會自動解鎖。';
+
+  @override
+  String get shopFailed => '購買未成功，請再試一次。';
+
+  @override
+  String get shopNothing => '沒有可恢復的購買。';
+
+  @override
+  String get shopLocked => '已鎖定';
 }

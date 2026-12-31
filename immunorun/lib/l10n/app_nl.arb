@@ -35,5 +35,13 @@
   "tutorialMove": "Sleep om te zwemmen",
   "tutorialDash": "Veeg snel om te ontwijken",
   "tutorialNova": "Teken een cirkel om rondom te schieten",
-  "tutorialGate": "Alles schoon! Volg de pijl naar de poort"
+  "tutorialGate": "Alles schoon! Volg de pijl naar de poort",
+  "shopBuy": "KOOP VOOR {price}",
+  "shopOnce": "Eenmalige aankoop, geen abonnement.",
+  "shopRestore": "AANKOPEN HERSTELLEN",
+  "shopPassInfo": "Eén aankoop ontgrendelt de betaalde inhoud in alle Ol1n-apps die de Pass ondersteunen.",
+  "shopPending": "De betaling wacht op goedkeuring. Daarna wordt de inhoud ontgrendeld.",
+  "shopFailed": "De aankoop is niet gelukt. Probeer het opnieuw.",
+  "shopNothing": "Geen aankopen om te herstellen.",
+  "shopLocked": "Vergrendeld"
 }

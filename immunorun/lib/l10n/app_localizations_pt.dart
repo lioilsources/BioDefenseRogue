@@ -142,6 +142,34 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tudo limpo! Segue a seta até ao portão';
+
+  @override
+  String shopBuy(String price) {
+    return 'COMPRAR POR $price';
+  }
+
+  @override
+  String get shopOnce => 'Compra única, sem subscrição.';
+
+  @override
+  String get shopRestore => 'RESTAURAR COMPRAS';
+
+  @override
+  String get shopPassInfo =>
+      'Uma só compra desbloqueia o conteúdo pago em todas as apps Ol1n que suportam o Pass.';
+
+  @override
+  String get shopPending =>
+      'O pagamento aguarda aprovação. O conteúdo será desbloqueado quando for concluído.';
+
+  @override
+  String get shopFailed => 'A compra não foi concluída. Tenta novamente.';
+
+  @override
+  String get shopNothing => 'Não há compras para restaurar.';
+
+  @override
+  String get shopLocked => 'Bloqueado';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -281,4 +309,32 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get tutorialGate => 'Tudo limpo! Siga a seta até o portão';
+
+  @override
+  String shopBuy(String price) {
+    return 'COMPRAR POR $price';
+  }
+
+  @override
+  String get shopOnce => 'Compra única, sem assinatura.';
+
+  @override
+  String get shopRestore => 'RESTAURAR COMPRAS';
+
+  @override
+  String get shopPassInfo =>
+      'Uma única compra libera o conteúdo pago em todos os apps da Ol1n que aceitam o Pass.';
+
+  @override
+  String get shopPending =>
+      'O pagamento aguarda aprovação. O conteúdo será liberado quando for concluído.';
+
+  @override
+  String get shopFailed => 'A compra não foi concluída. Tente de novo.';
+
+  @override
+  String get shopNothing => 'Não há compras para restaurar.';
+
+  @override
+  String get shopLocked => 'Bloqueado';
 }
