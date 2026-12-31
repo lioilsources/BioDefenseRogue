@@ -21,6 +21,9 @@ const LoreTable loreFr = LoreTable(
     'enemy.tank': 'Biofilm (amas de staphylocoques)',
     'enemy.boss': 'Staphylocoque doré (boss)',
     'enemy.boss.phase2': 'Staphylocoque doré — deuxième phase',
+    'enemy.virus': 'Virus de la grippe',
+    'enemy.boss.flu': 'Virus de la grippe géant (boss)',
+    'mechanic.infection': 'Cellule infectée',
     'status.opsonized': 'Marqué (opsonisé)',
     'status.slowed': 'Ralenti',
     'status.trapped': 'Pris dans le filet (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreFr = LoreTable(
     'ability.bite': 'Morsure (neutrophile)',
     'ability.neutrophilBurst': 'Explosion contre de la santé (neutrophile)',
     'ability.net': 'Filet d’ADN (NET)',
+    'biome.epithelium': 'Peau',
+    'biome.lung': 'Poumons',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Fausses couleurs (MEB)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreFr = LoreTable(
         'Robuste, attaque à distance. Cercle : salve contre de l’ATP. Balayage aller-retour : répulsion.',
     'hero.neutrophil':
         'Rapide et fragile, mord de près. Cercle : explosion qui coûte de la santé. Balayage aller-retour : filet.',
+    'biome.epithelium':
+        'Une plaie de la peau pleine de bactéries.',
+    'biome.lung':
+        'La grippe se multiplie dans les cellules. Détruis-les avant qu\'elles n\'éclatent.',
   },
 );

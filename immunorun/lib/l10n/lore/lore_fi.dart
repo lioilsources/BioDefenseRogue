@@ -21,6 +21,9 @@ const LoreTable loreFi = LoreTable(
     'enemy.tank': 'Biofilmi (stafylokokkirypäs)',
     'enemy.boss': 'Kultainen stafylokokki (pomo)',
     'enemy.boss.phase2': 'Kultainen stafylokokki — toinen vaihe',
+    'enemy.virus': 'Influenssavirus',
+    'enemy.boss.flu': 'Jättimäinen influenssavirus (pomo)',
+    'mechanic.infection': 'Tartunnan saanut solu',
     'status.opsonized': 'Merkitty (opsonoitu)',
     'status.slowed': 'Hidastettu',
     'status.trapped': 'Verkon vanki (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreFi = LoreTable(
     'ability.bite': 'Puraisu (neutrofiili)',
     'ability.neutrophilBurst': 'Purkaus terveyden hinnalla (neutrofiili)',
     'ability.net': 'DNA-verkko (NET)',
+    'biome.epithelium': 'Iho',
+    'biome.lung': 'Keuhkot',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Väärät värit (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreFi = LoreTable(
         'Kestävä, hyökkää kaukaa. Ympyrä: yhteislaukaus ATP:llä. Pyyhkäisy edestakaisin: työntö.',
     'hero.neutrophil':
         'Nopea ja hauras, puree läheltä. Ympyrä: purkaus, joka maksaa terveyttä. Pyyhkäisy edestakaisin: verkko.',
+    'biome.epithelium':
+        'Ihon haava täynnä bakteereja.',
+    'biome.lung':
+        'Influenssa lisääntyy solujen sisällä. Tuhoa ne ennen kuin ne puhkeavat.',
   },
 );

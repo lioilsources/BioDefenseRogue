@@ -21,6 +21,9 @@ const LoreTable loreId = LoreTable(
     'enemy.tank': 'Biofilm (gumpalan stafilokokus)',
     'enemy.boss': 'Stafilokokus emas (bos)',
     'enemy.boss.phase2': 'Stafilokokus emas — fase kedua',
+    'enemy.virus': 'Virus flu',
+    'enemy.boss.flu': 'Virus flu raksasa (bos)',
+    'mechanic.infection': 'Sel terinfeksi',
     'status.opsonized': 'Ditandai (teropsonisasi)',
     'status.slowed': 'Melambat',
     'status.trapped': 'Terjerat jaring (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreId = LoreTable(
     'ability.bite': 'Gigitan (neutrofil)',
     'ability.neutrophilBurst': 'Ledakan dengan bayaran nyawa (neutrofil)',
     'ability.net': 'Jaring DNA (NET)',
+    'biome.epithelium': 'Kulit',
+    'biome.lung': 'Paru-paru',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Warna palsu (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreId = LoreTable(
         'Tangguh, menyerang dari jauh. Lingkaran: tembakan beruntun memakai ATP. Jentik bolak-balik: dorongan.',
     'hero.neutrophil':
         'Cepat dan rapuh, menggigit dari dekat. Lingkaran: ledakan yang memakan nyawa. Jentik bolak-balik: jaring.',
+    'biome.epithelium':
+        'Luka di kulit yang penuh bakteri.',
+    'biome.lung':
+        'Flu berkembang biak di dalam sel. Hancurkan sebelum pecah.',
   },
 );

@@ -21,6 +21,9 @@ const LoreTable loreTh = LoreTable(
     'enemy.tank': 'ไบโอฟิล์ม (กลุ่มสแตฟิโลค็อกคัส)',
     'enemy.boss': 'สแตฟิโลค็อกคัสสีทอง (บอส)',
     'enemy.boss.phase2': 'สแตฟิโลค็อกคัสสีทอง — ระยะที่สอง',
+    'enemy.virus': 'ไวรัสไข้หวัดใหญ่',
+    'enemy.boss.flu': 'ไวรัสไข้หวัดใหญ่ยักษ์ (บอส)',
+    'mechanic.infection': 'เซลล์ติดเชื้อ',
     'status.opsonized': 'ถูกทำเครื่องหมาย (ออปโซไนซ์)',
     'status.slowed': 'ช้าลง',
     'status.trapped': 'ติดตาข่าย (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreTh = LoreTable(
     'ability.bite': 'กัด (นิวโทรฟิล)',
     'ability.neutrophilBurst': 'ระเบิดแลกพลังชีวิต (นิวโทรฟิล)',
     'ability.net': 'ตาข่าย DNA (NET)',
+    'biome.epithelium': 'ผิวหนัง',
+    'biome.lung': 'ปอด',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'สีเทียม (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreTh = LoreTable(
         'ทนทาน โจมตีจากระยะไกล วาดวงกลม: ยิงรอบตัวโดยใช้ ATP ปัดไปกลับ: ผลักศัตรู',
     'hero.neutrophil':
         'เร็วแต่เปราะบาง กัดในระยะประชิด วาดวงกลม: ระเบิดที่เสียพลังชีวิต ปัดไปกลับ: ตาข่าย',
+    'biome.epithelium':
+        'บาดแผลที่ผิวหนังเต็มไปด้วยแบคทีเรีย',
+    'biome.lung':
+        'ไข้หวัดใหญ่เพิ่มจำนวนในเซลล์ ทำลายเซลล์ก่อนที่จะแตก',
   },
 );

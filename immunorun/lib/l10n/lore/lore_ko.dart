@@ -21,6 +21,9 @@ const LoreTable loreKo = LoreTable(
     'enemy.tank': '바이오필름 (포도상구균 덩어리)',
     'enemy.boss': '황색포도상구균 (보스)',
     'enemy.boss.phase2': '황색포도상구균 — 2단계',
+    'enemy.virus': '독감 바이러스',
+    'enemy.boss.flu': '거대 독감 바이러스 (보스)',
+    'mechanic.infection': '감염된 세포',
     'status.opsonized': '표시됨 (옵소닌화)',
     'status.slowed': '느려짐',
     'status.trapped': '그물에 걸림 (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreKo = LoreTable(
     'ability.bite': '물기 (호중구)',
     'ability.neutrophilBurst': '체력을 쓰는 폭발 (호중구)',
     'ability.net': 'DNA 그물 (NET)',
+    'biome.epithelium': '피부',
+    'biome.lung': '폐',
     'resource.atp': 'ATP',
     'mechanic.microscope': '가짜 색 (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreKo = LoreTable(
         '튼튼하고 멀리서 공격합니다. 원 그리기: ATP를 쓰는 일제 사격. 왕복 플릭: 밀쳐내기.',
     'hero.neutrophil':
         '빠르지만 약하고 가까이에서 뭅니다. 원 그리기: 체력을 쓰는 폭발. 왕복 플릭: 그물.',
+    'biome.epithelium':
+        '세균으로 가득한 피부 상처.',
+    'biome.lung':
+        '독감은 세포 안에서 늘어난다. 터지기 전에 파괴하자.',
   },
 );

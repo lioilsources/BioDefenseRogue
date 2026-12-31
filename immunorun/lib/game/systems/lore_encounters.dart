@@ -59,7 +59,7 @@ class LoreEncounters {
     report('mechanic.fever');
   }
 
-  /// Příčina smrti ('swarmer' | 'tank' | 'boss' | 'fever').
+  /// Příčina smrti (killedByKey nebo 'fever').
   void reportKilledBy(String? killedBy) {
     final e = loreForKilledBy(killedBy, registry: _registry);
     if (e != null) report(e.id);

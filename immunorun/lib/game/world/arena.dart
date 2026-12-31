@@ -5,6 +5,7 @@ import 'package:flame/components.dart';
 import 'package:flutter/painting.dart';
 
 import '../../config/balance.dart';
+import '../../domain/biome.dart';
 import '../systems/wave_controller.dart';
 
 class ArenaComponent extends PositionComponent {
@@ -16,12 +17,38 @@ class ArenaComponent extends PositionComponent {
 
   WavePhase phase = WavePhase.countdown;
 
-  static final _borderPaint = Paint()
-    ..color = const Color(0xFF2ECC71)
+  /// Prostředí runu: barva podkladu, okraje a odstín textury.
+  BiomeDef get biome => _biome;
+  BiomeDef _biome = epitheliumBiome;
+
+  set biome(BiomeDef value) {
+    _biome = value;
+    _bgPaint.color     = value.ground;
+    _borderPaint.color = value.border;
+    _tintTexture();
+  }
+
+  void _tintTexture() {
+    final tint = _biome.tint;
+    _texturePaint?.colorFilter =
+        tint == null ? null : ColorFilter.matrix(_recolor(tint));
+  }
+
+  /// Textura je zelená, jas nese hlavně zelený kanál: z něj se vybarví odstín,
+  /// tmavá místa i průhlednost zůstanou.
+  static List<double> _recolor(Color t) => [
+        0, t.r, 0, 0, 0,
+        0, t.g, 0, 0, 0,
+        0, t.b, 0, 0, 0,
+        0, 0,   0, 1, 0,
+      ];
+
+  final _borderPaint = Paint()
+    ..color = epitheliumBiome.border
     ..style = PaintingStyle.stroke
     ..strokeWidth = 4.0;
 
-  static final _bgPaint = Paint()..color = const Color(0xFF0D1F0D);
+  final _bgPaint = Paint()..color = epitheliumBiome.ground;
 
   static final _gridPaint = Paint()
     ..color = const Color(0xFF1A3D1A)
@@ -44,6 +71,7 @@ class ArenaComponent extends PositionComponent {
         ui.TileMode.repeated,
         Float64List.fromList([s, 0, 0, 0, 0, s, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]),
       );
+    _tintTexture();
   }
 
   @override

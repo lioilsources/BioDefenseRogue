@@ -21,6 +21,9 @@ const LoreTable loreIt = LoreTable(
     'enemy.tank': 'Biofilm (ammasso di stafilococchi)',
     'enemy.boss': 'Stafilococco aureo (boss)',
     'enemy.boss.phase2': 'Stafilococco aureo — seconda fase',
+    'enemy.virus': 'Virus dell\'influenza',
+    'enemy.boss.flu': 'Virus dell\'influenza gigante (boss)',
+    'mechanic.infection': 'Cellula infetta',
     'status.opsonized': 'Marcato (opsonizzato)',
     'status.slowed': 'Rallentato',
     'status.trapped': 'Preso nella rete (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreIt = LoreTable(
     'ability.bite': 'Morso (neutrofilo)',
     'ability.neutrophilBurst': 'Esplosione in cambio di salute (neutrofilo)',
     'ability.net': 'Rete di DNA (NET)',
+    'biome.epithelium': 'Pelle',
+    'biome.lung': 'Polmoni',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falsi colori (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreIt = LoreTable(
         'Resistente, attacca da lontano. Cerchio: salva in cambio di ATP. Scatto avanti e indietro: respinta.',
     'hero.neutrophil':
         'Veloce e fragile, morde da vicino. Cerchio: esplosione che costa salute. Scatto avanti e indietro: rete.',
+    'biome.epithelium':
+        'Una ferita nella pelle piena di batteri.',
+    'biome.lung':
+        'L\'influenza si moltiplica nelle cellule. Distruggile prima che scoppino.',
   },
 );

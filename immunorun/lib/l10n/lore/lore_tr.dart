@@ -21,6 +21,9 @@ const LoreTable loreTr = LoreTable(
     'enemy.tank': 'Biyofilm (stafilokok kümesi)',
     'enemy.boss': 'Altın stafilokok (boss)',
     'enemy.boss.phase2': 'Altın stafilokok — ikinci aşama',
+    'enemy.virus': 'Grip virüsü',
+    'enemy.boss.flu': 'Dev grip virüsü (boss)',
+    'mechanic.infection': 'Enfekte hücre',
     'status.opsonized': 'İşaretli (opsonize)',
     'status.slowed': 'Yavaşlamış',
     'status.trapped': 'Ağa yakalandı (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreTr = LoreTable(
     'ability.bite': 'Isırık (nötrofil)',
     'ability.neutrophilBurst': 'Can karşılığı patlama (nötrofil)',
     'ability.net': 'DNA ağı (NET)',
+    'biome.epithelium': 'Deri',
+    'biome.lung': 'Akciğerler',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Sahte renkler (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreTr = LoreTable(
         'Dayanıklı, uzaktan saldırır. Daire: ATP karşılığı yaylım ateşi. İleri geri fiske: geri itme.',
     'hero.neutrophil':
         'Hızlı ve kırılgan, yakından ısırır. Daire: cana mal olan patlama. İleri geri fiske: ağ.',
+    'biome.epithelium':
+        'Deride bakteri dolu bir yara.',
+    'biome.lung':
+        'Grip hücrelerin içinde çoğalır. Patlamadan önce onları yok et.',
   },
 );

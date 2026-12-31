@@ -1,7 +1,9 @@
 // Čistý Dart — bez Flame importů.
 // Datové třídy pro archetypy nepřátel (data-driven).
 
-enum EnemyType { swarmer, tank, shooter }
+import '../config/balance.dart';
+
+enum EnemyType { swarmer, tank, shooter, virus, fluBoss }
 
 class EnemyArchetype {
   const EnemyArchetype({
@@ -55,4 +57,39 @@ const bossArchetype = EnemyArchetype(
   feverRiseOnHit:  0.5,
   radius:          40.0,
   atpDrop:         50.0,
+);
+
+// ── Plíce (biome.dart) ──────────────────────────────────────────────────────
+
+const virusArchetype = EnemyArchetype(
+  type:            EnemyType.virus,
+  maxHp:           20,
+  speed:           145.0,
+  contactDamage:   6.0,
+  feverRiseOnHit:  0.3,
+  radius:          13.0,
+  atpDrop:         4.0,
+);
+
+/// Buňka s virem uvnitř: nehýbe se a sama nezraní, počítá se k virům.
+const infectedCellArchetype = EnemyArchetype(
+  type:            EnemyType.virus,
+  maxHp:           45,
+  speed:           0.0,
+  contactDamage:   0.0,
+  feverRiseOnHit:  0.0,
+  radius:          Balance.hostCellRadius,
+  atpDrop:         8.0,
+  knockbackResist: 1.0,
+);
+
+const fluBossArchetype = EnemyArchetype(
+  type:            EnemyType.fluBoss,
+  maxHp:           600,
+  speed:           110.0,
+  contactDamage:   15.0,
+  feverRiseOnHit:  0.5,
+  radius:          38.0,
+  atpDrop:         50.0,
+  knockbackResist: 1.0,
 );

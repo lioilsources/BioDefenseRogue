@@ -19,7 +19,7 @@ import 'package:immunorun/game/components/projectile.dart';
 import 'package:immunorun/game/immuno_game.dart';
 import 'package:immunorun/game/systems/fever_controller.dart';
 import 'package:immunorun/game/systems/upgrade_controller.dart';
-import 'package:immunorun/ui/hero_unlocks.dart';
+import 'package:immunorun/ui/unlocks.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

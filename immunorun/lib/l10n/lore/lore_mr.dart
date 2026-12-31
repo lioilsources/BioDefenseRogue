@@ -21,6 +21,9 @@ const LoreTable loreMr = LoreTable(
     'enemy.tank': 'बायोफिल्म (स्टॅफिलोकोकसचा पुंजका)',
     'enemy.boss': 'सोनेरी स्टॅफिलोकोकस (बॉस)',
     'enemy.boss.phase2': 'सोनेरी स्टॅफिलोकोकस — दुसरा टप्पा',
+    'enemy.virus': 'फ्लू विषाणू',
+    'enemy.boss.flu': 'महाकाय फ्लू विषाणू (बॉस)',
+    'mechanic.infection': 'संक्रमित पेशी',
     'status.opsonized': 'चिन्हांकित (ऑप्सोनाइज्ड)',
     'status.slowed': 'मंदावलेला',
     'status.trapped': 'जाळ्यात अडकलेला (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreMr = LoreTable(
     'ability.bite': 'चावा (न्यूट्रोफिल)',
     'ability.neutrophilBurst': 'आरोग्याच्या बदल्यात स्फोट (न्यूट्रोफिल)',
     'ability.net': 'DNA जाळे (NET)',
+    'biome.epithelium': 'त्वचा',
+    'biome.lung': 'फुफ्फुसे',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'कृत्रिम रंग (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreMr = LoreTable(
         'मजबूत, दुरून हल्ला करतो. वर्तुळ: ATP वापरून मारा. पुढे-मागे झटका: शत्रूंना ढकलणे.',
     'hero.neutrophil':
         'वेगवान पण नाजूक, जवळून चावतो. वर्तुळ: आरोग्य खर्च करणारा स्फोट. पुढे-मागे झटका: जाळे.',
+    'biome.epithelium':
+        'त्वचेवरील जखम, जीवाणूंनी भरलेली.',
+    'biome.lung':
+        'फ्लू पेशींच्या आत वाढतो. फुटण्याआधी त्यांना नष्ट कर.',
   },
 );

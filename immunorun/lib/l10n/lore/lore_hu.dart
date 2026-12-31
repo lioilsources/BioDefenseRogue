@@ -21,6 +21,9 @@ const LoreTable loreHu = LoreTable(
     'enemy.tank': 'Biofilm (staphylococcus-csomó)',
     'enemy.boss': 'Arany staphylococcus (főellenség)',
     'enemy.boss.phase2': 'Arany staphylococcus — második fázis',
+    'enemy.virus': 'Influenzavírus',
+    'enemy.boss.flu': 'Óriás influenzavírus (boss)',
+    'mechanic.infection': 'Fertőzött sejt',
     'status.opsonized': 'Megjelölt (opszonizált)',
     'status.slowed': 'Lelassított',
     'status.trapped': 'Hálóba akadt (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreHu = LoreTable(
     'ability.bite': 'Harapás (neutrofil)',
     'ability.neutrophilBurst': 'Kitörés életerőért (neutrofil)',
     'ability.net': 'DNS-háló (NET)',
+    'biome.epithelium': 'Bőr',
+    'biome.lung': 'Tüdő',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Hamis színek (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreHu = LoreTable(
         'Szívós, távolról támad. Kör: sortűz ATP-ért. Oda-vissza pöccintés: ellökés.',
     'hero.neutrophil':
         'Gyors és törékeny, közelről harap. Kör: életerőbe kerülő kitörés. Oda-vissza pöccintés: háló.',
+    'biome.epithelium':
+        'Baktériumokkal teli seb a bőrön.',
+    'biome.lung':
+        'Az influenza a sejtekben szaporodik. Pusztítsd el őket, mielőtt kipukkadnak.',
   },
 );

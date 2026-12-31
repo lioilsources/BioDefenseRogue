@@ -21,6 +21,9 @@ const LoreTable loreDe = LoreTable(
     'enemy.tank': 'Biofilm (Staphylokokken-Haufen)',
     'enemy.boss': 'Goldener Staphylokokkus (Boss)',
     'enemy.boss.phase2': 'Goldener Staphylokokkus — zweite Phase',
+    'enemy.virus': 'Grippevirus',
+    'enemy.boss.flu': 'Riesiges Grippevirus (Boss)',
+    'mechanic.infection': 'Infizierte Zelle',
     'status.opsonized': 'Markiert (opsoniert)',
     'status.slowed': 'Verlangsamt',
     'status.trapped': 'Im Netz gefangen (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreDe = LoreTable(
     'ability.bite': 'Biss (Neutrophiler)',
     'ability.neutrophilBurst': 'Burst gegen Leben (Neutrophiler)',
     'ability.net': 'DNA-Netz (NET)',
+    'biome.epithelium': 'Haut',
+    'biome.lung': 'Lunge',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falschfarben (REM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreDe = LoreTable(
         'Robust, greift aus der Ferne an. Kreis: Salve für ATP. Hin und zurück wischen: Rückstoß.',
     'hero.neutrophil':
         'Schnell und zerbrechlich, beißt aus der Nähe. Kreis: Burst, der Leben kostet. Hin und zurück wischen: Netz.',
+    'biome.epithelium':
+        'Eine Wunde in der Haut voller Bakterien.',
+    'biome.lung':
+        'Die Grippe vermehrt sich in Zellen. Zerstöre sie, bevor sie platzen.',
   },
 );

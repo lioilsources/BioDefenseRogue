@@ -21,6 +21,9 @@ const LoreTable loreEs = LoreTable(
     'enemy.tank': 'Biopelícula (racimo de estafilococos)',
     'enemy.boss': 'Estafilococo dorado (jefe)',
     'enemy.boss.phase2': 'Estafilococo dorado — segunda fase',
+    'enemy.virus': 'Virus de la gripe',
+    'enemy.boss.flu': 'Virus de la gripe gigante (jefe)',
+    'mechanic.infection': 'Célula infectada',
     'status.opsonized': 'Marcado (opsonizado)',
     'status.slowed': 'Ralentizado',
     'status.trapped': 'Atrapado en la red (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreEs = LoreTable(
     'ability.bite': 'Mordisco (neutrófilo)',
     'ability.neutrophilBurst': 'Estallido a cambio de salud (neutrófilo)',
     'ability.net': 'Red de ADN (NET)',
+    'biome.epithelium': 'Piel',
+    'biome.lung': 'Pulmones',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Colores falsos (MEB)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreEs = LoreTable(
         'Resistente, ataca a distancia. Círculo: salva por ATP. Desliza ida y vuelta: repulsión.',
     'hero.neutrophil':
         'Rápido y frágil, muerde de cerca. Círculo: estallido que cuesta salud. Desliza ida y vuelta: red.',
+    'biome.epithelium':
+        'Una herida en la piel llena de bacterias.',
+    'biome.lung':
+        'La gripe se multiplica dentro de las células. Destrúyelas antes de que revienten.',
   },
 );

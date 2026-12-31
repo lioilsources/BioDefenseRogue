@@ -9,6 +9,8 @@ lore:
   - room.elite
   - room.treasure
   - room.boss
+  - biome.epithelium
+  - biome.lung
 quiz:
   - question: Co je první hradba těla?
     answers:
@@ -75,6 +77,19 @@ ho vysmrkáš, vykašleš, nebo spolkneš. V žaludku pak většinu mikrobů zni
 
 ---
 
+## Plíce {#plice}
+
+Plíce jsou plné drobných váčků, skoro jako houba na mytí. Těmi si krev bere kyslík ze vzduchu.
+Stěna váčku je tenoučká, a tak je tu obrana důležitá. Makrofágy v plicích hlídají pořád.
+<!-- TODO-FACT: HOREJSI – plicní sklípky, tenká stěna, alveolární makrofágy -->
+
+> [!doopravdy]
+> Ve hře ničíš nakažené buňky v plicích sám. V těle to dělají hlavně NK buňky a cytotoxické
+> T buňky. Makrofág po nich uklízí.
+<!-- TODO-FACT: JANEWAY – zabíjení nakažených buněk NK a CD8 T buňkami, úklid makrofágy -->
+
+---
+
 ## Rána {#rana}
 
 Nejsnáz se nepřítel dostane dovnitř ranou. Stačí odřené koleno nebo tříska. Hradba má najednou díru
@@ -102,7 +117,7 @@ nepřátel víc, {{balance.eliteEnemyMultiplier|pct}} běžného počtu. „Lé�
 boje a vrátí ti {{balance.treasureHealAmount|int}} bodů zdraví.
 
 Na konci čeká „Boss“, hlavní nepřítel. Když ho porazíš, run končí výhrou. Místnosti jsou ve hře
-úseky tkáně a první z nich leží v epitelu.
+úseky tkáně. Začínáš v kůži.
 
 > [!doopravdy]
 > Ve hře je tkáň rozdělená na místnosti se dveřmi. Doopravdy tkáň žádné dveře nemá. Je to souvislá

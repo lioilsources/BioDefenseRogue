@@ -21,6 +21,9 @@ const LoreTable loreUr = LoreTable(
     'enemy.tank': 'بائیوفلم (اسٹیفیلوکوکس کا گچھا)',
     'enemy.boss': 'سنہری اسٹیفیلوکوکس (باس)',
     'enemy.boss.phase2': 'سنہری اسٹیفیلوکوکس — دوسرا مرحلہ',
+    'enemy.virus': 'فلو وائرس',
+    'enemy.boss.flu': 'دیوہیکل فلو وائرس (باس)',
+    'mechanic.infection': 'متاثرہ خلیہ',
     'status.opsonized': 'نشان زدہ (اوپسونائزڈ)',
     'status.slowed': 'سست',
     'status.trapped': 'جال میں پھنسا ہوا (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreUr = LoreTable(
     'ability.bite': 'کاٹ (نیوٹروفل)',
     'ability.neutrophilBurst': 'صحت کے بدلے دھماکا (نیوٹروفل)',
     'ability.net': 'DNA کا جال (NET)',
+    'biome.epithelium': 'جلد',
+    'biome.lung': 'پھیپھڑے',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'مصنوعی رنگ (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreUr = LoreTable(
         'مضبوط، دور سے حملہ کرتا ہے۔ دائرہ: ATP کے بدلے بوچھاڑ۔ آگے پیچھے جھٹکا: دشمنوں کو دھکیلنا۔',
     'hero.neutrophil':
         'تیز مگر نازک، قریب سے کاٹتا ہے۔ دائرہ: صحت کے بدلے دھماکا۔ آگے پیچھے جھٹکا: جال۔',
+    'biome.epithelium':
+        'جلد کا ایک زخم جو بیکٹیریا سے بھرا ہے۔',
+    'biome.lung':
+        'فلو خلیوں کے اندر بڑھتا ہے۔ پھٹنے سے پہلے انہیں تباہ کرو۔',
   },
 );

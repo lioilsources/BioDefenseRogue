@@ -10,6 +10,7 @@
 //   (06-sync ADR 0002, render v lore_text.dart); validateLore hlídá obojí.
 
 import '../config/balance_map.g.dart';
+import 'biome.dart';
 import 'damage.dart';
 import 'enemy_archetype.dart';
 import 'lore_text.dart';
@@ -168,6 +169,7 @@ final List<Enum> loreRequiredRefs = [
   ...RoomType.values,
   ...FeverZone.values,
   ...HeroId.values,
+  ...BiomeId.values,
 ];
 
 /// Ref existuje v kódu, ale nemá zatím gameplay → záznam musí být `planned`
@@ -177,7 +179,8 @@ bool? loreRefIsPlanned(Enum ref) => switch (ref) {
       StatusEffect() => statusBaseDuration(ref) == 0,
       // Hodnota těchto enumů existuje jen tehdy, když má gameplay (S5):
       // planned záznam s takovým ref se musí přepnout na live.
-      EnemyType() || UpgradeId() || RoomType() || FeverZone() || HeroId() => false,
+      EnemyType() || UpgradeId() || RoomType() || FeverZone() ||
+      HeroId() || BiomeId() => false,
       _ => null,
     };
 
@@ -487,6 +490,51 @@ const List<LoreEntry> allLore = [
     chapter:   BookChapter.nepratele,
     anchor:    'stafylokok',
     sourceRef: '$loreTodoFact: MIKRO – agr, quorum sensing S. aureus',
+  ),
+
+  // Plíce (domain/biome.dart)
+  LoreEntry(
+    id:        'enemy.virus',
+    kind:      LoreKind.enemy,
+    ref:       EnemyType.virus,
+    nameCz:    'Chřipkový virus',
+    dativeCz:  'chřipkovému viru',
+    inGameCz:  'Míří na tebe, nebo na zdravou buňku, podle toho, co je blíž.',
+    realityCz: 'Virus nemá motor ani cíl. Unáší ho vzduch a tekutina a buňky '
+               'se zachytí, až když do ní náhodou narazí.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.nepratele,
+    anchor:    'viry',
+    sourceRef: '$loreTodoFact: MIKRO – virus chřipky, přenos a vazba na buňku',
+  ),
+  LoreEntry(
+    id:        'enemy.boss.flu',
+    kind:      LoreKind.enemy,
+    ref:       EnemyType.fluBoss,
+    nameCz:    'Obří chřipkový virus (boss)',
+    dativeCz:  'obřímu chřipkovému viru',
+    inGameCz:  'Pluje za tebou a mění povrch: setřese značky a chvíli ho '
+               'skoro nic nezraní.',
+    realityCz: 'Virus se nezmění během boje. Povrch chřipky se mění drobnými '
+               'chybami při množení, hlavně mezi sezonami, a staré protilátky '
+               'pak pasují hůř.',
+    lie:       LieSize.large,
+    chapter:   BookChapter.nepratele,
+    anchor:    'viry',
+    sourceRef: '$loreTodoFact: MIKRO / SZU – antigenní drift chřipky',
+  ),
+  LoreEntry(
+    id:        'mechanic.infection',
+    kind:      LoreKind.mechanic,
+    nameCz:    'Nakažená buňka',
+    inGameCz:  'Virus vklouzne do buňky. Když ji nestihneš zničit, praskne '
+               'a vylezou z ní nové viry.',
+    realityCz: 'Trvá to hodiny, ne vteřiny, a z jedné buňky vyjdou tisíce virů. '
+               'U chřipky buňka nepraskne, viry se z ní postupně odlupují.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.nepratele,
+    anchor:    'viry',
+    sourceRef: '$loreTodoFact: MIKRO – množení chřipky v buňce, pučení virů',
   ),
 
   // ── Status efekty ─────────────────────────────────────────────────────────
@@ -857,6 +905,31 @@ const List<LoreEntry> allLore = [
     sourceRef: '$loreTodoFact: JANEWAY – NETóza',
   ),
 
+  // ── Biomy (domain/biome.dart) ─────────────────────────────────────────────
+  // inGameCz = text karty biomu v menu.
+  LoreEntry(
+    id:        'biome.epithelium',
+    kind:      LoreKind.biome,
+    ref:       BiomeId.epithelium,
+    nameCz:    'Kůže',
+    inGameCz:  'Rána v kůži plná bakterií.',
+    chapter:   BookChapter.teloHrad,
+    anchor:    'mistnosti',
+  ),
+  LoreEntry(
+    id:        'biome.lung',
+    kind:      LoreKind.biome,
+    ref:       BiomeId.lung,
+    nameCz:    'Plíce',
+    inGameCz:  'Chřipka se množí v buňkách. Znič je dřív, než prasknou.',
+    realityCz: 'Nakažené buňky v těle ničí hlavně NK buňky a cytotoxické '
+               'T buňky. Makrofág po nich spíš uklízí.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.teloHrad,
+    anchor:    'plice',
+    sourceRef: '$loreTodoFact: JANEWAY – zabíjení nakažených buněk, NK a CD8 T buňky',
+  ),
+
   // ── Zdroje ────────────────────────────────────────────────────────────────
   LoreEntry(
     id:        'resource.atp',
@@ -926,28 +999,11 @@ const List<LoreEntry> allLore = [
   ),
   // Biomy (PLAN §2)
   LoreEntry(
-    id:        'biome.epithelium',
-    kind:      LoreKind.biome,
-    status:    LoreStatus.planned,
-    nameCz:    'Epitel (biom)',
-    inGameCz:  'Plánováno: první biom, kůže a sliznice; dnes místnosti bez jména biomu.',
-    chapter:   BookChapter.teloHrad,
-    anchor:    'epitel',
-  ),
-  LoreEntry(
     id:        'biome.blood',
     kind:      LoreKind.biome,
     status:    LoreStatus.planned,
     nameCz:    'Krev (biom)',
     inGameCz:  'Plánováno: biom krevního řečiště.',
-    chapter:   BookChapter.teloHrad,
-  ),
-  LoreEntry(
-    id:        'biome.lung',
-    kind:      LoreKind.biome,
-    status:    LoreStatus.planned,
-    nameCz:    'Plíce (biom)',
-    inGameCz:  'Plánováno: biom plic, domov chřipky a plísní.',
     chapter:   BookChapter.teloHrad,
   ),
   LoreEntry(
@@ -959,15 +1015,6 @@ const List<LoreEntry> allLore = [
     chapter:   BookChapter.krvinky,
   ),
   // Bossové (SYSTEMS §2); stafylokok = enemy.boss (OQ-13)
-  LoreEntry(
-    id:        'enemy.boss.flu',
-    kind:      LoreKind.enemy,
-    status:    LoreStatus.planned,
-    nameCz:    'Chřipkový virus (boss)',
-    inGameCz:  'Plánováno: mění svůj vzhled (antigenní drift).',
-    chapter:   BookChapter.nepratele,
-    anchor:    'viry',
-  ),
   LoreEntry(
     id:        'enemy.boss.aspergillus',
     kind:      LoreKind.enemy,

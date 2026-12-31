@@ -21,6 +21,9 @@ const LoreTable loreRu = LoreTable(
     'enemy.tank': 'Биоплёнка (скопление стафилококков)',
     'enemy.boss': 'Золотистый стафилококк (босс)',
     'enemy.boss.phase2': 'Золотистый стафилококк — вторая фаза',
+    'enemy.virus': 'Вирус гриппа',
+    'enemy.boss.flu': 'Гигантский вирус гриппа (босс)',
+    'mechanic.infection': 'Заражённая клетка',
     'status.opsonized': 'Помечен (опсонизирован)',
     'status.slowed': 'Замедлен',
     'status.trapped': 'Пойман в сеть (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreRu = LoreTable(
     'ability.bite': 'Укус (нейтрофил)',
     'ability.neutrophilBurst': 'Взрыв ценой здоровья (нейтрофил)',
     'ability.net': 'Сеть из ДНК (NET)',
+    'biome.epithelium': 'Кожа',
+    'biome.lung': 'Лёгкие',
     'resource.atp': 'АТФ',
     'mechanic.microscope': 'Ложные цвета (СЭМ)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreRu = LoreTable(
         'Выносливый, атакует издалека. Круг: залп за ATP. Взмах туда и обратно: отталкивание.',
     'hero.neutrophil':
         'Быстрый и хрупкий, кусает вблизи. Круг: взрыв ценой здоровья. Взмах туда и обратно: сеть.',
+    'biome.epithelium':
+        'Рана на коже, полная бактерий.',
+    'biome.lung':
+        'Грипп размножается в клетках. Уничтожь их, пока они не лопнули.',
   },
 );

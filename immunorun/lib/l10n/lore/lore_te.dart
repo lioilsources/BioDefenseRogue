@@ -21,6 +21,9 @@ const LoreTable loreTe = LoreTable(
     'enemy.tank': 'బయోఫిల్మ్ (స్టాఫిలోకాకస్ గుత్తి)',
     'enemy.boss': 'బంగారు స్టాఫిలోకాకస్ (బాస్)',
     'enemy.boss.phase2': 'బంగారు స్టాఫిలోకాకస్ — రెండో దశ',
+    'enemy.virus': 'ఫ్లూ వైరస్',
+    'enemy.boss.flu': 'భారీ ఫ్లూ వైరస్ (బాస్)',
+    'mechanic.infection': 'సోకిన కణం',
     'status.opsonized': 'గుర్తించబడింది (ఆప్సొనైజ్డ్)',
     'status.slowed': 'నెమ్మదించింది',
     'status.trapped': 'వలలో చిక్కుకుంది (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreTe = LoreTable(
     'ability.bite': 'కాటు (న్యూట్రోఫిల్)',
     'ability.neutrophilBurst': 'ఆరోగ్యం ఖర్చయ్యే పేలుడు (న్యూట్రోఫిల్)',
     'ability.net': 'DNA వల (NET)',
+    'biome.epithelium': 'చర్మం',
+    'biome.lung': 'ఊపిరితిత్తులు',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'కృత్రిమ రంగులు (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreTe = LoreTable(
         'దృఢమైనది, దూరం నుంచి దాడి చేస్తుంది. వృత్తం: ATP ఖర్చుతో కాల్పులు. ముందుకు వెనక్కి ఫ్లిక్: శత్రువులను నెట్టడం.',
     'hero.neutrophil':
         'వేగవంతమైనది కానీ పెళుసు, దగ్గరి నుంచి కరుస్తుంది. వృత్తం: ఆరోగ్యం ఖర్చయ్యే పేలుడు. ముందుకు వెనక్కి ఫ్లిక్: వల.',
+    'biome.epithelium':
+        'బ్యాక్టీరియాతో నిండిన చర్మపు గాయం.',
+    'biome.lung':
+        'ఫ్లూ కణాల లోపల పెరుగుతుంది. అవి పగిలేలోపు నాశనం చెయ్యి.',
   },
 );

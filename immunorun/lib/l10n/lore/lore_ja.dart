@@ -21,6 +21,9 @@ const LoreTable loreJa = LoreTable(
     'enemy.tank': 'バイオフィルム（ブドウ球菌の塊）',
     'enemy.boss': '黄色ブドウ球菌（ボス）',
     'enemy.boss.phase2': '黄色ブドウ球菌 — 第2形態',
+    'enemy.virus': 'インフルエンザウイルス',
+    'enemy.boss.flu': '巨大インフルエンザウイルス（ボス）',
+    'mechanic.infection': '感染細胞',
     'status.opsonized': 'マーク済み（オプソニン化）',
     'status.slowed': '減速',
     'status.trapped': '網に捕まった（NET）',
@@ -47,6 +50,8 @@ const LoreTable loreJa = LoreTable(
     'ability.bite': 'かみつき（好中球）',
     'ability.neutrophilBurst': '体力と引き換えのバースト（好中球）',
     'ability.net': 'DNAの網（NET）',
+    'biome.epithelium': '皮膚',
+    'biome.lung': '肺',
     'resource.atp': 'ATP',
     'mechanic.microscope': '疑似カラー（SEM）',
   },
@@ -79,5 +84,9 @@ const LoreTable loreJa = LoreTable(
         '頑丈で、遠くから攻撃。円を描く：ATPを使う一斉射撃。往復フリック：押し返し。',
     'hero.neutrophil':
         '速いがもろく、近くでかみつく。円を描く：体力を使うバースト。往復フリック：網。',
+    'biome.epithelium':
+        '細菌だらけの皮膚の傷。',
+    'biome.lung':
+        'インフルエンザは細胞の中で増える。破裂する前に倒そう。',
   },
 );

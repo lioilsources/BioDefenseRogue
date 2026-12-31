@@ -21,6 +21,9 @@ const LoreTable loreBn = LoreTable(
     'enemy.tank': 'বায়োফিল্ম (স্ট্যাফাইলোকক্কাসের গুচ্ছ)',
     'enemy.boss': 'সোনালি স্ট্যাফাইলোকক্কাস (বস)',
     'enemy.boss.phase2': 'সোনালি স্ট্যাফাইলোকক্কাস — দ্বিতীয় পর্ব',
+    'enemy.virus': 'ফ্লু ভাইরাস',
+    'enemy.boss.flu': 'দৈত্যাকার ফ্লু ভাইরাস (বস)',
+    'mechanic.infection': 'সংক্রমিত কোষ',
     'status.opsonized': 'চিহ্নিত (অপসোনাইজড)',
     'status.slowed': 'ধীর',
     'status.trapped': 'জালে আটকা (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreBn = LoreTable(
     'ability.bite': 'কামড় (নিউট্রোফিল)',
     'ability.neutrophilBurst': 'স্বাস্থ্যের বিনিময়ে বিস্ফোরণ (নিউট্রোফিল)',
     'ability.net': 'ডিএনএ জাল (NET)',
+    'biome.epithelium': 'ত্বক',
+    'biome.lung': 'ফুসফুস',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'কৃত্রিম রং (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreBn = LoreTable(
         'শক্তপোক্ত, দূর থেকে আক্রমণ করে। বৃত্ত: ATP খরচে গোলাবর্ষণ। এদিক-ওদিক ঝটকা: শত্রুকে ঠেলে দেয়।',
     'hero.neutrophil':
         'দ্রুত কিন্তু ভঙ্গুর, কাছ থেকে কামড়ায়। বৃত্ত: স্বাস্থ্যের বিনিময়ে বিস্ফোরণ। এদিক-ওদিক ঝটকা: জাল।',
+    'biome.epithelium':
+        'ত্বকের একটি ক্ষত, ব্যাকটেরিয়ায় ভরা।',
+    'biome.lung':
+        'ফ্লু কোষের ভেতরে বংশবৃদ্ধি করে। ফেটে যাওয়ার আগে সেগুলো ধ্বংস করো।',
   },
 );

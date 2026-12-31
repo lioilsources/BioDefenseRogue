@@ -21,6 +21,9 @@ const LoreTable loreHi = LoreTable(
     'enemy.tank': 'बायोफ़िल्म (स्टैफ़िलोकोकस का गुच्छा)',
     'enemy.boss': 'सुनहरा स्टैफ़िलोकोकस (बॉस)',
     'enemy.boss.phase2': 'सुनहरा स्टैफ़िलोकोकस — दूसरा चरण',
+    'enemy.virus': 'फ्लू वायरस',
+    'enemy.boss.flu': 'विशाल फ्लू वायरस (बॉस)',
+    'mechanic.infection': 'संक्रमित कोशिका',
     'status.opsonized': 'चिह्नित (ऑप्सोनाइज़्ड)',
     'status.slowed': 'धीमा',
     'status.trapped': 'जाल में फँसा (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreHi = LoreTable(
     'ability.bite': 'काट (न्यूट्रोफ़िल)',
     'ability.neutrophilBurst': 'सेहत के बदले विस्फोट (न्यूट्रोफ़िल)',
     'ability.net': 'DNA जाल (NET)',
+    'biome.epithelium': 'त्वचा',
+    'biome.lung': 'फेफड़े',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'नकली रंग (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreHi = LoreTable(
         'मज़बूत, दूर से हमला करता है। गोला: ATP से बौछार। आगे-पीछे झटका: दुश्मनों को धकेलना।',
     'hero.neutrophil':
         'तेज़ पर नाज़ुक, पास से काटता है। गोला: सेहत के बदले विस्फोट। आगे-पीछे झटका: जाल।',
+    'biome.epithelium':
+        'त्वचा का घाव, बैक्टीरिया से भरा।',
+    'biome.lung':
+        'फ्लू कोशिकाओं के अंदर बढ़ता है। फटने से पहले उन्हें नष्ट करो।',
   },
 );

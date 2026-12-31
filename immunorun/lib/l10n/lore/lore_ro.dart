@@ -21,6 +21,9 @@ const LoreTable loreRo = LoreTable(
     'enemy.tank': 'Biofilm (grup de stafilococi)',
     'enemy.boss': 'Stafilococul auriu (boss)',
     'enemy.boss.phase2': 'Stafilococul auriu — faza a doua',
+    'enemy.virus': 'Virusul gripei',
+    'enemy.boss.flu': 'Virus gripal uriaș (boss)',
+    'mechanic.infection': 'Celulă infectată',
     'status.opsonized': 'Marcat (opsonizat)',
     'status.slowed': 'Încetinit',
     'status.trapped': 'Prins în plasă (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreRo = LoreTable(
     'ability.bite': 'Mușcătură (neutrofil)',
     'ability.neutrophilBurst': 'Explozie contra sănătate (neutrofil)',
     'ability.net': 'Plasă de ADN (NET)',
+    'biome.epithelium': 'Piele',
+    'biome.lung': 'Plămâni',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Culori false (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreRo = LoreTable(
         'Rezistent, atacă de la distanță. Cerc: salvă contra ATP. Glisare dus-întors: respingere.',
     'hero.neutrophil':
         'Rapid și fragil, mușcă de aproape. Cerc: explozie care costă sănătate. Glisare dus-întors: plasă.',
+    'biome.epithelium':
+        'O rană în piele plină de bacterii.',
+    'biome.lung':
+        'Gripa se înmulțește în celule. Distruge-le înainte să plesnească.',
   },
 );

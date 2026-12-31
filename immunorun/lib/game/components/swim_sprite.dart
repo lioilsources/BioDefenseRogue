@@ -4,6 +4,7 @@ import 'package:flame/components.dart';
 import 'package:flutter/painting.dart';
 
 import '../../config/balance.dart';
+import '../../domain/biome.dart';
 import '../../domain/hero.dart';
 
 /// Ikony herních entit v `assets/images/icons/`. Jediné místo s jejich id;
@@ -16,13 +17,20 @@ abstract final class GameIcons {
   static const stafylokok      = 'stafylokok';
   static const stafylokokFaze2 = 'stafylokok-faze2';
 
+  static const virus           = 'virus-chripka';
+
   static const all = [
-    makrofag, neutrofil, kok, biofilm, stafylokok, stafylokokFaze2,
+    makrofag, neutrofil, kok, biofilm, stafylokok, stafylokokFaze2, virus,
   ];
 
   static String hero(HeroId id) => switch (id) {
         HeroId.macrophage => makrofag,
         HeroId.neutrophil => neutrofil,
+      };
+
+  static String biome(BiomeId id) => switch (id) {
+        BiomeId.epithelium => kok,
+        BiomeId.lung       => virus,
       };
 
   /// Cesta relativní k `assets/images/` (konvence Flame `Images`).

@@ -125,12 +125,12 @@ abstract final class Balance {
 
   // ── Neutrofil (druhá postava) ──────────────────────────────────────────────
   // Rychlý a křehký: kouše zblízka, vzplanutí platí zdravím, síť platí ATP.
-  static const int    neutrophilMaxHp       = 75;
+  static const int    neutrophilMaxHp       = 85;
   static const double neutrophilSpeedMulti  = 1.3;    // × playerSpeed i driftSpeed
   static const double neutrophilSpriteHeight = 62.0;  // px, kulatá buňka: tělo ≈ hitbox
   static const double biteRate              = 4.0;    // kousnutí/s
   static const double biteRange             = 150.0;  // px od středu hráče ke středu cíle
-  static const double biteDamage            = 15.0;
+  static const double biteDamage            = 18.0;
   static const double biteFxRadius          = 20.0;   // px
   static const double biteFxLifetime        = 0.15;   // s
   static const Color  biteColor             = Color(0xFF7FF5E6);
@@ -184,7 +184,7 @@ abstract final class Balance {
   static const double bossPhase2HpFraction  = 0.5;    // HP pod 50 % → fáze 2
   static const double bossProjectileSpeed   = 360.0;  // px/s
   static const double bossProjectileRadius  = 10.0;   // px
-  static const double bossProjectileDamage  = 15.0;   // HP
+  static const double bossProjectileDamage  = 12.0;   // HP
   static const double bossProjectileLife    = 2.0;    // s
   static const double bossPhase2Spread      = 0.35;   // rad, úhel burstu
 
@@ -263,6 +263,45 @@ abstract final class Balance {
   static const int    memoryHpPerCell        = 2;    // +max HP za buňku
   static const int    memoryHpCap            = 30;   // strop bonusu HP
   static const double vaccinationDamageBonus = 1.15; // ×dmg proti typu, který tě zabil
+
+  // ── Biomy (domain/biome.dart) ─────────────────────────────────────────────
+  static const Color  epitheliumGround = Color(0xFF0D1F0D);
+  static const Color  epitheliumBorder = Color(0xFF2ECC71);
+  static const Color  lungGround       = Color(0xFF12142B);
+  static const Color  lungBorder       = Color(0xFF8E9BFF);
+  static const Color  lungTint         = Color(0xFF8088F0); // odstín textury arény
+  // Podíl virů mezi malými nepřáteli: v první místnosti jen viry, pak se
+  // k chřipce přidají bakterie.
+  static const List<double> lungVirusShare = [1.0, 0.6];
+  static const int    lungHostCells          = 2;     // zdravých buněk na začátku vlny
+  static const double hostCellRadius         = 30.0;  // px
+  static const double hostCellSpawnMin       = 220.0; // px od hráče
+  static const double hostCellSpawnMax       = 380.0; // px, na dostřel makrofága
+  static const Color  hostCellColor          = Color(0xFFA9B8FF);
+  static const Color  infectedCellColor      = Color(0xFFFF5A5A);
+  static const double infectedCellBurstTime  = 5.0;   // s do prasknutí
+  static const int    infectedCellBurstCount = 2;     // virů z jedné buňky
+  static const double infectedCellVirusHeight = 26.0; // px
+  static const double virusSpriteHeight      = 34.0;  // px
+  static const double biomeCardIconSize      = 32.0;  // pt, volba biomu v menu
+
+  // ── Boss: chřipkový virus ─────────────────────────────────────────────────
+  static const double fluBossSpriteHeight    = 104.0; // px
+  static const double fluDriftInterval       = 3.5;   // s mezi změnami povrchu
+  static const double fluPhase2DriftInterval = 2.8;   // s
+  static const double fluDisguiseDuration    = 1.0;   // s po změně skoro nezranitelný
+  static const double fluDisguiseDamageMulti = 0.25;
+  static const double fluDisguiseOpacity     = 0.55;
+  static const double fluPhase2SpeedMulti    = 1.7;
+  static const double fluDriftRingRadius     = 120.0; // px, jen vizuál
+  static const int    fluRingCount           = 18;    // částic v kruhu
+  static const double fluRingEchoDelay       = 0.5;   // s, druhý kruh ve fázi 2 jde do mezer
+  static const double fluRingSpeed           = 320.0; // px/s
+  static const int    fluBudCount            = 3;     // virů z povrchu ve fázi 2
+  static const int    fluMaxViruses          = 6;     // víc jich boss naráz nemá
+  static const List<Color> fluCoatColors = [
+    Color(0xFFFFFFFF), Color(0xFFFFC46B), Color(0xFFB98CFF), Color(0xFF7FE0C8),
+  ];
 
   // ── Audio ─────────────────────────────────────────────────────────────────
   static const double sfxMasterVolume = 0.5;  // 0..1

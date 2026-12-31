@@ -114,6 +114,8 @@ abstract class Enemy extends CircleComponent with CollisionCallbacks {
   /// Boss je na síť (NET) moc velký.
   bool get canBeTrapped => true;
 
+  void clearStatuses() => _statuses.clear();
+
   /// Aplikuj status — reaplikace obnoví trvání.
   void applyStatus(StatusEffect effect) {
     final duration = statusBaseDuration(effect);

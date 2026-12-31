@@ -21,6 +21,9 @@ const LoreTable loreKn = LoreTable(
     'enemy.tank': 'ಬಯೋಫಿಲ್ಮ್ (ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ ಗೊಂಚಲು)',
     'enemy.boss': 'ಚಿನ್ನದ ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ (ಬಾಸ್)',
     'enemy.boss.phase2': 'ಚಿನ್ನದ ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ — ಎರಡನೇ ಹಂತ',
+    'enemy.virus': 'ಫ್ಲೂ ವೈರಸ್',
+    'enemy.boss.flu': 'ದೈತ್ಯ ಫ್ಲೂ ವೈರಸ್ (ಬಾಸ್)',
+    'mechanic.infection': 'ಸೋಂಕಿತ ಕೋಶ',
     'status.opsonized': 'ಗುರುತಿಸಲಾಗಿದೆ (ಆಪ್ಸೊನೈಸ್ಡ್)',
     'status.slowed': 'ನಿಧಾನಗೊಂಡಿದೆ',
     'status.trapped': 'ಬಲೆಯಲ್ಲಿ ಸಿಲುಕಿದೆ (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreKn = LoreTable(
     'ability.bite': 'ಕಡಿತ (ನ್ಯೂಟ್ರೋಫಿಲ್)',
     'ability.neutrophilBurst': 'ಆರೋಗ್ಯಕ್ಕೆ ಬದಲಾಗಿ ಸ್ಫೋಟ (ನ್ಯೂಟ್ರೋಫಿಲ್)',
     'ability.net': 'DNA ಬಲೆ (NET)',
+    'biome.epithelium': 'ಚರ್ಮ',
+    'biome.lung': 'ಶ್ವಾಸಕೋಶ',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ಕೃತಕ ಬಣ್ಣಗಳು (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreKn = LoreTable(
         'ಗಟ್ಟಿಮುಟ್ಟು, ದೂರದಿಂದ ದಾಳಿ ಮಾಡುತ್ತದೆ. ವೃತ್ತ: ATP ಬಳಸಿ ಸುರಿಮಳೆ. ಹಿಂದೆ-ಮುಂದೆ ಫ್ಲಿಕ್: ಶತ್ರುಗಳನ್ನು ತಳ್ಳುತ್ತದೆ.',
     'hero.neutrophil':
         'ವೇಗದ ಆದರೆ ದುರ್ಬಲ, ಹತ್ತಿರದಿಂದ ಕಚ್ಚುತ್ತದೆ. ವೃತ್ತ: ಆರೋಗ್ಯ ವೆಚ್ಚದ ಸ್ಫೋಟ. ಹಿಂದೆ-ಮುಂದೆ ಫ್ಲಿಕ್: ಬಲೆ.',
+    'biome.epithelium':
+        'ಬ್ಯಾಕ್ಟೀರಿಯಾ ತುಂಬಿದ ಚರ್ಮದ ಗಾಯ.',
+    'biome.lung':
+        'ಫ್ಲೂ ಕೋಶಗಳ ಒಳಗೆ ಹೆಚ್ಚುತ್ತದೆ. ಅವು ಒಡೆಯುವ ಮೊದಲು ನಾಶಮಾಡು.',
   },
 );

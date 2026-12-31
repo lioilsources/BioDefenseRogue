@@ -21,6 +21,9 @@ const LoreTable loreAr = LoreTable(
     'enemy.tank': 'غشاء حيوي (تجمع مكورات عنقودية)',
     'enemy.boss': 'المكورة العنقودية الذهبية (الزعيم)',
     'enemy.boss.phase2': 'المكورة العنقودية الذهبية — المرحلة الثانية',
+    'enemy.virus': 'فيروس الإنفلونزا',
+    'enemy.boss.flu': 'فيروس إنفلونزا عملاق (الزعيم)',
+    'mechanic.infection': 'خلية مصابة',
     'status.opsonized': 'موسوم (مُطهّى)',
     'status.slowed': 'مُبطّأ',
     'status.trapped': 'عالق في الشبكة (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreAr = LoreTable(
     'ability.bite': 'عضة (العدلة)',
     'ability.neutrophilBurst': 'انفجار مقابل الصحة (العدلة)',
     'ability.net': 'شبكة من الحمض النووي (NET)',
+    'biome.epithelium': 'الجلد',
+    'biome.lung': 'الرئتان',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ألوان زائفة (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreAr = LoreTable(
         'متينة وتهاجم من بعيد. دائرة: وابل مقابل ATP. نقرة ذهابًا وإيابًا: دفع الأعداء.',
     'hero.neutrophil':
         'سريعة وهشة وتعض من قرب. دائرة: انفجار مقابل الصحة. نقرة ذهابًا وإيابًا: شبكة.',
+    'biome.epithelium':
+        'جرح في الجلد مليء بالبكتيريا.',
+    'biome.lung':
+        'تتكاثر الإنفلونزا داخل الخلايا. دمّرها قبل أن تنفجر.',
   },
 );

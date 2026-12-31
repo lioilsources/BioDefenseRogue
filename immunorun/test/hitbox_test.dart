@@ -2,9 +2,12 @@ import 'package:flame/collisions.dart';
 import 'package:flame/components.dart';
 import 'package:flame/game.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:immunorun/game/components/enemies/flu_boss.dart';
+import 'package:immunorun/game/components/enemies/infected_cell.dart';
 import 'package:immunorun/game/components/enemies/mini_boss.dart';
 import 'package:immunorun/game/components/enemies/swarmer.dart';
 import 'package:immunorun/game/components/enemies/tank.dart';
+import 'package:immunorun/game/components/enemies/virus.dart';
 import 'package:immunorun/game/components/player/player.dart';
 import 'package:immunorun/game/components/player/player_controller.dart';
 import 'package:immunorun/game/components/projectile.dart';
@@ -55,6 +58,11 @@ void main() {
         feverGetter:     () => FeverController().snapshot,
         onPlayerContact: () {},
       )));
+  test('virus', () => expectCentered(
+      Virus(player: player, onPlayerContact: () {}, onInfect: (_) {})));
+  test('nakažená buňka', () => expectCentered(InfectedCell(onBurst: (_) {})));
+  test('boss chřipka', () => expectCentered(
+      FluBoss(player: player, onPlayerContact: () {}, onBud: (_) {})));
   test('projektil hráče', () => expectCentered(
       Projectile(velocity: Vector2(1, 0))));
   test('projektil bosse', () => expectCentered(BossProjectile(

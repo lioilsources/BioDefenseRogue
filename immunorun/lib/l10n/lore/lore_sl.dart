@@ -21,6 +21,9 @@ const LoreTable loreSl = LoreTable(
     'enemy.tank': 'Biofilm (skupek stafilokokov)',
     'enemy.boss': 'Zlati stafilokok (šef)',
     'enemy.boss.phase2': 'Zlati stafilokok — druga faza',
+    'enemy.virus': 'Virus gripe',
+    'enemy.boss.flu': 'Velikanski virus gripe (šef)',
+    'mechanic.infection': 'Okužena celica',
     'status.opsonized': 'Označen (opsoniziran)',
     'status.slowed': 'Upočasnjen',
     'status.trapped': 'Ujet v mrežo (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreSl = LoreTable(
     'ability.bite': 'Ugriz (nevtrofilec)',
     'ability.neutrophilBurst': 'Izbruh za zdravje (nevtrofilec)',
     'ability.net': 'Mreža iz DNK (NET)',
+    'biome.epithelium': 'Koža',
+    'biome.lung': 'Pljuča',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Lažne barve (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreSl = LoreTable(
         'Vzdržljiv, napada od daleč. Krog: salva za ATP. Zamah sem in tja: odboj.',
     'hero.neutrophil':
         'Hiter in krhek, grize od blizu. Krog: izbruh, ki stane zdravje. Zamah sem in tja: mreža.',
+    'biome.epithelium':
+        'Rana v koži, polna bakterij.',
+    'biome.lung':
+        'Gripa se množi v celicah. Uniči jih, preden počijo.',
   },
 );

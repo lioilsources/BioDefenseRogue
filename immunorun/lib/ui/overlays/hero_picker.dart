@@ -7,8 +7,8 @@ import '../../domain/lore.dart';
 import '../../game/components/swim_sprite.dart';
 import '../../game/immuno_game.dart';
 import '../../l10n/lore_l10n.dart';
-import '../hero_unlocks.dart';
 import '../meta_providers.dart';
+import '../unlocks.dart';
 
 /// Volba postavy v menu. Dokud je odemčený jen makrofág, nezabere nic.
 class HeroPicker extends ConsumerWidget {
@@ -22,7 +22,7 @@ class HeroPicker extends ConsumerWidget {
     if (unlocked.length < 2) return const SizedBox.shrink();
     final chosen = ref.watch(metaProvider.select((m) => m.hero));
     final active =
-        isHeroUnlocked(unlocked, chosen) ? chosen : HeroId.macrophage;
+        unlocked.contains(chosen) ? chosen : HeroId.macrophage;
     return Padding(
       padding: const EdgeInsets.only(top: 18),
       child: Column(
@@ -32,7 +32,7 @@ class HeroPicker extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               for (final id in HeroId.values)
-                if (isHeroUnlocked(unlocked, id))
+                if (unlocked.contains(id))
                   _HeroCard(
                     id:       id,
                     selected: id == active,

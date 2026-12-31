@@ -21,6 +21,9 @@ const LoreTable loreGu = LoreTable(
     'enemy.tank': 'બાયોફિલ્મ (સ્ટેફાયલોકોકસનો ઝૂમખો)',
     'enemy.boss': 'સોનેરી સ્ટેફાયલોકોકસ (બોસ)',
     'enemy.boss.phase2': 'સોનેરી સ્ટેફાયલોકોકસ — બીજો તબક્કો',
+    'enemy.virus': 'ફ્લૂ વાયરસ',
+    'enemy.boss.flu': 'વિશાળ ફ્લૂ વાયરસ (બોસ)',
+    'mechanic.infection': 'ચેપગ્રસ્ત કોષ',
     'status.opsonized': 'ચિહ્નિત (ઓપ્સોનાઇઝ્ડ)',
     'status.slowed': 'ધીમું',
     'status.trapped': 'જાળમાં ફસાયેલ (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreGu = LoreTable(
     'ability.bite': 'બચકું (ન્યુટ્રોફિલ)',
     'ability.neutrophilBurst': 'આરોગ્યના બદલે વિસ્ફોટ (ન્યુટ્રોફિલ)',
     'ability.net': 'DNA જાળ (NET)',
+    'biome.epithelium': 'ત્વચા',
+    'biome.lung': 'ફેફસાં',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'કૃત્રિમ રંગો (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreGu = LoreTable(
         'મજબૂત, દૂરથી હુમલો કરે છે. વર્તુળ: ATP ખર્ચીને મારો. આગળ-પાછળ ઝટકો: દુશ્મનને ધકેલે.',
     'hero.neutrophil':
         'ઝડપી પણ નાજુક, નજીકથી બચકું ભરે છે. વર્તુળ: આરોગ્યના બદલે વિસ્ફોટ. આગળ-પાછળ ઝટકો: જાળ.',
+    'biome.epithelium':
+        'ત્વચા પરનો ઘા, બેક્ટેરિયાથી ભરેલો.',
+    'biome.lung':
+        'ફ્લૂ કોષોની અંદર વધે છે. ફાટે તે પહેલાં તેમનો નાશ કર.',
   },
 );

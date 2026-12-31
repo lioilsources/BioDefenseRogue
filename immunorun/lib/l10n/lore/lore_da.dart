@@ -21,6 +21,9 @@ const LoreTable loreDa = LoreTable(
     'enemy.tank': 'Biofilm (klynge af stafylokokker)',
     'enemy.boss': 'Gylden stafylokok (boss)',
     'enemy.boss.phase2': 'Gylden stafylokok — anden fase',
+    'enemy.virus': 'Influenzavirus',
+    'enemy.boss.flu': 'Kæmpe influenzavirus (boss)',
+    'mechanic.infection': 'Inficeret celle',
     'status.opsonized': 'Mærket (opsoniseret)',
     'status.slowed': 'Bremset',
     'status.trapped': 'Fanget i nettet (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreDa = LoreTable(
     'ability.bite': 'Bid (neutrofil)',
     'ability.neutrophilBurst': 'Udbrud for liv (neutrofil)',
     'ability.net': 'DNA-net (NET)',
+    'biome.epithelium': 'Hud',
+    'biome.lung': 'Lunger',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falske farver (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreDa = LoreTable(
         'Hårdfør, angriber på afstand. Cirkel: salve for ATP. Svip frem og tilbage: frastødning.',
     'hero.neutrophil':
         'Hurtig og skrøbelig, bider tæt på. Cirkel: udbrud, der koster liv. Svip frem og tilbage: net.',
+    'biome.epithelium':
+        'Et sår i huden fuldt af bakterier.',
+    'biome.lung':
+        'Influenzaen formerer sig inde i celler. Ødelæg dem, før de brister.',
   },
 );

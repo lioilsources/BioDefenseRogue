@@ -21,6 +21,9 @@ const LoreTable loreCa = LoreTable(
     'enemy.tank': 'Biofilm (grup d\'estafilococs)',
     'enemy.boss': 'Estafilococ daurat (cap)',
     'enemy.boss.phase2': 'Estafilococ daurat — segona fase',
+    'enemy.virus': 'Virus de la grip',
+    'enemy.boss.flu': 'Virus de la grip gegant (cap)',
+    'mechanic.infection': 'Cèl·lula infectada',
     'status.opsonized': 'Marcat (opsonitzat)',
     'status.slowed': 'Alentit',
     'status.trapped': 'Atrapat a la xarxa (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreCa = LoreTable(
     'ability.bite': 'Mossegada (neutròfil)',
     'ability.neutrophilBurst': 'Esclat a canvi de salut (neutròfil)',
     'ability.net': 'Xarxa d’ADN (NET)',
+    'biome.epithelium': 'Pell',
+    'biome.lung': 'Pulmons',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Colors falsos (MEB)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreCa = LoreTable(
         'Resistent, ataca de lluny. Cercle: salva per ATP. Lliscada d’anada i tornada: repulsió.',
     'hero.neutrophil':
         'Ràpid i fràgil, mossega de prop. Cercle: esclat a canvi de salut. Lliscada d’anada i tornada: xarxa.',
+    'biome.epithelium':
+        'Una ferida a la pell plena de bacteris.',
+    'biome.lung':
+        'La grip es multiplica dins les cèl·lules. Destrueix-les abans que rebentin.',
   },
 );

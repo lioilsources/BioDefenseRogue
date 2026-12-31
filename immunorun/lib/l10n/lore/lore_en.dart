@@ -21,6 +21,9 @@ const LoreTable loreEn = LoreTable(
     'enemy.tank': 'Biofilm (staphylococcus cluster)',
     'enemy.boss': 'Golden staph (boss)',
     'enemy.boss.phase2': 'Golden staph — second phase',
+    'enemy.virus': 'Flu virus',
+    'enemy.boss.flu': 'Giant flu virus (boss)',
+    'mechanic.infection': 'Infected cell',
     'status.opsonized': 'Tagged (opsonized)',
     'status.slowed': 'Slowed',
     'status.trapped': 'Caught in the net (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreEn = LoreTable(
     'ability.bite': 'Bite (neutrophil)',
     'ability.neutrophilBurst': 'Burst for health (neutrophil)',
     'ability.net': 'DNA net (NET)',
+    'biome.epithelium': 'Skin',
+    'biome.lung': 'Lungs',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'False colors (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreEn = LoreTable(
         'Tough, attacks from a distance. Circle: salvo for ATP. Flick back and forth: knockback.',
     'hero.neutrophil':
         'Fast and fragile, bites up close. Circle: burst that costs health. Flick back and forth: net.',
+    'biome.epithelium':
+        'A wound in the skin, full of bacteria.',
+    'biome.lung':
+        'The flu multiplies inside cells. Destroy them before they burst.',
   },
 );

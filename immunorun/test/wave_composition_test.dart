@@ -7,9 +7,9 @@ void main() {
   group('composeWave', () {
     test('boss a treasure nespawní nic', () {
       expect(composeWave(roomType: RoomType.boss, difficulty: 3),
-          (swarmers: 0, tanks: 0));
+          (swarmers: 0, tanks: 0, viruses: 0));
       expect(composeWave(roomType: RoomType.treasure, difficulty: 3),
-          (swarmers: 0, tanks: 0));
+          (swarmers: 0, tanks: 0, viruses: 0));
     });
 
     test('první místnost bez tanků', () {
