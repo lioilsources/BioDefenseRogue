@@ -23,6 +23,7 @@ const LoreTable loreSl = LoreTable(
     'enemy.boss.phase2': 'Zlati stafilokok — druga faza',
     'status.opsonized': 'Označen (opsoniziran)',
     'status.slowed': 'Upočasnjen',
+    'status.trapped': 'Ujet v mrežo (NET)',
     'damage.kinetic': 'Fizična škoda',
     'damage.inflammatory': 'Vnetna škoda',
     'mechanic.fever': 'Vročina',
@@ -41,6 +42,11 @@ const LoreTable loreSl = LoreTable(
     'ability.chargeDash': 'Panožice (nabit sunek)',
     'ability.oxidativeBurst': 'Oksidativni izbruh (ROS)',
     'ability.lysozymeBurst': 'Lizocimska salva',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Nevtrofilec',
+    'ability.bite': 'Ugriz (nevtrofilec)',
+    'ability.neutrophilBurst': 'Izbruh za zdravje (nevtrofilec)',
+    'ability.net': 'Mreža iz DNK (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Lažne barve (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreSl = LoreTable(
         'Vsak premagan val ti povrne {{balance.hojeniHealPerWave|int}} zdravja.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} škode pulza oksidativnega izbruha.',
+    'hero.macrophage':
+        'Vzdržljiv, napada od daleč. Krog: salva za ATP. Zamah sem in tja: odboj.',
+    'hero.neutrophil':
+        'Hiter in krhek, grize od blizu. Krog: izbruh, ki stane zdravje. Zamah sem in tja: mreža.',
   },
 );

@@ -23,6 +23,9 @@ class MiniBoss extends Enemy {
   final FeverSnapshot Function() feverGetter;
   final void Function()          onPlayerContact;
 
+  @override
+  bool get canBeTrapped => false;
+
   int    _phase        = 1;
   double _orbitAngle   = 0;
   double _fireCooldown = 0;

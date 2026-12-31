@@ -23,6 +23,7 @@ const LoreTable loreNl = LoreTable(
     'enemy.boss.phase2': 'Gouden stafylokok — tweede fase',
     'status.opsonized': 'Gemarkeerd (geopsoniseerd)',
     'status.slowed': 'Vertraagd',
+    'status.trapped': 'Gevangen in het net (NET)',
     'damage.kinetic': 'Fysieke schade',
     'damage.inflammatory': 'Ontstekingsschade',
     'mechanic.fever': 'Koorts',
@@ -41,6 +42,11 @@ const LoreTable loreNl = LoreTable(
     'ability.chargeDash': 'Schijnvoetjes (geladen dash)',
     'ability.oxidativeBurst': 'Oxidatieve uitbarsting (ROS)',
     'ability.lysozymeBurst': 'Lysozymsalvo',
+    'hero.macrophage': 'Macrofaag',
+    'hero.neutrophil': 'Neutrofiel',
+    'ability.bite': 'Beet (neutrofiel)',
+    'ability.neutrophilBurst': 'Uitbarsting voor gezondheid (neutrofiel)',
+    'ability.net': 'DNA-net (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Valse kleuren (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreNl = LoreTable(
         'Elke verslagen golf geeft je {{balance.hojeniHealPerWave|int}} levenspunten terug.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} schade door de puls van de oxidatieve uitbarsting.',
+    'hero.macrophage':
+        'Taai, valt aan van een afstand. Cirkel: salvo voor ATP. Heen en weer vegen: terugstoot.',
+    'hero.neutrophil':
+        'Snel en breekbaar, bijt van dichtbij. Cirkel: uitbarsting die gezondheid kost. Heen en weer vegen: net.',
   },
 );

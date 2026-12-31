@@ -4,7 +4,7 @@
     "url": "http://${SPARK_HOST}:8091/nim/flux-schnell",
     "model": "flux-schnell (NIM)",
     "license": "Apache-2.0",
-    "license_verified": false,
+    "license_verified": true,
     "steps": 4,
     "windows": [
       [

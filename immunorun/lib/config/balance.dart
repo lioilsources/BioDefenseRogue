@@ -123,6 +123,30 @@ abstract final class Balance {
   static const Color  projectileColor     = Color(0xFFF1C40F); // žlutá
   static const Color  projectileCritColor = Color(0xFFE74C3C); // červená (hyper krit)
 
+  // ── Neutrofil (druhá postava) ──────────────────────────────────────────────
+  // Rychlý a křehký: kouše zblízka, vzplanutí platí zdravím, síť platí ATP.
+  static const int    neutrophilMaxHp       = 75;
+  static const double neutrophilSpeedMulti  = 1.3;    // × playerSpeed i driftSpeed
+  static const double neutrophilSpriteHeight = 62.0;  // px, kulatá buňka: tělo ≈ hitbox
+  static const double biteRate              = 4.0;    // kousnutí/s
+  static const double biteRange             = 150.0;  // px od středu hráče ke středu cíle
+  static const double biteDamage            = 15.0;
+  static const double biteFxRadius          = 20.0;   // px
+  static const double biteFxLifetime        = 0.15;   // s
+  static const Color  biteColor             = Color(0xFF7FF5E6);
+  static const int    burstHpCost           = 10;     // vzplanutí; poslední zdraví nevezme
+  static const double burstDamage           = 30.0;
+  static const double burstRadius           = 210.0;  // px
+  static const double burstCooldown         = 1.0;    // s mezi dvěma vzplanutími
+  static const double burstFxLifetime       = 0.35;   // s
+  static const Color  burstColor            = Color(0xFFFF8A5C);
+  static const double netAtpCost            = 35.0;
+  static const double netRadius             = 130.0;  // px
+  static const double netDuration           = 3.5;    // s, jak dlouho síť drží
+  static const double trappedDuration       = 0.3;    // s, síť ho každý snímek obnovuje
+  static const Color  netColor              = Color(0xFFB8F4FF);
+  static const double heroCardIconSize      = 56.0;   // pt, volba postavy v menu
+
   // ── Swarmer ───────────────────────────────────────────────────────────────
   static const double swarmerContactInterval = 0.6; // s mezi kontaktními zásahy
 

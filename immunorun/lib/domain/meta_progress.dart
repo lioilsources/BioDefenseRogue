@@ -5,6 +5,7 @@ import 'dart:math';
 
 import '../config/balance.dart';
 import 'enemy_archetype.dart';
+import 'hero.dart';
 import 'lore.dart';
 
 class MetaProgress {
@@ -18,6 +19,7 @@ class MetaProgress {
     this.lastChapter,
     this.quizDone         = const {},
     this.tutorialDone     = false,
+    this.hero             = HeroId.macrophage,
   });
 
   final int     memoryCells;
@@ -35,6 +37,8 @@ class MetaProgress {
   final Set<String> quizDone;
   /// Návod gest v první místnosti už proběhl.
   final bool    tutorialDone;
+  /// Vybraná postava. Jestli ji hráč smí použít, řeší hero_unlocks.dart.
+  final HeroId  hero;
 
   static const empty = MetaProgress();
 
@@ -53,6 +57,7 @@ class MetaProgress {
     String?  lastChapter,
     Set<String>? quizDone,
     bool?    tutorialDone,
+    HeroId?  hero,
   }) =>
       MetaProgress(
         memoryCells: memoryCells ?? this.memoryCells,
@@ -66,6 +71,7 @@ class MetaProgress {
         lastChapter:  lastChapter ?? this.lastChapter,
         quizDone:     quizDone ?? this.quizDone,
         tutorialDone: tutorialDone ?? this.tutorialDone,
+        hero:         hero ?? this.hero,
       );
 
   Map<String, Object?> toMap() => {
@@ -78,6 +84,7 @@ class MetaProgress {
         'lastChapter':      lastChapter,
         'quizDone':         quizDone.toList()..sort(),
         'tutorialDone':     tutorialDone,
+        'hero':             hero.name,
       };
 
   factory MetaProgress.fromMap(Map<String, Object?> map) => MetaProgress(
@@ -92,6 +99,7 @@ class MetaProgress {
         // Kdo hrál před návodem, gesta už zná.
         tutorialDone:     (map['tutorialDone'] as bool?) ??
             ((map['totalRuns'] as int?) ?? 0) > 0,
+        hero:             heroIdFromName(map['hero'] as String?),
       );
 }
 

@@ -23,6 +23,7 @@ const LoreTable loreHe = LoreTable(
     'enemy.boss.phase2': 'סטפילוקוק זהוב — שלב שני',
     'status.opsonized': 'מסומן (מאופסן)',
     'status.slowed': 'מואט',
+    'status.trapped': 'לכוד ברשת (NET)',
     'damage.kinetic': 'נזק פיזי',
     'damage.inflammatory': 'נזק דלקתי',
     'mechanic.fever': 'חום',
@@ -41,6 +42,11 @@ const LoreTable loreHe = LoreTable(
     'ability.chargeDash': 'רגלים מדומות (זינוק טעון)',
     'ability.oxidativeBurst': 'התפרצות חמצונית (ROS)',
     'ability.lysozymeBurst': 'מטח ליזוזים',
+    'hero.macrophage': 'מקרופאג',
+    'hero.neutrophil': 'נויטרופיל',
+    'ability.bite': 'נשיכה (נויטרופיל)',
+    'ability.neutrophilBurst': 'התפרצות תמורת בריאות (נויטרופיל)',
+    'ability.net': 'רשת DNA‏ (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'צבעים מלאכותיים (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreHe = LoreTable(
         'כל גל שמנצחים מחזיר {{balance.hojeniHealPerWave|int}} חיים.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} לנזק של פעימת ההתפרצות החמצונית.',
+    'hero.macrophage':
+        'עמיד, תוקף מרחוק. עיגול: מטח תמורת ATP. החלקה הלוך ושוב: הדיפה.',
+    'hero.neutrophil':
+        'מהיר ושברירי, נושך מקרוב. עיגול: התפרצות שעולה בבריאות. החלקה הלוך ושוב: רשת.',
   },
 );

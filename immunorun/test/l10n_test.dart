@@ -28,7 +28,8 @@ void main() {
 
   test('tabulky překládají všechny live pojmy a věty karet', () {
     final live   = lore.entries.where((e) => e.status == LoreStatus.live);
-    final cards  = live.where((e) => e.kind == LoreKind.upgrade);
+    final cards  = live.where((e) =>
+        e.kind == LoreKind.upgrade || e.kind == LoreKind.hero);
     for (final MapEntry(key: locale, value: t) in loreTables.entries) {
       for (final e in live) {
         expect(t.names[e.id], isNotNull, reason: '$locale: ${e.id}');

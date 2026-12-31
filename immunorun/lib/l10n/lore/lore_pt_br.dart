@@ -23,6 +23,7 @@ const LoreTable lorePtBr = LoreTable(
     'enemy.boss.phase2': 'Estafilococo dourado — segunda fase',
     'status.opsonized': 'Marcado (opsonizado)',
     'status.slowed': 'Lento',
+    'status.trapped': 'Preso na rede (NET)',
     'damage.kinetic': 'Dano físico',
     'damage.inflammatory': 'Dano inflamatório',
     'mechanic.fever': 'Febre',
@@ -41,6 +42,11 @@ const LoreTable lorePtBr = LoreTable(
     'ability.chargeDash': 'Pseudópodes (investida carregada)',
     'ability.oxidativeBurst': 'Explosão oxidativa (ROS)',
     'ability.lysozymeBurst': 'Rajada de lisozima',
+    'hero.macrophage': 'Macrófago',
+    'hero.neutrophil': 'Neutrófilo',
+    'ability.bite': 'Mordida (neutrófilo)',
+    'ability.neutrophilBurst': 'Explosão em troca de vida (neutrófilo)',
+    'ability.net': 'Rede de DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Cores falsas (MEV)',
   },
@@ -69,5 +75,9 @@ const LoreTable lorePtBr = LoreTable(
         'Cada onda vencida devolve {{balance.hojeniHealPerWave|int}} de vida.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} de dano do pulso da explosão oxidativa.',
+    'hero.macrophage':
+        'Resistente, ataca de longe. Círculo: rajada por ATP. Deslize de ida e volta: repulsão.',
+    'hero.neutrophil':
+        'Rápido e frágil, morde de perto. Círculo: explosão que custa vida. Deslize de ida e volta: rede.',
   },
 );

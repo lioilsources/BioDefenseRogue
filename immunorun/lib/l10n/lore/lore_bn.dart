@@ -23,6 +23,7 @@ const LoreTable loreBn = LoreTable(
     'enemy.boss.phase2': 'সোনালি স্ট্যাফাইলোকক্কাস — দ্বিতীয় পর্ব',
     'status.opsonized': 'চিহ্নিত (অপসোনাইজড)',
     'status.slowed': 'ধীর',
+    'status.trapped': 'জালে আটকা (NET)',
     'damage.kinetic': 'শারীরিক ক্ষতি',
     'damage.inflammatory': 'প্রদাহজনিত ক্ষতি',
     'mechanic.fever': 'জ্বর',
@@ -41,6 +42,11 @@ const LoreTable loreBn = LoreTable(
     'ability.chargeDash': 'ক্ষণপদ (চার্জ ড্যাশ)',
     'ability.oxidativeBurst': 'অক্সিডেটিভ বিস্ফোরণ (ROS)',
     'ability.lysozymeBurst': 'লাইসোজাইম ঝাঁক',
+    'hero.macrophage': 'ম্যাক্রোফেজ',
+    'hero.neutrophil': 'নিউট্রোফিল',
+    'ability.bite': 'কামড় (নিউট্রোফিল)',
+    'ability.neutrophilBurst': 'স্বাস্থ্যের বিনিময়ে বিস্ফোরণ (নিউট্রোফিল)',
+    'ability.net': 'ডিএনএ জাল (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'কৃত্রিম রং (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreBn = LoreTable(
         'প্রতিটি ঢেউ শেষ করলে {{balance.hojeniHealPerWave|int}} স্বাস্থ্য ফিরে পাও।',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} অক্সিডেটিভ বিস্ফোরণের পালসের ক্ষতি।',
+    'hero.macrophage':
+        'শক্তপোক্ত, দূর থেকে আক্রমণ করে। বৃত্ত: ATP খরচে গোলাবর্ষণ। এদিক-ওদিক ঝটকা: শত্রুকে ঠেলে দেয়।',
+    'hero.neutrophil':
+        'দ্রুত কিন্তু ভঙ্গুর, কাছ থেকে কামড়ায়। বৃত্ত: স্বাস্থ্যের বিনিময়ে বিস্ফোরণ। এদিক-ওদিক ঝটকা: জাল।',
   },
 );

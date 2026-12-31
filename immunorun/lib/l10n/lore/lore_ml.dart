@@ -23,6 +23,7 @@ const LoreTable loreMl = LoreTable(
     'enemy.boss.phase2': 'സ്വർണ സ്റ്റഫൈലോകോക്കസ് — രണ്ടാം ഘട്ടം',
     'status.opsonized': 'അടയാളപ്പെടുത്തിയത് (ഓപ്സണൈസ്ഡ്)',
     'status.slowed': 'മന്ദഗതിയിലായി',
+    'status.trapped': 'വലയിൽ കുടുങ്ങി (NET)',
     'damage.kinetic': 'ശാരീരിക കേട്',
     'damage.inflammatory': 'വീക്ക കേട്',
     'mechanic.fever': 'പനി',
@@ -41,6 +42,11 @@ const LoreTable loreMl = LoreTable(
     'ability.chargeDash': 'കപടപാദങ്ങൾ (ചാർജ് ഡാഷ്)',
     'ability.oxidativeBurst': 'ഓക്സിഡേറ്റീവ് സ്ഫോടനം (ROS)',
     'ability.lysozymeBurst': 'ലൈസോസൈം വർഷം',
+    'hero.macrophage': 'മാക്രോഫേജ്',
+    'hero.neutrophil': 'ന്യൂട്രോഫിൽ',
+    'ability.bite': 'കടി (ന്യൂട്രോഫിൽ)',
+    'ability.neutrophilBurst': 'ആരോഗ്യം ചെലവാക്കുന്ന സ്ഫോടനം (ന്യൂട്രോഫിൽ)',
+    'ability.net': 'DNA വല (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'കൃത്രിമ നിറങ്ങൾ (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreMl = LoreTable(
         'തീർക്കുന്ന ഓരോ തരംഗവും {{balance.hojeniHealPerWave|int}} ആരോഗ്യം തിരികെ തരും.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ഓക്സിഡേറ്റീവ് സ്ഫോടന സ്പന്ദനത്തിന്റെ കേട്.',
+    'hero.macrophage':
+        'കരുത്തൻ, ദൂരെനിന്ന് ആക്രമിക്കുന്നു. വൃത്തം: ATP ഉപയോഗിച്ച് വെടിയുതിർക്കൽ. മുന്നോട്ടും പിന്നോട്ടും ഫ്ലിക്ക്: ശത്രുക്കളെ തള്ളിമാറ്റൽ.',
+    'hero.neutrophil':
+        'വേഗമുണ്ട്, പക്ഷേ ദുർബലം; അടുത്തുനിന്ന് കടിക്കുന്നു. വൃത്തം: ആരോഗ്യം ചെലവാക്കുന്ന സ്ഫോടനം. മുന്നോട്ടും പിന്നോട്ടും ഫ്ലിക്ക്: വല.',
   },
 );

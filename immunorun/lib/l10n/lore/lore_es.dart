@@ -23,6 +23,7 @@ const LoreTable loreEs = LoreTable(
     'enemy.boss.phase2': 'Estafilococo dorado — segunda fase',
     'status.opsonized': 'Marcado (opsonizado)',
     'status.slowed': 'Ralentizado',
+    'status.trapped': 'Atrapado en la red (NET)',
     'damage.kinetic': 'Daño físico',
     'damage.inflammatory': 'Daño inflamatorio',
     'mechanic.fever': 'Fiebre',
@@ -41,6 +42,11 @@ const LoreTable loreEs = LoreTable(
     'ability.chargeDash': 'Pseudópodos (embestida cargada)',
     'ability.oxidativeBurst': 'Estallido oxidativo (ROS)',
     'ability.lysozymeBurst': 'Salva de lisozima',
+    'hero.macrophage': 'Macrófago',
+    'hero.neutrophil': 'Neutrófilo',
+    'ability.bite': 'Mordisco (neutrófilo)',
+    'ability.neutrophilBurst': 'Estallido a cambio de salud (neutrófilo)',
+    'ability.net': 'Red de ADN (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Colores falsos (MEB)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreEs = LoreTable(
         'Cada oleada superada te devuelve {{balance.hojeniHealPerWave|int}} de vida.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} de daño del pulso del estallido oxidativo.',
+    'hero.macrophage':
+        'Resistente, ataca a distancia. Círculo: salva por ATP. Desliza ida y vuelta: repulsión.',
+    'hero.neutrophil':
+        'Rápido y frágil, muerde de cerca. Círculo: estallido que cuesta salud. Desliza ida y vuelta: red.',
   },
 );

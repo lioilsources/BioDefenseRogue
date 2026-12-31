@@ -4,15 +4,21 @@ title: "Bílé krvinky: tým obránců"
 part: 2
 palette: sky
 hero: 02-bile-krvinky-hero.webp
-lore: []
+lore:
+  - hero.macrophage
+  - hero.neutrophil
+  - ability.bite
+  - ability.neutrophilBurst
+  - ability.net
+  - status.trapped
 quiz:
-  - question: Která buňka je ve hře ty?
+  - question: Za kterou buňku ve hře začínáš?
     answers:
       - text: Makrofág.
         correct: true
       - text: Červená krvinka.
       - text: Nervová buňka.
-    why: Ve hře hraješ za makrofág, velkého žrouta, který hlídá v tkáních.
+    why: Začínáš jako makrofág, velký žrout, který hlídá v tkáních.
   - question: Čím se liší získaná imunita od vrozené?
     answers:
       - text: Učí se a pamatuje si.
@@ -31,7 +37,7 @@ quiz:
 
 ## Tým obránců {#tym}
 
-Ve hře jsi makrofág a bojuješ sám. V těle ale pracuje celý tým. Jeho členům se říká **bílé krvinky|bila-krvinka**. Najdeš je v krvi i v tkáních.
+Ve hře bojuješ sám. V těle ale pracuje celý tým. Jeho členům se říká **bílé krvinky|bila-krvinka**. Najdeš je v krvi i v tkáních.
 <!-- TODO-FACT: HOREJSI – leukocyty v krvi a v tkáních -->
 
 Každý druh má jiné povolání. Jedni hlídají, jiní uklízejí. Další volají posily nebo si pamatují
@@ -52,7 +58,7 @@ Makrofág taky uklízí. Pohltí staré a poškozené buňky. Když najde nepř�
 a přivolá další obránce.
 <!-- TODO-FACT: JANEWAY – úklid odumřelých buněk, cytokiny a přivolání dalších buněk -->
 
-> [!zvedave]
+> [!vedel]
 > V krvi koluje menší buňka, monocyt. Když opustí cévu a usadí se v tkáni, změní se v makrofág.
 > Vědci dnes ví, že část makrofágů žije v tkáních už od narození. Ty monocyt nepotřebují a obnovují
 > se samy.
@@ -64,17 +70,21 @@ a přivolá další obránce.
 
 ![Neutrofil: kulatá buňka se zvrásněným povrchem](icon:neutrofil)
 
-Ve hře neutrofil zatím nepotkáš. V těle je to ale nejčastější bílá krvinka v krvi. **Neutrofil**
-je rychlý. Při infekci dorazí na místo mezi prvními a pohlcuje bakterie.
+**Neutrofil** je nejčastější bílá krvinka v krvi a je rychlý. Při infekci dorazí na místo mezi prvními a pohlcuje bakterie.
 <!-- TODO-FACT: HOREJSI – neutrofily jako nejpočetnější leukocyty v krvi, první na místě infekce -->
 
 Žije jen krátce, jen pár dní. Tělo jich proto vyrábí obrovské množství, každý den znovu.
 <!-- TODO-FACT: JANEWAY – krátká životnost neutrofilů, denní produkce v kostní dřeni -->
 
-> [!vedel]
-> Neutrofil umí vyhodit síť z vlastní DNA. DNA je látka, ve které buňka nosí svůj návod. Do sítě se
-> chytí bakterie a neutrofil je v ní udrží. Vědci ji objevili teprve nedávno.
+Neutrofil umí vyhodit síť z vlastní DNA. DNA je látka, ve které buňka nosí svůj návod. Do sítě se
+chytí bakterie. Vědci ji objevili teprve nedávno.
 <!-- TODO-FACT: JANEWAY – neutrofilní extracelulární sítě (NET), rok objevu -->
+
+> [!doopravdy]
+> Herní neutrofil kouše, za {{balance.burstHpCost|int}} zdraví vzplane a hází jednu síť za druhou.
+> Skutečný nemá zuby: bakterii pohltí celou. Jeho kyslíkové zbraně ale opravdu škodí i jemu a okolí.
+> A když vyhodí síť, většinou sám zahyne.
+<!-- TODO-FACT: JANEWAY – neutrofily: fagocytóza, degranulace a poškození tkáně, NETóza -->
 
 ---
 
@@ -106,7 +116,6 @@ konkrétního nepřítele a pamatuje si ho. Když přijde znovu, zasáhne rychle
 <!-- TODO-FACT: HOREJSI – získaná imunita, nástup během dnů, imunologická paměť -->
 
 > [!doopravdy]
-> Ve hře makrofág bojuje sám. Doopravdy nikdy nebojuje sám. Celý tým pracuje najednou a buňky si
-> posílají zprávy. Makrofág přivolá neutrofily. Dendritická buňka probudí T buňky a B buňky vyrobí
-> protilátky. Žádná buňka nevyhraje sama.
+> Ve hře bojuje jedna buňka. Doopravdy pracuje celý tým najednou a buňky si posílají zprávy.
+> Makrofág přivolá neutrofily. Dendritická buňka probudí T buňky a B buňky vyrobí protilátky.
 <!-- TODO-FACT: JANEWAY – spolupráce vrozené a získané imunity, role dendritických buněk -->

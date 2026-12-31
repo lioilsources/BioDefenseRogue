@@ -23,6 +23,7 @@ const LoreTable loreOr = LoreTable(
     'enemy.boss.phase2': 'ସୁନେଲି ଷ୍ଟାଫିଲୋକକସ୍ — ଦ୍ୱିତୀୟ ପର୍ଯ୍ୟାୟ',
     'status.opsonized': 'ଚିହ୍ନିତ (ଅପସୋନାଇଜଡ୍)',
     'status.slowed': 'ମନ୍ଥର',
+    'status.trapped': 'ଜାଲରେ ଫସିଛି (NET)',
     'damage.kinetic': 'ଶାରୀରିକ କ୍ଷତି',
     'damage.inflammatory': 'ପ୍ରଦାହ କ୍ଷତି',
     'mechanic.fever': 'ଜ୍ୱର',
@@ -41,6 +42,11 @@ const LoreTable loreOr = LoreTable(
     'ability.chargeDash': 'ଛଦ୍ମପାଦ (ଚାର୍ଜ ଡ୍ୟାସ୍)',
     'ability.oxidativeBurst': 'ଅକ୍ସିଡେଟିଭ୍ ବିସ୍ଫୋରଣ (ROS)',
     'ability.lysozymeBurst': 'ଲାଇସୋଜାଇମ୍ ବର୍ଷା',
+    'hero.macrophage': 'ମାକ୍ରୋଫେଜ',
+    'hero.neutrophil': 'ନ୍ୟୁଟ୍ରୋଫିଲ',
+    'ability.bite': 'କାମୁଡ଼ା (ନ୍ୟୁଟ୍ରୋଫିଲ)',
+    'ability.neutrophilBurst': 'ସ୍ୱାସ୍ଥ୍ୟ ବଦଳରେ ବିସ୍ଫୋରଣ (ନ୍ୟୁଟ୍ରୋଫିଲ)',
+    'ability.net': 'DNA ଜାଲ (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'କୃତ୍ରିମ ରଙ୍ଗ (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreOr = LoreTable(
         'ଶେଷ କରିଥିବା ପ୍ରତ୍ୟେକ ଲହର {{balance.hojeniHealPerWave|int}} ସ୍ୱାସ୍ଥ୍ୟ ଫେରାଏ।',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ଅକ୍ସିଡେଟିଭ୍ ବିସ୍ଫୋରଣ ତରଙ୍ଗର କ୍ଷତି।',
+    'hero.macrophage':
+        'ମଜବୁତ, ଦୂରରୁ ଆକ୍ରମଣ କରେ। ବୃତ୍ତ: ATP ବଦଳରେ ଗୁଳିବର୍ଷା। ଆଗପଛ ଝଟକା: ଶତ୍ରୁଙ୍କୁ ଠେଲିବା।',
+    'hero.neutrophil':
+        'ଦ୍ରୁତ କିନ୍ତୁ ଦୁର୍ବଳ, ପାଖରୁ କାମୁଡ଼େ। ବୃତ୍ତ: ସ୍ୱାସ୍ଥ୍ୟ ବଦଳରେ ବିସ୍ଫୋରଣ। ଆଗପଛ ଝଟକା: ଜାଲ।',
   },
 );

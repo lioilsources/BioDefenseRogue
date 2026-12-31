@@ -23,6 +23,7 @@ const LoreTable loreRo = LoreTable(
     'enemy.boss.phase2': 'Stafilococul auriu — faza a doua',
     'status.opsonized': 'Marcat (opsonizat)',
     'status.slowed': 'Încetinit',
+    'status.trapped': 'Prins în plasă (NET)',
     'damage.kinetic': 'Daune fizice',
     'damage.inflammatory': 'Daune inflamatorii',
     'mechanic.fever': 'Febră',
@@ -41,6 +42,11 @@ const LoreTable loreRo = LoreTable(
     'ability.chargeDash': 'Pseudopode (salt încărcat)',
     'ability.oxidativeBurst': 'Explozie oxidativă (ROS)',
     'ability.lysozymeBurst': 'Salvă de lizozim',
+    'hero.macrophage': 'Macrofag',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Mușcătură (neutrofil)',
+    'ability.neutrophilBurst': 'Explozie contra sănătate (neutrofil)',
+    'ability.net': 'Plasă de ADN (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Culori false (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreRo = LoreTable(
         'Fiecare val învins îți redă {{balance.hojeniHealPerWave|int}} viață.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} daune din pulsul exploziei oxidative.',
+    'hero.macrophage':
+        'Rezistent, atacă de la distanță. Cerc: salvă contra ATP. Glisare dus-întors: respingere.',
+    'hero.neutrophil':
+        'Rapid și fragil, mușcă de aproape. Cerc: explozie care costă sănătate. Glisare dus-întors: plasă.',
   },
 );

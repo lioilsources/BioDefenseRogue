@@ -151,8 +151,8 @@ Stav milníků oproti plánu:
 - Generování běží na SPARKu (`art/icons/`, `art/book/gen.py`, adresa přes `SPARK_HOST`). Bez
   přístupu k němu připrav prompty a zapojení do kódu za existující ikony, obrázky dodá vlastník.
 - Každý nový soubor v `assets/images/` potřebuje řádek v `assets/CREDITS.md`.
-- `art/book/manifest.json` má `license_verified: false` (OQ-2). Ověření licencí modelů je podmínka
-  veřejného vydání, ne testovacích buildů.
+- Licence modelů (OQ-2) ověřeny 2026-12-31 na Hugging Face: FLUX.1-schnell i Qwen-Image Apache-2.0
+  (`art/book/manifest.json` má `license_verified: true`).
 - Pořadí: karty místností (hráč je vidí po každé místnosti) → FX → pozadí → menu.
 
 ## 4. Etapa C — kniha k veřejnému vydání

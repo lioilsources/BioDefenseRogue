@@ -23,6 +23,7 @@ const LoreTable loreZh = LoreTable(
     'enemy.boss.phase2': '金黄色葡萄球菌 — 第二阶段',
     'status.opsonized': '已标记（被调理）',
     'status.slowed': '减速',
+    'status.trapped': '被网困住（NET）',
     'damage.kinetic': '物理伤害',
     'damage.inflammatory': '炎症伤害',
     'mechanic.fever': '发烧',
@@ -41,6 +42,11 @@ const LoreTable loreZh = LoreTable(
     'ability.chargeDash': '伪足（蓄力冲刺）',
     'ability.oxidativeBurst': '氧化爆发（ROS）',
     'ability.lysozymeBurst': '溶菌酶齐射',
+    'hero.macrophage': '巨噬细胞',
+    'hero.neutrophil': '中性粒细胞',
+    'ability.bite': '撕咬（中性粒细胞）',
+    'ability.neutrophilBurst': '以生命换取的爆发（中性粒细胞）',
+    'ability.net': 'DNA 之网（NET）',
     'resource.atp': 'ATP',
     'mechanic.microscope': '伪彩色（SEM）',
   },
@@ -69,5 +75,9 @@ const LoreTable loreZh = LoreTable(
         '每清除一波敌人恢复 {{balance.hojeniHealPerWave|int}} 点生命。',
     'upgrade.nadph':
         '氧化爆发脉冲伤害 {{balance.nadphPulseMulti|pctDelta}}。',
+    'hero.macrophage':
+        '坚韧，远程攻击。画圈：消耗 ATP 齐射。来回轻扫：击退敌人。',
+    'hero.neutrophil':
+        '迅速但脆弱，近身撕咬。画圈：消耗生命的爆发。来回轻扫：撒网。',
   },
 );

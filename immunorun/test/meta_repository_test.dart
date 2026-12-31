@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:immunorun/data/meta_repository.dart';
+import 'package:immunorun/domain/hero.dart';
 import 'package:immunorun/domain/meta_progress.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -27,12 +28,14 @@ void main() {
         bookFontStep:     1,
         seenLore:         {'enemy.swarmer'},
         lastChapter:      '03-nepratele',
+        hero:             HeroId.neutrophil,
       );
       await repo.save(meta);
       final loaded = await repo.load();
       expect(loaded.bookFontStep, 1);
       expect(loaded.seenLore, {'enemy.swarmer'});
       expect(loaded.lastChapter, '03-nepratele');
+      expect(loaded.hero, HeroId.neutrophil);
       expect(loaded.memoryCells, 7);
       expect(loaded.totalRuns, 3);
       expect(loaded.wins, 1);

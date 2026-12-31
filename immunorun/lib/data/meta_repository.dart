@@ -3,6 +3,7 @@
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../domain/hero.dart';
 import '../domain/meta_progress.dart';
 
 abstract class MetaRepository {
@@ -20,6 +21,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
   static const _kLastChap = 'meta.lastChapter';
   static const _kQuizDone = 'meta.quizDone';
   static const _kTutorial = 'meta.tutorialDone';
+  static const _kHero     = 'meta.hero';
 
   @override
   Future<MetaProgress> load() async {
@@ -36,6 +38,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
       // Kdo hrál před návodem, gesta už zná.
       tutorialDone:     prefs.getBool(_kTutorial) ??
           (prefs.getInt(_kRuns) ?? 0) > 0,
+      hero:             heroIdFromName(prefs.getString(_kHero)),
     );
   }
 
@@ -49,6 +52,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
     await prefs.setStringList(_kSeenLore, progress.seenLore.toList()..sort());
     await prefs.setStringList(_kQuizDone, progress.quizDone.toList()..sort());
     await prefs.setBool(_kTutorial, progress.tutorialDone);
+    await prefs.setString(_kHero, progress.hero.name);
     final last = progress.lastChapter;
     if (last == null) {
       await prefs.remove(_kLastChap);

@@ -25,6 +25,14 @@ void main() {
       expect(damageTakenMultiOf(statuses), 1.0);
     });
 
+    test('trapped zastaví cíl i se zpomalením', () {
+      final statuses = [
+        ActiveStatus(effect: StatusEffect.slowed, duration: 1.0),
+        ActiveStatus(effect: StatusEffect.trapped, duration: 1.0),
+      ];
+      expect(speedMultiOf(statuses), 0.0);
+    });
+
     test('výchozí trvání dle Balance; neimplementované efekty 0', () {
       expect(statusBaseDuration(StatusEffect.opsonized),
           Balance.opsonizedDuration);

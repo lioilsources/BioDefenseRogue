@@ -11,6 +11,7 @@ import '../../l10n/lore_l10n.dart';
 import '../../liveops/review_prompt.dart';
 import '../meta_providers.dart';
 import 'game_button.dart';
+import 'hero_picker.dart';
 import 'screen_background.dart';
 
 /// Hlavní menu — overlay, ne route (viz UX doc §12).
@@ -57,6 +58,7 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
                 );
               },
             ),
+            HeroPicker(game: game),
             const SizedBox(height: 24),
             GameButton(
               fontSize:  20,

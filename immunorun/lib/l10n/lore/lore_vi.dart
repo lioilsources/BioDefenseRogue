@@ -23,6 +23,7 @@ const LoreTable loreVi = LoreTable(
     'enemy.boss.phase2': 'Tụ cầu vàng — giai đoạn hai',
     'status.opsonized': 'Bị đánh dấu (opsonin hóa)',
     'status.slowed': 'Bị làm chậm',
+    'status.trapped': 'Mắc lưới (NET)',
     'damage.kinetic': 'Sát thương vật lý',
     'damage.inflammatory': 'Sát thương viêm',
     'mechanic.fever': 'Sốt',
@@ -41,6 +42,11 @@ const LoreTable loreVi = LoreTable(
     'ability.chargeDash': 'Chân giả (lướt tích lực)',
     'ability.oxidativeBurst': 'Bùng nổ oxy hóa (ROS)',
     'ability.lysozymeBurst': 'Loạt bắn lysozyme',
+    'hero.macrophage': 'Đại thực bào',
+    'hero.neutrophil': 'Bạch cầu trung tính',
+    'ability.bite': 'Cú cắn (bạch cầu trung tính)',
+    'ability.neutrophilBurst': 'Bùng nổ đổi bằng máu (bạch cầu trung tính)',
+    'ability.net': 'Lưới DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Màu giả (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreVi = LoreTable(
         'Mỗi đợt vượt qua hồi {{balance.hojeniHealPerWave|int}} máu.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} sát thương của xung bùng nổ oxy hóa.',
+    'hero.macrophage':
+        'Bền bỉ, tấn công từ xa. Vòng tròn: loạt bắn tốn ATP. Vuốt tới lui: đẩy lùi.',
+    'hero.neutrophil':
+        'Nhanh nhưng mỏng manh, cắn ở cự ly gần. Vòng tròn: bùng nổ tốn máu. Vuốt tới lui: lưới.',
   },
 );

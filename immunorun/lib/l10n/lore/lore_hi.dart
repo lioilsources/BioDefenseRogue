@@ -23,6 +23,7 @@ const LoreTable loreHi = LoreTable(
     'enemy.boss.phase2': 'सुनहरा स्टैफ़िलोकोकस — दूसरा चरण',
     'status.opsonized': 'चिह्नित (ऑप्सोनाइज़्ड)',
     'status.slowed': 'धीमा',
+    'status.trapped': 'जाल में फँसा (NET)',
     'damage.kinetic': 'शारीरिक नुकसान',
     'damage.inflammatory': 'सूजन से नुकसान',
     'mechanic.fever': 'बुखार',
@@ -41,6 +42,11 @@ const LoreTable loreHi = LoreTable(
     'ability.chargeDash': 'कूटपाद (चार्ज डैश)',
     'ability.oxidativeBurst': 'ऑक्सीडेटिव विस्फोट (ROS)',
     'ability.lysozymeBurst': 'लाइसोज़ाइम बौछार',
+    'hero.macrophage': 'मैक्रोफ़ेज',
+    'hero.neutrophil': 'न्यूट्रोफ़िल',
+    'ability.bite': 'काट (न्यूट्रोफ़िल)',
+    'ability.neutrophilBurst': 'सेहत के बदले विस्फोट (न्यूट्रोफ़िल)',
+    'ability.net': 'DNA जाल (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'नकली रंग (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreHi = LoreTable(
         'हर लहर पूरी होने पर {{balance.hojeniHealPerWave|int}} सेहत लौटती है।',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ऑक्सीडेटिव विस्फोट की तरंग का नुकसान।',
+    'hero.macrophage':
+        'मज़बूत, दूर से हमला करता है। गोला: ATP से बौछार। आगे-पीछे झटका: दुश्मनों को धकेलना।',
+    'hero.neutrophil':
+        'तेज़ पर नाज़ुक, पास से काटता है। गोला: सेहत के बदले विस्फोट। आगे-पीछे झटका: जाल।',
   },
 );

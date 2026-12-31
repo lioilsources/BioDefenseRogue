@@ -3,11 +3,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:immunorun/domain/hero.dart';
 import 'package:immunorun/domain/meta_progress.dart';
+import 'package:immunorun/domain/lore.dart';
 import 'package:immunorun/game/immuno_game.dart';
 import 'package:immunorun/game/systems/tutorial_controller.dart';
 import 'package:immunorun/game/systems/wave_controller.dart';
 import 'package:immunorun/l10n/app_localizations.dart';
+import 'package:immunorun/l10n/lore_l10n.dart';
+import 'package:immunorun/ui/hero_unlocks.dart';
 import 'package:immunorun/ui/hud/hud_overlay.dart';
 import 'package:immunorun/ui/hud/thermometer.dart';
 import 'package:immunorun/ui/overlays/main_menu_overlay.dart';
@@ -69,6 +73,38 @@ void main() {
     await tester.pump();
     expect(find.text('VLNA 1'), findsOneWidget);
   });
+
+  for (final lang in ['cs', 'de', 'ta']) {
+    for (final size in const [Size(360, 640), Size(667, 375)]) {
+      testWidgets('volba postavy ($lang, ${size.width.toInt()}×${size.height.toInt()}): '
+          'zamčená se neukáže, odemčená se vejde', (tester) async {
+        loreLocale = lang;
+        addTearDown(() => loreLocale = 'cs');
+        final game = ImmunoGame(
+          providerContainer: ProviderContainer(),
+          initialMeta: const MetaProgress(memoryCells: 9),
+        );
+        final c = await _pump(tester, size, MainMenuOverlay(game: game), lang);
+        final names = [
+          for (final id in HeroId.values) lore.byRef(id).name,
+        ];
+        for (final n in names) {
+          expect(find.text(n), findsNothing);
+        }
+
+        c.read(heroUnlocksProvider.notifier).set({HeroId.neutrophil});
+        await tester.pump();
+        expect(tester.takeException(), isNull);
+        for (final n in names) {
+          final r = tester.getRect(find.text(n));
+          expect((Offset.zero & size).contains(r.topLeft), isTrue);
+          expect((Offset.zero & size).contains(r.bottomRight), isTrue);
+        }
+        await tester.tap(find.text(names.last));
+        expect(game.meta.hero, HeroId.neutrophil);
+      });
+    }
+  }
 
   final screens = <String, Widget Function(ImmunoGame)>{
     'menu':  (g) => MainMenuOverlay(game: g),

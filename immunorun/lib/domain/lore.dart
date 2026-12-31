@@ -14,6 +14,7 @@ import 'damage.dart';
 import 'enemy_archetype.dart';
 import 'lore_text.dart';
 import 'fever_zone.dart';
+import 'hero.dart';
 import 'room_type.dart';
 import 'status_effects.dart';
 import 'upgrade.dart';
@@ -166,6 +167,7 @@ final List<Enum> loreRequiredRefs = [
   ...DamageType.values,
   ...RoomType.values,
   ...FeverZone.values,
+  ...HeroId.values,
 ];
 
 /// Ref existuje v kódu, ale nemá zatím gameplay → záznam musí být `planned`
@@ -175,7 +177,7 @@ bool? loreRefIsPlanned(Enum ref) => switch (ref) {
       StatusEffect() => statusBaseDuration(ref) == 0,
       // Hodnota těchto enumů existuje jen tehdy, když má gameplay (S5):
       // planned záznam s takovým ref se musí přepnout na live.
-      EnemyType() || UpgradeId() || RoomType() || FeverZone() => false,
+      EnemyType() || UpgradeId() || RoomType() || FeverZone() || HeroId() => false,
       _ => null,
     };
 
@@ -527,11 +529,14 @@ const List<LoreEntry> allLore = [
     id:        'status.trapped',
     kind:      LoreKind.status,
     ref:       StatusEffect.trapped,
-    status:    LoreStatus.planned,
     nameCz:    'Chycený v síti (NET)',
-    inGameCz:  'Plánováno: neutrofilní síť drží cíl na místě.',
+    inGameCz:  'Cíl se nehne z místa, dokud síť drží.',
+    realityCz: 'Bakterie se do sítě přilepí, ale často neuvízne jen tak: látky '
+               'v síti ji zároveň ničí. Některé bakterie síť umí rozstříhat.',
+    lie:       LieSize.small,
     chapter:   BookChapter.krvinky,
     anchor:    'neutrofil',
+    sourceRef: '$loreTodoFact: JANEWAY – NET, antimikrobiální látky, DNázy bakterií',
   ),
   LoreEntry(
     id:        'status.stunned',
@@ -784,6 +789,74 @@ const List<LoreEntry> allLore = [
     sourceRef: '$loreTodoFact: JANEWAY – sekrece makrofágů, NO',
   ),
 
+  // ── Postavy (domain/hero.dart) ────────────────────────────────────────────
+  // inGameCz = text karty postavy v menu.
+  LoreEntry(
+    id:        'hero.macrophage',
+    kind:      LoreKind.hero,
+    ref:       HeroId.macrophage,
+    nameCz:    'Makrofág',
+    inGameCz:  'Odolný, útočí na dálku. Kruh: salva za ATP. Švih tam a zpět: '
+               'odražení.',
+    realityCz: 'Makrofág na dálku neútočí, nepřítele musí obejmout a pohltit.',
+    lie:       LieSize.large,
+    chapter:   BookChapter.krvinky,
+    anchor:    'makrofag',
+    sourceRef: '$loreTodoFact: JANEWAY – makrofágy, fagocytóza',
+  ),
+  LoreEntry(
+    id:        'hero.neutrophil',
+    kind:      LoreKind.hero,
+    ref:       HeroId.neutrophil,
+    nameCz:    'Neutrofil',
+    inGameCz:  'Rychlý a křehký, kouše zblízka. Kruh: vzplanutí za zdraví. '
+               'Švih tam a zpět: síť.',
+    realityCz: 'Neutrofil nebojuje sám, k infekci jich přiběhnou celé zástupy '
+               'a po práci zahynou.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.krvinky,
+    anchor:    'neutrofil',
+    sourceRef: '$loreTodoFact: JANEWAY – neutrofily, počet a krátký život',
+  ),
+  LoreEntry(
+    id:        'ability.bite',
+    kind:      LoreKind.ability,
+    nameCz:    'Kousnutí (neutrofil)',
+    inGameCz:  'Neutrofil sám rychle kouše nejbližšího nepřítele, ale jen '
+               'zblízka.',
+    realityCz: 'Neutrofil nemá zuby. Bakterii pohltí celou a rozloží ji uvnitř.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.krvinky,
+    anchor:    'neutrofil',
+    sourceRef: '$loreTodoFact: JANEWAY – neutrofily, fagocytóza',
+  ),
+  LoreEntry(
+    id:        'ability.neutrophilBurst',
+    kind:      LoreKind.ability,
+    nameCz:    'Vzplanutí za zdraví (neutrofil)',
+    inGameCz:  'Kruhové gesto: výbuch kolem tebe zraní všechny blízko a stojí '
+               'tě {{balance.burstHpCost|int}} zdraví.',
+    realityCz: 'Reaktivní kyslík tvoří neutrofil hlavně uvnitř, u pohlcené '
+               'bakterie. Vlastní zbraně ale opravdu poškozují i jeho a okolí.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.krvinky,
+    anchor:    'neutrofil',
+    sourceRef: '$loreTodoFact: JANEWAY – oxidativní vzplanutí neutrofilů, degranulace',
+  ),
+  LoreEntry(
+    id:        'ability.net',
+    kind:      LoreKind.ability,
+    nameCz:    'Síť z DNA (NET)',
+    inGameCz:  'Švih tam a zpět: na místě zůstane síť, která nepřátele chvíli '
+               'drží. Stojí ATP, na bosse nestačí.',
+    realityCz: 'Neutrofil při vyhození sítě většinou zahyne, takže to neumí '
+               'opakovat.',
+    lie:       LieSize.large,
+    chapter:   BookChapter.krvinky,
+    anchor:    'neutrofil',
+    sourceRef: '$loreTodoFact: JANEWAY – NETóza',
+  ),
+
   // ── Zdroje ────────────────────────────────────────────────────────────────
   LoreEntry(
     id:        'resource.atp',
@@ -816,24 +889,6 @@ const List<LoreEntry> allLore = [
 
   // ── Roadmapa (06-sync S5): planned, bez ref; ref + live až s kódem ─────────
   // Postavy (architecture/SYSTEMS §3)
-  LoreEntry(
-    id:        'hero.neutrophil',
-    kind:      LoreKind.hero,
-    status:    LoreStatus.planned,
-    nameCz:    'Neutrofil (postava)',
-    inGameCz:  'Plánováno: rychlý obránce, který první přiběhne a umí vyhodit síť z DNA.',
-    chapter:   BookChapter.krvinky,
-    anchor:    'neutrofil',
-  ),
-  LoreEntry(
-    id:        'hero.macrophage',
-    kind:      LoreKind.hero,
-    status:    LoreStatus.planned,
-    nameCz:    'Makrofág (postava)',
-    inGameCz:  'Plánováno: makrofág jako jedna z více hratelných postav.',
-    chapter:   BookChapter.krvinky,
-    anchor:    'makrofag',
-  ),
   LoreEntry(
     id:        'hero.nk',
     kind:      LoreKind.hero,

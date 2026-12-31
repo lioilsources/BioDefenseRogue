@@ -23,6 +23,7 @@ const LoreTable loreEn = LoreTable(
     'enemy.boss.phase2': 'Golden staph — second phase',
     'status.opsonized': 'Tagged (opsonized)',
     'status.slowed': 'Slowed',
+    'status.trapped': 'Caught in the net (NET)',
     'damage.kinetic': 'Physical damage',
     'damage.inflammatory': 'Inflammatory damage',
     'mechanic.fever': 'Fever',
@@ -41,6 +42,11 @@ const LoreTable loreEn = LoreTable(
     'ability.chargeDash': 'Pseudopods (charged dash)',
     'ability.oxidativeBurst': 'Oxidative burst (ROS)',
     'ability.lysozymeBurst': 'Lysozyme salvo',
+    'hero.macrophage': 'Macrophage',
+    'hero.neutrophil': 'Neutrophil',
+    'ability.bite': 'Bite (neutrophil)',
+    'ability.neutrophilBurst': 'Burst for health (neutrophil)',
+    'ability.net': 'DNA net (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'False colors (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreEn = LoreTable(
         'Every cleared wave restores {{balance.hojeniHealPerWave|int}} health.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} damage from the oxidative burst pulse.',
+    'hero.macrophage':
+        'Tough, attacks from a distance. Circle: salvo for ATP. Flick back and forth: knockback.',
+    'hero.neutrophil':
+        'Fast and fragile, bites up close. Circle: burst that costs health. Flick back and forth: net.',
   },
 );

@@ -23,6 +23,7 @@ const LoreTable loreKo = LoreTable(
     'enemy.boss.phase2': '황색포도상구균 — 2단계',
     'status.opsonized': '표시됨 (옵소닌화)',
     'status.slowed': '느려짐',
+    'status.trapped': '그물에 걸림 (NET)',
     'damage.kinetic': '물리 피해',
     'damage.inflammatory': '염증 피해',
     'mechanic.fever': '발열',
@@ -41,6 +42,11 @@ const LoreTable loreKo = LoreTable(
     'ability.chargeDash': '위족 (충전 대시)',
     'ability.oxidativeBurst': '산화적 폭발 (ROS)',
     'ability.lysozymeBurst': '라이소자임 일제 사격',
+    'hero.macrophage': '대식세포',
+    'hero.neutrophil': '호중구',
+    'ability.bite': '물기 (호중구)',
+    'ability.neutrophilBurst': '체력을 쓰는 폭발 (호중구)',
+    'ability.net': 'DNA 그물 (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': '가짜 색 (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreKo = LoreTable(
         '웨이브를 끝낼 때마다 체력을 {{balance.hojeniHealPerWave|int}} 회복해요.',
     'upgrade.nadph':
         '산화적 폭발 파동의 피해 {{balance.nadphPulseMulti|pctDelta}}.',
+    'hero.macrophage':
+        '튼튼하고 멀리서 공격합니다. 원 그리기: ATP를 쓰는 일제 사격. 왕복 플릭: 밀쳐내기.',
+    'hero.neutrophil':
+        '빠르지만 약하고 가까이에서 뭅니다. 원 그리기: 체력을 쓰는 폭발. 왕복 플릭: 그물.',
   },
 );

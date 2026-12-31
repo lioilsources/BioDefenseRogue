@@ -23,6 +23,7 @@ const LoreTable loreIt = LoreTable(
     'enemy.boss.phase2': 'Stafilococco aureo — seconda fase',
     'status.opsonized': 'Marcato (opsonizzato)',
     'status.slowed': 'Rallentato',
+    'status.trapped': 'Preso nella rete (NET)',
     'damage.kinetic': 'Danno fisico',
     'damage.inflammatory': 'Danno infiammatorio',
     'mechanic.fever': 'Febbre',
@@ -41,6 +42,11 @@ const LoreTable loreIt = LoreTable(
     'ability.chargeDash': 'Pseudopodi (scatto caricato)',
     'ability.oxidativeBurst': 'Burst ossidativo (ROS)',
     'ability.lysozymeBurst': 'Raffica di lisozima',
+    'hero.macrophage': 'Macrofago',
+    'hero.neutrophil': 'Neutrofilo',
+    'ability.bite': 'Morso (neutrofilo)',
+    'ability.neutrophilBurst': 'Esplosione in cambio di salute (neutrofilo)',
+    'ability.net': 'Rete di DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falsi colori (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreIt = LoreTable(
         'Ogni ondata superata ti restituisce {{balance.hojeniHealPerWave|int}} di salute.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} di danno dall\'impulso del burst ossidativo.',
+    'hero.macrophage':
+        'Resistente, attacca da lontano. Cerchio: salva in cambio di ATP. Scatto avanti e indietro: respinta.',
+    'hero.neutrophil':
+        'Veloce e fragile, morde da vicino. Cerchio: esplosione che costa salute. Scatto avanti e indietro: rete.',
   },
 );

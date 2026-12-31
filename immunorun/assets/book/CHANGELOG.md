@@ -16,3 +16,5 @@
   (`docs/telemetry.md`).
 - 2026-12-31: kapitoly 04, 06, 07 a 08 zmiňují nové karty (NADPH oxidáza, hojivé makrofágy, interferon
   gama, chemotaxe, neutralizace); tvrzení čekají na garanta.
+- 2026-12-31: kapitola 02 popisuje herního neutrofila (kousnutí, vzplanutí, síť NET) a co je na něm
+  jinak doopravdy; kvíz se ptá, za kterou buňku začínáš. Licence obrázků ověřena.

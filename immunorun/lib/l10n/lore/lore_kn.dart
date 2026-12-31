@@ -23,6 +23,7 @@ const LoreTable loreKn = LoreTable(
     'enemy.boss.phase2': 'ಚಿನ್ನದ ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ — ಎರಡನೇ ಹಂತ',
     'status.opsonized': 'ಗುರುತಿಸಲಾಗಿದೆ (ಆಪ್ಸೊನೈಸ್ಡ್)',
     'status.slowed': 'ನಿಧಾನಗೊಂಡಿದೆ',
+    'status.trapped': 'ಬಲೆಯಲ್ಲಿ ಸಿಲುಕಿದೆ (NET)',
     'damage.kinetic': 'ದೈಹಿಕ ಹಾನಿ',
     'damage.inflammatory': 'ಉರಿಯೂತದ ಹಾನಿ',
     'mechanic.fever': 'ಜ್ವರ',
@@ -41,6 +42,11 @@ const LoreTable loreKn = LoreTable(
     'ability.chargeDash': 'ಮಿಥ್ಯಾಪಾದಗಳು (ಚಾರ್ಜ್ ಡ್ಯಾಶ್)',
     'ability.oxidativeBurst': 'ಆಕ್ಸಿಡೇಟಿವ್ ಸ್ಫೋಟ (ROS)',
     'ability.lysozymeBurst': 'ಲೈಸೋಜೈಮ್ ಮಳೆ',
+    'hero.macrophage': 'ಮ್ಯಾಕ್ರೋಫೇಜ್',
+    'hero.neutrophil': 'ನ್ಯೂಟ್ರೋಫಿಲ್',
+    'ability.bite': 'ಕಡಿತ (ನ್ಯೂಟ್ರೋಫಿಲ್)',
+    'ability.neutrophilBurst': 'ಆರೋಗ್ಯಕ್ಕೆ ಬದಲಾಗಿ ಸ್ಫೋಟ (ನ್ಯೂಟ್ರೋಫಿಲ್)',
+    'ability.net': 'DNA ಬಲೆ (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ಕೃತಕ ಬಣ್ಣಗಳು (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreKn = LoreTable(
         'ಮುಗಿಸಿದ ಪ್ರತಿ ಅಲೆ {{balance.hojeniHealPerWave|int}} ಆರೋಗ್ಯ ಮರಳಿ ಕೊಡುತ್ತದೆ.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ಆಕ್ಸಿಡೇಟಿವ್ ಸ್ಫೋಟದ ಅಲೆಯ ಹಾನಿ.',
+    'hero.macrophage':
+        'ಗಟ್ಟಿಮುಟ್ಟು, ದೂರದಿಂದ ದಾಳಿ ಮಾಡುತ್ತದೆ. ವೃತ್ತ: ATP ಬಳಸಿ ಸುರಿಮಳೆ. ಹಿಂದೆ-ಮುಂದೆ ಫ್ಲಿಕ್: ಶತ್ರುಗಳನ್ನು ತಳ್ಳುತ್ತದೆ.',
+    'hero.neutrophil':
+        'ವೇಗದ ಆದರೆ ದುರ್ಬಲ, ಹತ್ತಿರದಿಂದ ಕಚ್ಚುತ್ತದೆ. ವೃತ್ತ: ಆರೋಗ್ಯ ವೆಚ್ಚದ ಸ್ಫೋಟ. ಹಿಂದೆ-ಮುಂದೆ ಫ್ಲಿಕ್: ಬಲೆ.',
   },
 );

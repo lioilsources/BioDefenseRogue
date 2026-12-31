@@ -23,6 +23,7 @@ const LoreTable loreFr = LoreTable(
     'enemy.boss.phase2': 'Staphylocoque doré — deuxième phase',
     'status.opsonized': 'Marqué (opsonisé)',
     'status.slowed': 'Ralenti',
+    'status.trapped': 'Pris dans le filet (NET)',
     'damage.kinetic': 'Dégâts physiques',
     'damage.inflammatory': 'Dégâts inflammatoires',
     'mechanic.fever': 'Fièvre',
@@ -41,6 +42,11 @@ const LoreTable loreFr = LoreTable(
     'ability.chargeDash': 'Pseudopodes (ruée chargée)',
     'ability.oxidativeBurst': 'Explosion oxydative (ROS)',
     'ability.lysozymeBurst': 'Salve de lysozyme',
+    'hero.macrophage': 'Macrophage',
+    'hero.neutrophil': 'Neutrophile',
+    'ability.bite': 'Morsure (neutrophile)',
+    'ability.neutrophilBurst': 'Explosion contre de la santé (neutrophile)',
+    'ability.net': 'Filet d’ADN (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Fausses couleurs (MEB)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreFr = LoreTable(
         'Chaque vague vaincue te rend {{balance.hojeniHealPerWave|int}} points de vie.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} de dégâts de l\'impulsion de l\'explosion oxydative.',
+    'hero.macrophage':
+        'Robuste, attaque à distance. Cercle : salve contre de l’ATP. Balayage aller-retour : répulsion.',
+    'hero.neutrophil':
+        'Rapide et fragile, mord de près. Cercle : explosion qui coûte de la santé. Balayage aller-retour : filet.',
   },
 );

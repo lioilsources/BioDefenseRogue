@@ -8,11 +8,15 @@ import 'package:flutter/services.dart';
 import '../../../config/balance.dart';
 import '../../../domain/damage.dart';
 import '../../../domain/enemy_archetype.dart';
+import '../../../domain/hero.dart';
+import '../../../domain/status_effects.dart';
 import '../../systems/combat_resolver.dart';
 import '../../systems/fever_controller.dart';
 import '../../systems/upgrade_controller.dart';
 import '../enemies/enemy.dart';
+import '../net_zone.dart';
 import '../projectile.dart';
+import '../pulse_ring.dart';
 import '../swim_sprite.dart';
 import 'player_controller.dart';
 
@@ -28,6 +32,17 @@ class Player extends CircleComponent with CollisionCallbacks {
         );
 
   final PlayerController controller;
+
+  /// Za koho se hraje; mění se jen mezi runy (ImmunoGame._applyMeta).
+  HeroDef get hero => _hero;
+  HeroDef     _hero = macrophageHero;
+  SwimSprite? _sprite;
+
+  set hero(HeroDef value) {
+    if (value.id == _hero.id) return;
+    _hero = value;
+    if (_sprite != null) _loadSprite();
+  }
 
   // HP — maxHp je instanční (meta-progrese: paměťové buňky přidávají HP)
   int maxHp = Balance.playerMaxHp;
@@ -69,7 +84,8 @@ class Player extends CircleComponent with CollisionCallbacks {
   AbilityCallback? onAbilityUsed;
 
   // Auto-aim / primary weapon
-  double _fireCooldown = 0;
+  double _fireCooldown  = 0;
+  double _burstCooldown = 0; // vzplanutí neutrofila
 
   // Veškerý outgoing damage jde přes resolver — horečka buffuje dmg i kadenci
   final CombatResolver _resolver = CombatResolver();
@@ -106,9 +122,23 @@ class Player extends CircleComponent with CollisionCallbacks {
   Future<void> onLoad() async {
     await super.onLoad();
     add(CircleHitbox(radius: Balance.playerRadius, position: size / 2, anchor: Anchor.center));
-    add(await SwimSprite.icon(GameIcons.makrofag,
-        height: Balance.playerSpriteHeight, center: size / 2));
+    await _loadSprite();
     _publishCharges();
+  }
+
+  Future<void> _loadSprite() async {
+    final id     = _hero.id;
+    final sprite = await SwimSprite.icon(
+      GameIcons.hero(id),
+      height: switch (id) {
+        HeroId.macrophage => Balance.playerSpriteHeight,
+        HeroId.neutrophil => Balance.neutrophilSpriteHeight,
+      },
+      center: size / 2,
+    );
+    if (id != _hero.id) return _loadSprite(); // mezitím se postava změnila
+    _sprite?.removeFromParent();
+    add(_sprite = sprite);
   }
 
   @override
@@ -133,12 +163,14 @@ class Player extends CircleComponent with CollisionCallbacks {
   /// Klávesnice (plný pohyb) má přednost, jinak drift (pomalé doladění, mobil).
   Vector2 _movementVector() {
     final kb = controller.keyboardVector;
-    if (kb.length2 > 0) return kb.normalized() * Balance.playerSpeed;
+    if (kb.length2 > 0) {
+      return kb.normalized() * (Balance.playerSpeed * _hero.speedMulti);
+    }
 
     final drift = controller.driftDelta;
     if (drift.length2 > 0) {
       final mag = drift.length.clamp(0.0, 1.0);
-      return drift.normalized() * (Balance.driftSpeed * mag);
+      return drift.normalized() * (Balance.driftSpeed * _hero.speedMulti * mag);
     }
     return Vector2.zero();
   }
@@ -154,9 +186,9 @@ class Player extends CircleComponent with CollisionCallbacks {
         case PlayerActionKind.chargeDash:
           _tryChargeDash(a.dir ?? controller.aimDirection);
         case PlayerActionKind.juke:
-          _tryJuke();
+          _tryFlickBack();
         case PlayerActionKind.aoe:
-          _tryAoe();
+          _tryCircle();
       }
     }
 
@@ -168,7 +200,7 @@ class Player extends CircleComponent with CollisionCallbacks {
     _spaceWasDown = spaceDown;
 
     final eDown = keys.contains(LogicalKeyboardKey.keyE);
-    if (eDown && !_eWasDown) _tryAoe();
+    if (eDown && !_eWasDown) _tryCircle();
     _eWasDown = eDown;
   }
 
@@ -257,15 +289,73 @@ class Player extends CircleComponent with CollisionCallbacks {
     }
   }
 
+  void _tryFlickBack() => switch (_hero.flickBack) {
+        HeroReturn.pulse => _tryJuke(),
+        HeroReturn.net   => _tryNet(),
+      };
+
+  void _tryCircle() => switch (_hero.circle) {
+        HeroCircle.nova  => _tryAoe(),
+        HeroCircle.burst => _tryBurst(),
+      };
+
+  /// Síť (NET) na místě, kde hráč je; platí se ATP jako jiný speciální útok.
+  void _tryNet() {
+    if (!_spendAtp(Balance.netAtpCost)) return;
+    parent?.add(NetZone(center: position.clone()));
+  }
+
+  /// Vzplanutí: zraní všechny kolem a stojí vlastní zdraví. Poslední zdraví
+  /// nevezme, hráč se jím nemůže zabít.
+  void _tryBurst() {
+    if (_burstCooldown > 0 || _hp <= Balance.burstHpCost) return;
+    _burstCooldown = Balance.burstCooldown;
+    drainHp(Balance.burstHpCost);
+    onAbilityUsed?.call();
+    parent?.add(PulseRing(
+      center:   position.clone(),
+      radius:   Balance.burstRadius,
+      color:    Balance.burstColor,
+      lifetime: Balance.burstFxLifetime,
+    ));
+    _hitAround(
+      radius: Balance.burstRadius,
+      damage: Balance.burstDamage * (upgrades?.damageMulti ?? 1.0),
+      type:   DamageType.inflammatory,
+      applyOnHit: upgrades?.onHitStatuses ?? const [],
+    );
+  }
+
+  bool _spendAtp(double base) {
+    final cost = base * (upgrades?.atpCostMulti ?? 1.0);
+    if (_atp < cost) return false;
+    _atp -= cost;
+    return true;
+  }
+
   void _tryJuke() {
     if (_dashCharges < Balance.jukeCost) return;
     _spendCharges(Balance.jukeCost);
     _invulnerableTimer = max(_invulnerableTimer, Balance.jukeIframes);
 
     // Odrazová pulzace: knockback + malý dmg okolním nepřátelům
+    _hitAround(
+      radius: Balance.jukePulseRadius,
+      damage: Balance.jukePulseDamage.toDouble(),
+      type:   DamageType.kinetic,
+    );
+  }
+
+  /// Zásah všech nepřátel v okruhu. Zesiluje ho karta NADPH (vzplanutí).
+  void _hitAround({
+    required double     radius,
+    required double     damage,
+    required DamageType type,
+    List<StatusEffect>  applyOnHit = const [],
+  }) {
     final enemies = parent?.children.whereType<Enemy>();
     if (enemies == null) return;
-    final r2    = Balance.jukePulseRadius * Balance.jukePulseRadius;
+    final r2    = radius * radius;
     final fever = _fever;
     for (final e in enemies.toList()) {
       if (e.isDead) continue;
@@ -273,23 +363,22 @@ class Player extends CircleComponent with CollisionCallbacks {
       if (delta.length2 <= r2) {
         final hit = _resolver.resolveHit(
           Attacker(
-            baseDamage: Balance.jukePulseDamage *
+            baseDamage: damage *
                 (upgrades?.pulseDamageMulti ?? 1.0) *
                 _vsBonus(e),
-            type:       DamageType.kinetic,
+            type:       type,
           ),
           Target(currentHp: e.hp, maxHp: e.archetype.maxHp),
           fever,
         );
+        applyOnHit.forEach(e.applyStatus);
         e.takeDamage(hit.amount.round(), hitDir: delta);
       }
     }
   }
 
   void _tryAoe() {
-    final cost = Balance.atpSpecialCost * (upgrades?.atpCostMulti ?? 1.0);
-    if (_atp < cost) return;
-    _atp -= cost;
+    if (!_spendAtp(Balance.atpSpecialCost)) return;
     onAbilityUsed?.call();
     _fireRadialNova();
   }
@@ -348,6 +437,7 @@ class Player extends CircleComponent with CollisionCallbacks {
     _dashCharges       = _maxDashCharges.toDouble();
     _dashHits.clear();
     _fireCooldown      = 0;
+    _burstCooldown     = 0;
     _atp               = Balance.atpMax;
     _publishCharges();
   }
@@ -358,6 +448,7 @@ class Player extends CircleComponent with CollisionCallbacks {
     if (_invulnerableTimer > 0) _invulnerableTimer -= dt;
     if (_dashLockout > 0)       _dashLockout       -= dt;
     if (_fireCooldown > 0)      _fireCooldown      -= dt;
+    if (_burstCooldown > 0)     _burstCooldown     -= dt;
     if (_atp < Balance.atpMax) {
       _atp = (_atp + Balance.atpRegen * dt).clamp(0, Balance.atpMax);
     }
@@ -375,7 +466,7 @@ class Player extends CircleComponent with CollisionCallbacks {
     if (enemies == null || enemies.isEmpty) return;
 
     Enemy? nearest;
-    double nearestDist = Balance.primaryRange;
+    double nearestDist = _hero.attackRange;
     for (final e in enemies) {
       if (e.isDead) continue;
       final d = (e.position - position).length;
@@ -388,11 +479,11 @@ class Player extends CircleComponent with CollisionCallbacks {
 
     final fever = _fever;
     _fireCooldown = _resolver.fireIntervalFor(
-        Balance.primaryFireRate * (upgrades?.fireRateMulti ?? 1.0), fever);
+        _hero.attackRate * (upgrades?.fireRateMulti ?? 1.0), fever);
 
     final hit = _resolver.resolveHit(
       Attacker(
-        baseDamage: Balance.projectileDamage *
+        baseDamage: _hero.attackDamage *
             (upgrades?.damageMulti ?? 1.0) *
             _vsBonus(nearest),
         type:       DamageType.kinetic,
@@ -401,7 +492,37 @@ class Player extends CircleComponent with CollisionCallbacks {
       fever,
     );
 
-    final dir  = (nearest.position - position).normalized();
+    switch (_hero.attack) {
+      case HeroAttack.shot:
+        _shoot(nearest, hit);
+      case HeroAttack.bite:
+        _bite(nearest, hit);
+    }
+
+    // Pyrogen: každý útok přitopí (risk/reward). Rychlejší postava topí za
+    // sekundu stejně, ne víc.
+    final feverPerShot = (upgrades?.feverPerShot ?? 0.0) *
+        (Balance.primaryFireRate / _hero.attackRate);
+    if (feverPerShot > 0) onFeverRise?.call(feverPerShot);
+  }
+
+  void _bite(Enemy target, DamageResult hit) {
+    final delta = target.position - position;
+    // Status před dmg, stejně jako u střely.
+    for (final effect in upgrades?.onHitStatuses ?? const <StatusEffect>[]) {
+      target.applyStatus(effect);
+    }
+    parent?.add(PulseRing(
+      center:   target.position.clone(),
+      radius:   Balance.biteFxRadius,
+      color:    hit.isCritical ? Balance.projectileCritColor : Balance.biteColor,
+      lifetime: Balance.biteFxLifetime,
+    ));
+    target.takeDamage(hit.amount.round(), hitDir: delta);
+  }
+
+  void _shoot(Enemy target, DamageResult hit) {
+    final dir  = (target.position - position).normalized();
     final proj = Projectile(
       velocity:   dir * Balance.projectileSpeed,
       damage:     hit.amount,
@@ -411,10 +532,6 @@ class Player extends CircleComponent with CollisionCallbacks {
       applyOnHit: upgrades?.onHitStatuses ?? const [],
     )..position = position.clone();
     parent?.add(proj);
-
-    // Pyrogen: každý výstřel přitopí (risk/reward)
-    final feverPerShot = upgrades?.feverPerShot ?? 0.0;
-    if (feverPerShot > 0) onFeverRise?.call(feverPerShot);
   }
 
   /// Radiální nova — projektily rovnoměrně po celém kruhu (kruhové gesto / E).
