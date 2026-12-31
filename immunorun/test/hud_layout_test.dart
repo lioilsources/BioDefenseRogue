@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:immunorun/domain/biome.dart';
 import 'package:immunorun/domain/hero.dart';
 import 'package:immunorun/domain/meta_progress.dart';
 import 'package:immunorun/domain/lore.dart';
@@ -11,7 +12,7 @@ import 'package:immunorun/game/systems/tutorial_controller.dart';
 import 'package:immunorun/game/systems/wave_controller.dart';
 import 'package:immunorun/l10n/app_localizations.dart';
 import 'package:immunorun/l10n/lore_l10n.dart';
-import 'package:immunorun/ui/hero_unlocks.dart';
+import 'package:immunorun/ui/unlocks.dart';
 import 'package:immunorun/ui/hud/hud_overlay.dart';
 import 'package:immunorun/ui/hud/thermometer.dart';
 import 'package:immunorun/ui/overlays/main_menu_overlay.dart';
@@ -102,6 +103,44 @@ void main() {
         }
         await tester.tap(find.text(names.last));
         expect(game.meta.hero, HeroId.neutrophil);
+      });
+    }
+  }
+
+  for (final lang in ['cs', 'de', 'ta', 'ar', 'fi']) {
+    for (final size in const [Size(320, 568), Size(360, 640), Size(667, 375)]) {
+      testWidgets('postava i biom ($lang, ${size.width.toInt()}×${size.height.toInt()}): '
+          'menu se vejde a volba platí', (tester) async {
+        loreLocale = lang;
+        addTearDown(() => loreLocale = 'cs');
+        final game = ImmunoGame(
+          providerContainer: ProviderContainer(),
+          initialMeta: const MetaProgress(memoryCells: 9),
+        );
+        final c = await _pump(tester, size, MainMenuOverlay(game: game), lang);
+        final lung = lore.byRef(BiomeId.lung).name;
+        expect(find.text(lung), findsNothing);
+
+        c.read(heroUnlocksProvider.notifier).set({HeroId.neutrophil});
+        c.read(biomeUnlocksProvider.notifier).set({BiomeId.lung});
+        await tester.pump();
+        expect(tester.takeException(), isNull);
+        final parts = [
+          for (final id in HeroId.values) find.text(lore.byRef(id).name),
+          for (final id in BiomeId.values) find.text(lore.byRef(id).name),
+          for (final e in find.byType(FilledButton).evaluate())
+            find.byWidget(e.widget),
+        ];
+        for (final p in parts) {
+          final r = tester.getRect(p);
+          final screen = (Offset.zero & size).inflate(0.5); // zaokrouhlení
+          expect(screen.contains(r.topLeft), isTrue, reason: '$r');
+          expect(screen.contains(r.bottomRight), isTrue, reason: '$r');
+        }
+        // Zmenšené menu se pořád dá trefit prstem.
+        expect(tester.getRect(parts.last).height, greaterThan(32));
+        await tester.tap(find.text(lung));
+        expect(game.meta.biome, BiomeId.lung);
       });
     }
   }

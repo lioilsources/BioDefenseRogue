@@ -4,7 +4,7 @@ Vygenerováno ze `immunorun/assets/book/cs/` (K3, 2026-10-16). Pro odborného ga
 potvrdit nebo opravit tvrzení a doplnit místo ve zdroji. Pak se `TODO-FACT` v kapitole nahradí
 `<!-- src: KLÍČ místo -->`. Release build nesmí obsahovat žádný TODO-FACT (ADR 0003).
 
-Celkem 244 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
+Celkem 248 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 
 | soubor | kotva | co ověřit |
 |---|---|---|
@@ -25,6 +25,8 @@ Celkem 244 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 | 01-telo-jako-hrad.md | `epitel` | ALBERTS, HOREJSI – rychlost obnovy pokožky (epidermis) |
 | 01-telo-jako-hrad.md | `hlen` | HOREJSI – hlen jako zachytávací vrstva sliznice |
 | 01-telo-jako-hrad.md | `hlen` | HOREJSI – řasinkový epitel a posun hlenu, žaludeční kyselina jako bariéra |
+| 01-telo-jako-hrad.md | `plice` | HOREJSI – plicní sklípky, tenká stěna, alveolární makrofágy |
+| 01-telo-jako-hrad.md | `plice` | JANEWAY – zabíjení nakažených buněk NK a CD8 T buňkami, úklid makrofágy |
 | 01-telo-jako-hrad.md | `rana` | HOREJSI – poranění kůže jako vstup infekce; definice tkáně |
 | 01-telo-jako-hrad.md | `rana` | HOREJSI – znaky zánětu po poranění, přívod obranných buněk |
 | 01-telo-jako-hrad.md | `rana` | SZU – ošetření drobné rány u dětí, mytí rukou, varovné příznaky infekce rány |
@@ -55,6 +57,8 @@ Celkem 244 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 | 03-nepratele.md | `quorum-sensing` | MIKRO, JANEWAY – horečka zpomaluje množení bakterií; spínač toxinů je quorum sensing |
 | 03-nepratele.md | `viry` | MIKRO – virus jako vnitrobuněčný parazit, velikost oproti bakterii |
 | 03-nepratele.md | `viry` | MIKRO, SZU – rýma a chřipka jako virová onemocnění, antibiotika na viry neúčinkují |
+| 03-nepratele.md | `viry` | MIKRO, SZU – antigenní drift chřipky, každoroční úprava vakcíny |
+| 03-nepratele.md | `viry` | MIKRO – pasivní šíření viru, doba množení chřipky v buňce, pučení, rychlost driftu |
 | 03-nepratele.md | `houby` | MIKRO – Aspergillus, výskyt v prostředí, spory ve vzduchu |
 | 03-nepratele.md | `houby` | JANEWAY – vdechování spor, likvidace spor plicními makrofágy |
 | 03-nepratele.md | `mikrobiom` | MIKRO – mikrobiom, pomoc při trávení, ochrana obsazením místa |

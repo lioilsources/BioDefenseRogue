@@ -3,6 +3,7 @@
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../domain/biome.dart';
 import '../domain/hero.dart';
 import '../domain/meta_progress.dart';
 
@@ -22,6 +23,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
   static const _kQuizDone = 'meta.quizDone';
   static const _kTutorial = 'meta.tutorialDone';
   static const _kHero     = 'meta.hero';
+  static const _kBiome    = 'meta.biome';
 
   @override
   Future<MetaProgress> load() async {
@@ -39,6 +41,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
       tutorialDone:     prefs.getBool(_kTutorial) ??
           (prefs.getInt(_kRuns) ?? 0) > 0,
       hero:             heroIdFromName(prefs.getString(_kHero)),
+      biome:            biomeIdFromName(prefs.getString(_kBiome)),
     );
   }
 
@@ -53,6 +56,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
     await prefs.setStringList(_kQuizDone, progress.quizDone.toList()..sort());
     await prefs.setBool(_kTutorial, progress.tutorialDone);
     await prefs.setString(_kHero, progress.hero.name);
+    await prefs.setString(_kBiome, progress.biome.name);
     final last = progress.lastChapter;
     if (last == null) {
       await prefs.remove(_kLastChap);

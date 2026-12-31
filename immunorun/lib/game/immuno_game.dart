@@ -11,17 +11,20 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../config/balance.dart';
+import '../domain/biome.dart';
 import '../domain/enemy_archetype.dart';
 import '../domain/hero.dart';
 import '../domain/lore.dart';
 import '../domain/meta_progress.dart';
 import '../domain/upgrade.dart';
-import '../ui/hero_unlocks.dart';
 import '../ui/hud/hud_overlay.dart' 
     show feverProvider, playerHpProvider, waveProvider, atpProvider, tutorialProvider;
+import '../ui/unlocks.dart';
 import 'components/enemies/enemy.dart';
+import 'components/enemies/flu_boss.dart';
 import 'components/enemies/mini_boss.dart';
 import 'components/enemies/swarmer.dart';
+import 'components/enemies/virus.dart';
 import 'components/fever_overlay.dart';
 import 'components/fx_sprite.dart';
 import 'components/microscope_overlay.dart';
@@ -52,7 +55,9 @@ class ImmunoGame extends FlameGame
     required this.providerContainer,
     this.initialMeta = MetaProgress.empty,
     this.onMetaChanged,
-  }) : meta = initialMeta;
+    Random? random,
+  })  : meta = initialMeta,
+        _rng = random ?? Random();
 
   final ProviderContainer providerContainer;
 
@@ -115,7 +120,7 @@ class ImmunoGame extends FlameGame
 
   // Upgrady (receptory/cytokiny)
   final UpgradeController upgrades = UpgradeController();
-  final Random _rng = Random();
+  final Random _rng; // semínko dává jen tool/balance_sim.dart
   List<UpgradeDef> _pendingUpgrades = [];
   bool             _upgradePending  = false;
 
@@ -188,15 +193,15 @@ class ImmunoGame extends FlameGame
     ));
 
     _swarmerPool =
-        SwarmerPool(onPlayerContact: () => _onEnemyHitPlayerFrom('swarmer'));
+        SwarmerPool(onPlayerContact: () => _onEnemyHitPlayerFrom(EnemyType.swarmer));
     _swarmerPool.prewarm(Balance.maxActiveEnemies, _player);
 
     _waves = WaveController(
       player:          _player,
       world:           _activeWorld,
-      // WaveController předává callback tankům
-      onPlayerContact: () => _onEnemyHitPlayerFrom('tank'),
+      onPlayerContact: _onEnemyHitPlayerFrom,
       swarmerPool:     _swarmerPool,
+      random:          _rng,
     );
     _waves.onWaveStart   = _onWaveStart;
     _waves.onWaveCleared = _onWaveCleared;
@@ -291,9 +296,22 @@ class ImmunoGame extends FlameGame
   /// Postava, za kterou se opravdu hraje: vybraná, a když (už) není
   /// odemčená, makrofág.
   HeroId get activeHero =>
-      isHeroUnlocked(providerContainer.read(heroUnlocksProvider), meta.hero)
+      providerContainer.read(heroUnlocksProvider).contains(meta.hero)
           ? meta.hero
           : HeroId.macrophage;
+
+  /// Biom, ve kterém se opravdu hraje; zamčený nahradí kůže.
+  BiomeId get activeBiome =>
+      providerContainer.read(biomeUnlocksProvider).contains(meta.biome)
+          ? meta.biome
+          : BiomeId.epithelium;
+
+  /// Volba biomu v menu; platí od příštího runu.
+  void selectBiome(BiomeId id) {
+    if (id == meta.biome) return;
+    meta = meta.copyWith(biome: id);
+    onMetaChanged?.call(meta);
+  }
 
   /// Volba postavy v menu; platí od příštího runu.
   void selectHero(HeroId id) {
@@ -304,7 +322,7 @@ class ImmunoGame extends FlameGame
 
   /// Start runu z hlavního menu.
   void startRun() {
-    _applyMeta(); // v menu se mohla změnit postava
+    _applyMeta(); // v menu se mohla změnit postava i biom
     _player.reset();
     overlays.remove('mainMenu');
     // Gesta až po inicializaci controlleru (ochrana před LateInitializationError)
@@ -499,6 +517,7 @@ class ImmunoGame extends FlameGame
 
   /// Po vyčištění místnosti nabídni výběr upgradu (1 z N).
   void _offerUpgrades() {
+    if (!debugOfferCards) return;
     final offer = upgrades.rollOffer(_rng, Balance.upgradeChoicesOffered);
     if (offer.isEmpty) return; // všechno už vlastníme
     _pendingUpgrades = offer;
@@ -631,21 +650,45 @@ class ImmunoGame extends FlameGame
     _waves.reset();
   }
 
+  static final _bossSpawn = Vector2(
+    Balance.arenaWidth / 2 + Balance.bossOrbitRadius,
+    Balance.arenaHeight / 2,
+  );
+
   void _spawnBoss() {
+    if (_waves.biome.boss == EnemyType.fluBoss) {
+      _spawnFluBoss();
+      return;
+    }
     _waves.spawn(
       (MiniBoss(
         player:          _player,
         feverGetter:     () => _fever.snapshot,
-        onPlayerContact: () => _onEnemyHitPlayerFrom('boss'),
+        onPlayerContact: () => _onEnemyHitPlayerFrom(EnemyType.shooter),
       )..onPhaseShift = () {
           audio.play(Sfx.bossPhase);
           _haptics.bossRage();
           encounters.report('enemy.boss.phase2');
         })
-        ..position = Vector2(
-          Balance.arenaWidth / 2 + Balance.bossOrbitRadius,
-          Balance.arenaHeight / 2,
-        ),
+        ..position = _bossSpawn.clone(),
+    );
+  }
+
+  void _spawnFluBoss() {
+    _waves.spawn(
+      FluBoss(
+        player:          _player,
+        onPlayerContact: () => _onEnemyHitPlayerFrom(EnemyType.fluBoss),
+        onBud: (pos) {
+          final viruses = _activeWorld.children.whereType<Virus>().length;
+          if (viruses < Balance.fluMaxViruses) _waves.spawnVirus(pos);
+        },
+      )
+        ..onPhaseShift = () {
+          audio.play(Sfx.bossPhase);
+          _haptics.bossRage();
+        }
+        ..position = _bossSpawn.clone(),
     );
   }
 
@@ -659,14 +702,17 @@ class ImmunoGame extends FlameGame
   }
 
   /// Zásah hráče se zdrojem — kvůli vakcinaci (meta) víme, kdo zabil.
-  void _onEnemyHitPlayerFrom(String source) {
-    _lastDamageSource = source;
+  void _onEnemyHitPlayerFrom(EnemyType source) {
+    _lastDamageSource = killedByKey(source);
     _onEnemyHitPlayer();
   }
 
   /// Aplikuj meta bonusy na začátku runu (paměťové buňky, vakcinace).
   void _applyMeta() {
     _player.hero         = heroDef(activeHero);
+    final biome          = biomeDef(activeBiome);
+    _arena.biome         = biome;
+    _waves.biome         = biome;
     _player.maxHp        = _player.hero.maxHp + meta.bonusStartHp;
     _player.vaccinatedVs = vaccinationTarget(meta.lastKilledByType);
     if (_player.vaccinatedVs != null) encounters.report('meta.vaccination');
@@ -853,6 +899,14 @@ class ImmunoGame extends FlameGame
     _debugImmortal        = value;
     _player.debugImmortal = value;
   }
+
+  /// Pro tool/balance_sim.dart: stav místnosti a run bez karet.
+  @visibleForTesting
+  bool get debugGateOpen => _gateOpen;
+  @visibleForTesting
+  int get debugRoomNumber => _roomNumber;
+  @visibleForTesting
+  bool debugOfferCards = true;
 
   /// Nabídka upgradu hned, bez čištění místnosti.
   @visibleForTesting

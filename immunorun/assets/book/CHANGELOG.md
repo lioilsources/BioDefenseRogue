@@ -18,3 +18,5 @@
   gama, chemotaxe, neutralizace); tvrzení čekají na garanta.
 - 2026-12-31: kapitola 02 popisuje herního neutrofila (kousnutí, vzplanutí, síť NET) a co je na něm
   jinak doopravdy; kvíz se ptá, za kterou buňku začínáš. Licence obrázků ověřena.
+- 2026-12-31: kapitola 01 má stránku o plicích a kapitola 03 popisuje herní viry, nakaženou buňku
+  a změny povrchu chřipky (biom Plíce); tvrzení čekají na garanta.

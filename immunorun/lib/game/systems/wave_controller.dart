@@ -3,9 +3,14 @@ import 'dart:math';
 import 'package:flame/components.dart';
 
 import '../../config/balance.dart';
+import '../../domain/biome.dart';
+import '../../domain/enemy_archetype.dart';
 import '../../domain/room_type.dart';
 import '../components/enemies/enemy.dart';
+import '../components/enemies/infected_cell.dart';
 import '../components/enemies/tank.dart';
+import '../components/enemies/virus.dart';
+import '../components/host_cell.dart';
 import '../components/player/player.dart';
 import 'swarmer_pool.dart';
 import 'wave_composition.dart';
@@ -32,11 +37,12 @@ class WaveController extends Component {
     required this.world,
     required this.onPlayerContact,
     required this.swarmerPool,
-  });
+    Random? random,
+  }) : _rng = random ?? Random();
 
   final Player          player;
   final World           world;
-  final void Function() onPlayerContact;
+  final void Function(EnemyType type) onPlayerContact;
   final SwarmerPool     swarmerPool;
 
   // Callbacks pro ImmunoGame
@@ -49,7 +55,10 @@ class WaveController extends Component {
   double    _timer      = Balance.waveCountdown;
   RoomType  _roomType   = RoomType.combat;
   int       _difficulty = 0; // číslo místnosti pro škálování obtížnosti
-  final     _rng        = Random();
+  final Random _rng;
+
+  /// Prostředí runu: složení vln a buňky k nakažení.
+  BiomeDef biome = epitheliumBiome;
 
   /// Návod drží odpočet první vlny, dokud hráč zkouší gesta.
   bool hold = false;
@@ -116,7 +125,10 @@ class WaveController extends Component {
       roomType:   _roomType,
       difficulty: _difficulty,
       wave:       _wave,
+      biome:      biome,
     );
+    if (comp.viruses > 0) _topUpHostCells();
+    _spawnViruses(comp.viruses);
     _spawnSwarmers(comp.swarmers);
     _spawnTanks(comp.tanks);
     onWaveStart?.call(_wave);
@@ -137,9 +149,55 @@ class WaveController extends Component {
   void _spawnTanks(int count) {
     for (var i = 0; i < count; i++) {
       spawn(
-        Tank(player: player, onPlayerContact: onPlayerContact)
+        Tank(
+          player:          player,
+          onPlayerContact: () => onPlayerContact(EnemyType.tank),
+        )
           ..position = _ringSpawnPos(i, count),
       );
+    }
+  }
+
+  void _spawnViruses(int count) {
+    for (var i = 0; i < count; i++) {
+      spawnVirus(_ringSpawnPos(i, count));
+    }
+  }
+
+  void spawnVirus(Vector2 position) => spawn(
+        Virus(
+          player:          player,
+          onPlayerContact: () => onPlayerContact(EnemyType.virus),
+          onInfect:        _infect,
+        )..position = position,
+      );
+
+  void _infect(HostCell cell) {
+    cell.removeFromParent();
+    spawn(InfectedCell(onBurst: _burst)..position = cell.position.clone());
+  }
+
+  void _burst(InfectedCell cell) {
+    const n = Balance.infectedCellBurstCount;
+    for (var i = 0; i < n; i++) {
+      final a = i * 2 * pi / n;
+      spawnVirus(cell.position + Vector2(cos(a), sin(a)) * Balance.hostCellRadius);
+    }
+  }
+
+  /// Doplní zdravé buňky v okolí hráče na počet podle biomu.
+  void _topUpHostCells() {
+    final n = biome.hostCells - world.children.whereType<HostCell>().length;
+    for (var i = 0; i < n; i++) {
+      final a = (i + _rng.nextDouble()) / n * 2 * pi;
+      final d = Balance.hostCellSpawnMin +
+          _rng.nextDouble() *
+              (Balance.hostCellSpawnMax - Balance.hostCellSpawnMin);
+      final p = player.position + Vector2(cos(a), sin(a)) * d;
+      const m = Balance.hostCellRadius * 2;
+      p.clamp(Vector2.all(m),
+          Vector2(Balance.arenaWidth - m, Balance.arenaHeight - m));
+      world.add(HostCell(center: p));
     }
   }
 

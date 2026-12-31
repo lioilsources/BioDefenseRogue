@@ -21,6 +21,9 @@ const LoreTable loreVi = LoreTable(
     'enemy.tank': 'Màng sinh học (cụm tụ cầu)',
     'enemy.boss': 'Tụ cầu vàng (trùm)',
     'enemy.boss.phase2': 'Tụ cầu vàng — giai đoạn hai',
+    'enemy.virus': 'Virus cúm',
+    'enemy.boss.flu': 'Virus cúm khổng lồ (trùm)',
+    'mechanic.infection': 'Tế bào bị nhiễm',
     'status.opsonized': 'Bị đánh dấu (opsonin hóa)',
     'status.slowed': 'Bị làm chậm',
     'status.trapped': 'Mắc lưới (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreVi = LoreTable(
     'ability.bite': 'Cú cắn (bạch cầu trung tính)',
     'ability.neutrophilBurst': 'Bùng nổ đổi bằng máu (bạch cầu trung tính)',
     'ability.net': 'Lưới DNA (NET)',
+    'biome.epithelium': 'Da',
+    'biome.lung': 'Phổi',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Màu giả (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreVi = LoreTable(
         'Bền bỉ, tấn công từ xa. Vòng tròn: loạt bắn tốn ATP. Vuốt tới lui: đẩy lùi.',
     'hero.neutrophil':
         'Nhanh nhưng mỏng manh, cắn ở cự ly gần. Vòng tròn: bùng nổ tốn máu. Vuốt tới lui: lưới.',
+    'biome.epithelium':
+        'Vết thương trên da đầy vi khuẩn.',
+    'biome.lung':
+        'Cúm sinh sôi bên trong tế bào. Hãy tiêu diệt chúng trước khi vỡ ra.',
   },
 );

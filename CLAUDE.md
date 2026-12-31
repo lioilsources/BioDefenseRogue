@@ -16,7 +16,7 @@ flutter pub get
 flutter run                  # debug (connected device)
 flutter run -d ios
 flutter run -d android
-flutter run --dart-define=UNLOCK_HEROES=true  # placené postavy odemčené (jen vývoj)
+flutter run --dart-define=UNLOCK_PAID=true  # placené postavy a biomy odemčené (jen vývoj)
 flutter build apk
 flutter build ios
 flutter analyze
@@ -48,7 +48,8 @@ immunorun/lib/
 │   ├── lore_text.dart       # render placeholderů {{balance.X|fmt}} a {{lore.id}}
 │   ├── damage.dart          # DamageType, DamageResult
 │   ├── enemy_archetype.dart # datové archetypy (swarmer, tank, boss)
-│   ├── hero.dart            # postavy jako data (makrofág, neutrofil); zámek v ui/hero_unlocks.dart
+│   ├── hero.dart            # postavy jako data (makrofág, neutrofil); zámek v ui/unlocks.dart
+│   ├── biome.dart           # prostředí jako data (kůže, plíce): vlny, boss, barvy
 │   ├── meta_progress.dart   # paměťové buňky, vakcinace (meta-progrese)
 │   ├── room_type.dart       # RoomType enum + RoomNode
 │   ├── status_effects.dart  # StatusEffect + multiplikátory

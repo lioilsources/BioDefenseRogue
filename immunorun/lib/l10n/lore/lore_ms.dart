@@ -21,6 +21,9 @@ const LoreTable loreMs = LoreTable(
     'enemy.tank': 'Biofilem (gugusan stafilokokus)',
     'enemy.boss': 'Stafilokokus emas (bos)',
     'enemy.boss.phase2': 'Stafilokokus emas — fasa kedua',
+    'enemy.virus': 'Virus selesema',
+    'enemy.boss.flu': 'Virus selesema gergasi (bos)',
+    'mechanic.infection': 'Sel dijangkiti',
     'status.opsonized': 'Ditanda (diopsonisasi)',
     'status.slowed': 'Diperlahankan',
     'status.trapped': 'Terperangkap dalam jaring (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreMs = LoreTable(
     'ability.bite': 'Gigitan (neutrofil)',
     'ability.neutrophilBurst': 'Letupan dengan bayaran nyawa (neutrofil)',
     'ability.net': 'Jaring DNA (NET)',
+    'biome.epithelium': 'Kulit',
+    'biome.lung': 'Paru-paru',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Warna palsu (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreMs = LoreTable(
         'Tahan lasak, menyerang dari jauh. Bulatan: tembakan serentak guna ATP. Jentik pergi balik: tolakan.',
     'hero.neutrophil':
         'Pantas dan rapuh, menggigit dari dekat. Bulatan: letupan yang memakan nyawa. Jentik pergi balik: jaring.',
+    'biome.epithelium':
+        'Luka pada kulit yang penuh bakteria.',
+    'biome.lung':
+        'Selesema membiak di dalam sel. Musnahkan sebelum ia pecah.',
   },
 );

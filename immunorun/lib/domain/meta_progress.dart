@@ -4,6 +4,7 @@
 import 'dart:math';
 
 import '../config/balance.dart';
+import 'biome.dart';
 import 'enemy_archetype.dart';
 import 'hero.dart';
 import 'lore.dart';
@@ -20,12 +21,13 @@ class MetaProgress {
     this.quizDone         = const {},
     this.tutorialDone     = false,
     this.hero             = HeroId.macrophage,
+    this.biome            = BiomeId.epithelium,
   });
 
   final int     memoryCells;
   final int     totalRuns;
   final int     wins;
-  /// 'swarmer' | 'tank' | 'boss' | 'fever' | null (bez smrti / výhra)
+  /// killedByKey(EnemyType) | 'fever' | null (bez smrti / výhra)
   final String? lastKilledByType;
   /// Velikost písma v knize: index do Balance.bookFontScales (0 = základní).
   final int     bookFontStep;
@@ -37,8 +39,10 @@ class MetaProgress {
   final Set<String> quizDone;
   /// Návod gest v první místnosti už proběhl.
   final bool    tutorialDone;
-  /// Vybraná postava. Jestli ji hráč smí použít, řeší hero_unlocks.dart.
+  /// Vybraná postava. Jestli ji hráč smí použít, řeší ui/unlocks.dart.
   final HeroId  hero;
+  /// Vybraný biom; zámek stejně jako u postavy.
+  final BiomeId biome;
 
   static const empty = MetaProgress();
 
@@ -58,6 +62,7 @@ class MetaProgress {
     Set<String>? quizDone,
     bool?    tutorialDone,
     HeroId?  hero,
+    BiomeId? biome,
   }) =>
       MetaProgress(
         memoryCells: memoryCells ?? this.memoryCells,
@@ -72,6 +77,7 @@ class MetaProgress {
         quizDone:     quizDone ?? this.quizDone,
         tutorialDone: tutorialDone ?? this.tutorialDone,
         hero:         hero ?? this.hero,
+        biome:        biome ?? this.biome,
       );
 
   Map<String, Object?> toMap() => {
@@ -85,6 +91,7 @@ class MetaProgress {
         'quizDone':         quizDone.toList()..sort(),
         'tutorialDone':     tutorialDone,
         'hero':             hero.name,
+        'biome':            biome.name,
       };
 
   factory MetaProgress.fromMap(Map<String, Object?> map) => MetaProgress(
@@ -100,17 +107,22 @@ class MetaProgress {
         tutorialDone:     (map['tutorialDone'] as bool?) ??
             ((map['totalRuns'] as int?) ?? 0) > 0,
         hero:             heroIdFromName(map['hero'] as String?),
+        biome:            biomeIdFromName(map['biome'] as String?),
       );
 }
 
 /// Vakcinace: proti kterému EnemyType platí dmg bonus příští run.
 /// 'fever' není nepřítel — vakcinace se neaplikuje.
-EnemyType? vaccinationTarget(String? killedBy) => switch (killedBy) {
-      'swarmer' => EnemyType.swarmer,
-      'tank'    => EnemyType.tank,
-      'boss'    => EnemyType.shooter,
-      _         => null,
-    };
+EnemyType? vaccinationTarget(String? killedBy) {
+  for (final t in EnemyType.values) {
+    if (killedByKey(t) == killedBy) return t;
+  }
+  return null;
+}
+
+/// Jméno zabijáka v uložené metě a v háčcích pro appku.
+String killedByKey(EnemyType type) =>
+    type == EnemyType.shooter ? 'boss' : type.name;
 
 /// Záznam registru pro příčinu smrti (game-over hint, „Co mě zabilo?").
 LoreEntry? loreForKilledBy(String? killedBy, {LoreRegistry? registry}) {

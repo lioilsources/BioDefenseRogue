@@ -21,6 +21,9 @@ const LoreTable lorePa = LoreTable(
     'enemy.tank': 'ਬਾਇਓਫ਼ਿਲਮ (ਸਟੈਫ਼ੀਲੋਕੋਕਸ ਦਾ ਗੁੱਛਾ)',
     'enemy.boss': 'ਸੁਨਹਿਰੀ ਸਟੈਫ਼ੀਲੋਕੋਕਸ (ਬੌਸ)',
     'enemy.boss.phase2': 'ਸੁਨਹਿਰੀ ਸਟੈਫ਼ੀਲੋਕੋਕਸ — ਦੂਜਾ ਪੜਾਅ',
+    'enemy.virus': 'ਫਲੂ ਵਾਇਰਸ',
+    'enemy.boss.flu': 'ਵਿਸ਼ਾਲ ਫਲੂ ਵਾਇਰਸ (ਬੌਸ)',
+    'mechanic.infection': 'ਲਾਗ ਵਾਲਾ ਸੈੱਲ',
     'status.opsonized': 'ਨਿਸ਼ਾਨਬੱਧ (ਓਪਸੋਨਾਈਜ਼ਡ)',
     'status.slowed': 'ਹੌਲਾ',
     'status.trapped': 'ਜਾਲ ਵਿੱਚ ਫਸਿਆ (NET)',
@@ -47,6 +50,8 @@ const LoreTable lorePa = LoreTable(
     'ability.bite': 'ਦੰਦੀ (ਨਿਊਟ੍ਰੋਫਿਲ)',
     'ability.neutrophilBurst': 'ਸਿਹਤ ਬਦਲੇ ਧਮਾਕਾ (ਨਿਊਟ੍ਰੋਫਿਲ)',
     'ability.net': 'DNA ਜਾਲ (NET)',
+    'biome.epithelium': 'ਚਮੜੀ',
+    'biome.lung': 'ਫੇਫੜੇ',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ਨਕਲੀ ਰੰਗ (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable lorePa = LoreTable(
         'ਮਜ਼ਬੂਤ, ਦੂਰੋਂ ਹਮਲਾ ਕਰਦਾ ਹੈ। ਚੱਕਰ: ATP ਨਾਲ ਬੁਛਾੜ। ਅੱਗੇ-ਪਿੱਛੇ ਝਟਕਾ: ਦੁਸ਼ਮਣਾਂ ਨੂੰ ਧੱਕਣਾ।',
     'hero.neutrophil':
         'ਤੇਜ਼ ਪਰ ਨਾਜ਼ੁਕ, ਨੇੜਿਓਂ ਦੰਦੀ ਵੱਢਦਾ ਹੈ। ਚੱਕਰ: ਸਿਹਤ ਬਦਲੇ ਧਮਾਕਾ। ਅੱਗੇ-ਪਿੱਛੇ ਝਟਕਾ: ਜਾਲ।',
+    'biome.epithelium':
+        'ਚਮੜੀ ਦਾ ਜ਼ਖ਼ਮ, ਬੈਕਟੀਰੀਆ ਨਾਲ ਭਰਿਆ।',
+    'biome.lung':
+        'ਫਲੂ ਸੈੱਲਾਂ ਦੇ ਅੰਦਰ ਵਧਦਾ ਹੈ। ਫਟਣ ਤੋਂ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਨਸ਼ਟ ਕਰੋ।',
   },
 );

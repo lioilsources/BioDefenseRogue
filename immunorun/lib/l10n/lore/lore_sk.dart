@@ -21,6 +21,9 @@ const LoreTable loreSk = LoreTable(
     'enemy.tank': 'Biofilm (zhluk stafylokokov)',
     'enemy.boss': 'Zlatý stafylokok (boss)',
     'enemy.boss.phase2': 'Zlatý stafylokok — druhá fáza',
+    'enemy.virus': 'Vírus chrípky',
+    'enemy.boss.flu': 'Obrovský vírus chrípky (boss)',
+    'mechanic.infection': 'Nakazená bunka',
     'status.opsonized': 'Označený (opsonizovaný)',
     'status.slowed': 'Spomalený',
     'status.trapped': 'Chytený v sieti (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreSk = LoreTable(
     'ability.bite': 'Uhryznutie (neutrofil)',
     'ability.neutrophilBurst': 'Vzplanutie za zdravie (neutrofil)',
     'ability.net': 'Sieť z DNA (NET)',
+    'biome.epithelium': 'Koža',
+    'biome.lung': 'Pľúca',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falošné farby (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreSk = LoreTable(
         'Odolný, útočí na diaľku. Kruh: salva za ATP. Švih tam a späť: odrazenie.',
     'hero.neutrophil':
         'Rýchly a krehký, hryzie zblízka. Kruh: vzplanutie za zdravie. Švih tam a späť: sieť.',
+    'biome.epithelium':
+        'Rana v koži plná baktérií.',
+    'biome.lung':
+        'Chrípka sa množí v bunkách. Znič ich skôr, než prasknú.',
   },
 );

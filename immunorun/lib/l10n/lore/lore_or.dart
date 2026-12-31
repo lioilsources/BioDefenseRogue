@@ -21,6 +21,9 @@ const LoreTable loreOr = LoreTable(
     'enemy.tank': 'ବାୟୋଫିଲ୍ମ (ଷ୍ଟାଫିଲୋକକସ୍ ଗୁଚ୍ଛ)',
     'enemy.boss': 'ସୁନେଲି ଷ୍ଟାଫିଲୋକକସ୍ (ବସ୍)',
     'enemy.boss.phase2': 'ସୁନେଲି ଷ୍ଟାଫିଲୋକକସ୍ — ଦ୍ୱିତୀୟ ପର୍ଯ୍ୟାୟ',
+    'enemy.virus': 'ଫ୍ଲୁ ଭାଇରସ',
+    'enemy.boss.flu': 'ବିଶାଳ ଫ୍ଲୁ ଭାଇରସ (ବସ୍)',
+    'mechanic.infection': 'ସଂକ୍ରମିତ କୋଷ',
     'status.opsonized': 'ଚିହ୍ନିତ (ଅପସୋନାଇଜଡ୍)',
     'status.slowed': 'ମନ୍ଥର',
     'status.trapped': 'ଜାଲରେ ଫସିଛି (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreOr = LoreTable(
     'ability.bite': 'କାମୁଡ଼ା (ନ୍ୟୁଟ୍ରୋଫିଲ)',
     'ability.neutrophilBurst': 'ସ୍ୱାସ୍ଥ୍ୟ ବଦଳରେ ବିସ୍ଫୋରଣ (ନ୍ୟୁଟ୍ରୋଫିଲ)',
     'ability.net': 'DNA ଜାଲ (NET)',
+    'biome.epithelium': 'ଚର୍ମ',
+    'biome.lung': 'ଫୁସଫୁସ',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'କୃତ୍ରିମ ରଙ୍ଗ (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreOr = LoreTable(
         'ମଜବୁତ, ଦୂରରୁ ଆକ୍ରମଣ କରେ। ବୃତ୍ତ: ATP ବଦଳରେ ଗୁଳିବର୍ଷା। ଆଗପଛ ଝଟକା: ଶତ୍ରୁଙ୍କୁ ଠେଲିବା।',
     'hero.neutrophil':
         'ଦ୍ରୁତ କିନ୍ତୁ ଦୁର୍ବଳ, ପାଖରୁ କାମୁଡ଼େ। ବୃତ୍ତ: ସ୍ୱାସ୍ଥ୍ୟ ବଦଳରେ ବିସ୍ଫୋରଣ। ଆଗପଛ ଝଟକା: ଜାଲ।',
+    'biome.epithelium':
+        'ଚର୍ମର ଏକ କ୍ଷତ, ଜୀବାଣୁରେ ଭରା।',
+    'biome.lung':
+        'ଫ୍ଲୁ କୋଷ ଭିତରେ ବଢ଼େ। ଫାଟିବା ପୂର୍ବରୁ ସେଗୁଡ଼ିକୁ ନଷ୍ଟ କର।',
   },
 );

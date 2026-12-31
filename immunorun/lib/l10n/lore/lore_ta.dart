@@ -21,6 +21,9 @@ const LoreTable loreTa = LoreTable(
     'enemy.tank': 'உயிர்ப்படலம் (ஸ்டாஃபிலோகாக்கஸ் கொத்து)',
     'enemy.boss': 'தங்க ஸ்டாஃபிலோகாக்கஸ் (பாஸ்)',
     'enemy.boss.phase2': 'தங்க ஸ்டாஃபிலோகாக்கஸ் — இரண்டாம் கட்டம்',
+    'enemy.virus': 'காய்ச்சல் வைரஸ்',
+    'enemy.boss.flu': 'ராட்சத காய்ச்சல் வைரஸ் (பாஸ்)',
+    'mechanic.infection': 'தொற்றுள்ள செல்',
     'status.opsonized': 'குறியிடப்பட்டது (ஆப்சோனைஸ்டு)',
     'status.slowed': 'மெதுவானது',
     'status.trapped': 'வலையில் சிக்கியது (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreTa = LoreTable(
     'ability.bite': 'கடி (நியூட்ரோஃபில்)',
     'ability.neutrophilBurst': 'உயிர்ச்சக்தி செலவில் வெடிப்பு (நியூட்ரோஃபில்)',
     'ability.net': 'DNA வலை (NET)',
+    'biome.epithelium': 'தோல்',
+    'biome.lung': 'நுரையீரல்',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'போலி நிறங்கள் (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreTa = LoreTable(
         'உறுதியானது, தொலைவிலிருந்து தாக்கும். வட்டம்: ATP செலவில் சரமாரி. முன்னும் பின்னும் சுண்டு: எதிரிகளைத் தள்ளும்.',
     'hero.neutrophil':
         'வேகமானது ஆனால் பலவீனமானது, அருகிலிருந்து கடிக்கும். வட்டம்: உயிர்ச்சக்தி செலவில் வெடிப்பு. முன்னும் பின்னும் சுண்டு: வலை.',
+    'biome.epithelium':
+        'பாக்டீரியா நிறைந்த தோல் காயம்.',
+    'biome.lung':
+        'காய்ச்சல் வைரஸ் செல்களுக்குள் பெருகும். அவை வெடிக்கும் முன் அழித்துவிடு.',
   },
 );

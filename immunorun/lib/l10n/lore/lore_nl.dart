@@ -21,6 +21,9 @@ const LoreTable loreNl = LoreTable(
     'enemy.tank': 'Biofilm (stafylokokkenkluit)',
     'enemy.boss': 'Gouden stafylokok (baas)',
     'enemy.boss.phase2': 'Gouden stafylokok — tweede fase',
+    'enemy.virus': 'Griepvirus',
+    'enemy.boss.flu': 'Reusachtig griepvirus (baas)',
+    'mechanic.infection': 'Besmette cel',
     'status.opsonized': 'Gemarkeerd (geopsoniseerd)',
     'status.slowed': 'Vertraagd',
     'status.trapped': 'Gevangen in het net (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreNl = LoreTable(
     'ability.bite': 'Beet (neutrofiel)',
     'ability.neutrophilBurst': 'Uitbarsting voor gezondheid (neutrofiel)',
     'ability.net': 'DNA-net (NET)',
+    'biome.epithelium': 'Huid',
+    'biome.lung': 'Longen',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Valse kleuren (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreNl = LoreTable(
         'Taai, valt aan van een afstand. Cirkel: salvo voor ATP. Heen en weer vegen: terugstoot.',
     'hero.neutrophil':
         'Snel en breekbaar, bijt van dichtbij. Cirkel: uitbarsting die gezondheid kost. Heen en weer vegen: net.',
+    'biome.epithelium':
+        'Een wond in de huid vol bacteriën.',
+    'biome.lung':
+        'De griep vermeerdert zich in cellen. Vernietig ze voordat ze barsten.',
   },
 );

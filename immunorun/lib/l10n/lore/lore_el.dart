@@ -21,6 +21,9 @@ const LoreTable loreEl = LoreTable(
     'enemy.tank': 'Βιοφίλμ (σωρός σταφυλόκοκκων)',
     'enemy.boss': 'Χρυσίζων σταφυλόκοκκος (αρχηγός)',
     'enemy.boss.phase2': 'Χρυσίζων σταφυλόκοκκος — δεύτερη φάση',
+    'enemy.virus': 'Ιός της γρίπης',
+    'enemy.boss.flu': 'Γιγάντιος ιός της γρίπης (boss)',
+    'mechanic.infection': 'Μολυσμένο κύτταρο',
     'status.opsonized': 'Σημαδεμένος (οψωνοποιημένος)',
     'status.slowed': 'Επιβραδυμένος',
     'status.trapped': 'Παγιδευμένος στο δίχτυ (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreEl = LoreTable(
     'ability.bite': 'Δάγκωμα (ουδετερόφιλο)',
     'ability.neutrophilBurst': 'Έκρηξη με κόστος ζωής (ουδετερόφιλο)',
     'ability.net': 'Δίχτυ DNA (NET)',
+    'biome.epithelium': 'Δέρμα',
+    'biome.lung': 'Πνεύμονες',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Ψευδοχρώματα (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreEl = LoreTable(
         'Ανθεκτικό, επιτίθεται από μακριά. Κύκλος: ομοβροντία με ATP. Τίναγμα μπρος πίσω: απώθηση.',
     'hero.neutrophil':
         'Γρήγορο και εύθραυστο, δαγκώνει από κοντά. Κύκλος: έκρηξη με κόστος ζωής. Τίναγμα μπρος πίσω: δίχτυ.',
+    'biome.epithelium':
+        'Μια πληγή στο δέρμα γεμάτη βακτήρια.',
+    'biome.lung':
+        'Η γρίπη πολλαπλασιάζεται μέσα στα κύτταρα. Κατάστρεψέ τα πριν σκάσουν.',
   },
 );

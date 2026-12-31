@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 228 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 250 konstant.
 
 import 'balance.dart';
 
@@ -183,6 +183,28 @@ const Map<String, num> balanceLookup = {
   'memoryHpPerCell': Balance.memoryHpPerCell,
   'memoryHpCap': Balance.memoryHpCap,
   'vaccinationDamageBonus': Balance.vaccinationDamageBonus,
+  'lungHostCells': Balance.lungHostCells,
+  'hostCellRadius': Balance.hostCellRadius,
+  'hostCellSpawnMin': Balance.hostCellSpawnMin,
+  'hostCellSpawnMax': Balance.hostCellSpawnMax,
+  'infectedCellBurstTime': Balance.infectedCellBurstTime,
+  'infectedCellBurstCount': Balance.infectedCellBurstCount,
+  'infectedCellVirusHeight': Balance.infectedCellVirusHeight,
+  'virusSpriteHeight': Balance.virusSpriteHeight,
+  'biomeCardIconSize': Balance.biomeCardIconSize,
+  'fluBossSpriteHeight': Balance.fluBossSpriteHeight,
+  'fluDriftInterval': Balance.fluDriftInterval,
+  'fluPhase2DriftInterval': Balance.fluPhase2DriftInterval,
+  'fluDisguiseDuration': Balance.fluDisguiseDuration,
+  'fluDisguiseDamageMulti': Balance.fluDisguiseDamageMulti,
+  'fluDisguiseOpacity': Balance.fluDisguiseOpacity,
+  'fluPhase2SpeedMulti': Balance.fluPhase2SpeedMulti,
+  'fluDriftRingRadius': Balance.fluDriftRingRadius,
+  'fluRingCount': Balance.fluRingCount,
+  'fluRingEchoDelay': Balance.fluRingEchoDelay,
+  'fluRingSpeed': Balance.fluRingSpeed,
+  'fluBudCount': Balance.fluBudCount,
+  'fluMaxViruses': Balance.fluMaxViruses,
   'sfxMasterVolume': Balance.sfxMasterVolume,
   'sfxMinInterval': Balance.sfxMinInterval,
   'tankContactInterval': Balance.tankContactInterval,

@@ -52,7 +52,7 @@ void main() {
     waves = WaveController(
       player:          player,
       world:           world,
-      onPlayerContact: () {},
+      onPlayerContact: (_) {},
       swarmerPool:     SwarmerPool(onPlayerContact: () {}),
     )..setRoom(RoomType.boss);
     cleared = 0;

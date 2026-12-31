@@ -21,6 +21,9 @@ const LoreTable loreHe = LoreTable(
     'enemy.tank': 'ביופילם (צביר סטפילוקוקים)',
     'enemy.boss': 'סטפילוקוק זהוב (בוס)',
     'enemy.boss.phase2': 'סטפילוקוק זהוב — שלב שני',
+    'enemy.virus': 'נגיף השפעת',
+    'enemy.boss.flu': 'נגיף שפעת ענק (בוס)',
+    'mechanic.infection': 'תא נגוע',
     'status.opsonized': 'מסומן (מאופסן)',
     'status.slowed': 'מואט',
     'status.trapped': 'לכוד ברשת (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreHe = LoreTable(
     'ability.bite': 'נשיכה (נויטרופיל)',
     'ability.neutrophilBurst': 'התפרצות תמורת בריאות (נויטרופיל)',
     'ability.net': 'רשת DNA‏ (NET)',
+    'biome.epithelium': 'עור',
+    'biome.lung': 'ריאות',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'צבעים מלאכותיים (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreHe = LoreTable(
         'עמיד, תוקף מרחוק. עיגול: מטח תמורת ATP. החלקה הלוך ושוב: הדיפה.',
     'hero.neutrophil':
         'מהיר ושברירי, נושך מקרוב. עיגול: התפרצות שעולה בבריאות. החלקה הלוך ושוב: רשת.',
+    'biome.epithelium':
+        'פצע בעור מלא בחיידקים.',
+    'biome.lung':
+        'השפעת מתרבה בתוך תאים. יש להשמיד אותם לפני שיתפוצצו.',
   },
 );

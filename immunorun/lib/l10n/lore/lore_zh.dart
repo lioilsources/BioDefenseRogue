@@ -21,6 +21,9 @@ const LoreTable loreZh = LoreTable(
     'enemy.tank': '生物膜（葡萄球菌团）',
     'enemy.boss': '金黄色葡萄球菌（首领）',
     'enemy.boss.phase2': '金黄色葡萄球菌 — 第二阶段',
+    'enemy.virus': '流感病毒',
+    'enemy.boss.flu': '巨型流感病毒（首领）',
+    'mechanic.infection': '被感染的细胞',
     'status.opsonized': '已标记（被调理）',
     'status.slowed': '减速',
     'status.trapped': '被网困住（NET）',
@@ -47,6 +50,8 @@ const LoreTable loreZh = LoreTable(
     'ability.bite': '撕咬（中性粒细胞）',
     'ability.neutrophilBurst': '以生命换取的爆发（中性粒细胞）',
     'ability.net': 'DNA 之网（NET）',
+    'biome.epithelium': '皮肤',
+    'biome.lung': '肺部',
     'resource.atp': 'ATP',
     'mechanic.microscope': '伪彩色（SEM）',
   },
@@ -79,5 +84,9 @@ const LoreTable loreZh = LoreTable(
         '坚韧，远程攻击。画圈：消耗 ATP 齐射。来回轻扫：击退敌人。',
     'hero.neutrophil':
         '迅速但脆弱，近身撕咬。画圈：消耗生命的爆发。来回轻扫：撒网。',
+    'biome.epithelium':
+        '皮肤上的伤口，满是细菌。',
+    'biome.lung':
+        '流感在细胞里繁殖。在细胞破裂前消灭它们。',
   },
 );

@@ -21,6 +21,9 @@ const LoreTable loreMl = LoreTable(
     'enemy.tank': 'ബയോഫിലിം (സ്റ്റഫൈലോകോക്കസ് കൂട്ടം)',
     'enemy.boss': 'സ്വർണ സ്റ്റഫൈലോകോക്കസ് (ബോസ്)',
     'enemy.boss.phase2': 'സ്വർണ സ്റ്റഫൈലോകോക്കസ് — രണ്ടാം ഘട്ടം',
+    'enemy.virus': 'ഫ്ലൂ വൈറസ്',
+    'enemy.boss.flu': 'ഭീമൻ ഫ്ലൂ വൈറസ് (ബോസ്)',
+    'mechanic.infection': 'രോഗബാധിത കോശം',
     'status.opsonized': 'അടയാളപ്പെടുത്തിയത് (ഓപ്സണൈസ്ഡ്)',
     'status.slowed': 'മന്ദഗതിയിലായി',
     'status.trapped': 'വലയിൽ കുടുങ്ങി (NET)',
@@ -47,6 +50,8 @@ const LoreTable loreMl = LoreTable(
     'ability.bite': 'കടി (ന്യൂട്രോഫിൽ)',
     'ability.neutrophilBurst': 'ആരോഗ്യം ചെലവാക്കുന്ന സ്ഫോടനം (ന്യൂട്രോഫിൽ)',
     'ability.net': 'DNA വല (NET)',
+    'biome.epithelium': 'ചർമ്മം',
+    'biome.lung': 'ശ്വാസകോശം',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'കൃത്രിമ നിറങ്ങൾ (SEM)',
   },
@@ -79,5 +84,9 @@ const LoreTable loreMl = LoreTable(
         'കരുത്തൻ, ദൂരെനിന്ന് ആക്രമിക്കുന്നു. വൃത്തം: ATP ഉപയോഗിച്ച് വെടിയുതിർക്കൽ. മുന്നോട്ടും പിന്നോട്ടും ഫ്ലിക്ക്: ശത്രുക്കളെ തള്ളിമാറ്റൽ.',
     'hero.neutrophil':
         'വേഗമുണ്ട്, പക്ഷേ ദുർബലം; അടുത്തുനിന്ന് കടിക്കുന്നു. വൃത്തം: ആരോഗ്യം ചെലവാക്കുന്ന സ്ഫോടനം. മുന്നോട്ടും പിന്നോട്ടും ഫ്ലിക്ക്: വല.',
+    'biome.epithelium':
+        'ബാക്ടീരിയ നിറഞ്ഞ ചർമ്മത്തിലെ മുറിവ്.',
+    'biome.lung':
+        'ഫ്ലൂ കോശങ്ങൾക്കുള്ളിൽ പെരുകുന്നു. പൊട്ടുന്നതിന് മുമ്പ് അവയെ നശിപ്പിക്കൂ.',
   },
 );

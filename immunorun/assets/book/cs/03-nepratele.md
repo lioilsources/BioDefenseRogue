@@ -9,6 +9,9 @@ lore:
   - enemy.tank
   - enemy.boss
   - enemy.boss.phase2
+  - enemy.virus
+  - mechanic.infection
+  - enemy.boss.flu
 quiz:
   - question: Proč se tank ve hře tak špatně ničí?
     answers:
@@ -109,13 +112,21 @@ vyplatí, až když jich je hodně.
 
 ![Kulatý virus chřipky pokrytý krátkými výběžky](icon:virus-chripka)
 
-Ve hře zatím viry nepotkáš. **Virus** je mnohem menší než bakterie. Sám se množit neumí, nemá
-vlastní továrnu. Dostane se do tvé buňky a přinutí ji vyrábět nové viry.
+**Virus** je mnohem menší než bakterie. Sám se množit neumí, nemá vlastní továrnu. Dostane se do
+tvé buňky a přinutí ji vyrábět nové viry.
 <!-- TODO-FACT: MIKRO – virus jako vnitrobuněčný parazit, velikost oproti bakterii -->
 
-Takhle vzniká třeba rýma nebo chřipka. Antibiotika na viry nepůsobí. Proti některým virům pomáhá
-očkování, o něm je kapitola 12.
+Takhle vzniká třeba rýma nebo chřipka. Antibiotika na viry nepůsobí, proti některým pomáhá
+očkování. Chřipka navíc pomalu mění svůj povrch. Staré protilátky pak pasují hůř, a proto se
+očkování proti ní každý rok upravuje.
 <!-- TODO-FACT: MIKRO, SZU – rýma a chřipka jako virová onemocnění, antibiotika na viry neúčinkují -->
+<!-- TODO-FACT: MIKRO, SZU – antigenní drift chřipky, každoroční úprava vakcíny -->
+
+> [!doopravdy]
+> Ve hře za tebou virus pluje, nakažená buňka za pár vteřin praskne a obří virus změní povrch během
+> boje. Doopravdy viry nese vzduch a tekutina. Množí se hodiny, z buňky se odlupují postupně
+> a jejich povrch se mění měsíce.
+<!-- TODO-FACT: MIKRO – pasivní šíření viru, doba množení chřipky v buňce, pučení, rychlost driftu -->
 
 ---
 
