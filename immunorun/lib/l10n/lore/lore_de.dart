@@ -12,6 +12,11 @@ const LoreTable loreDe = LoreTable(
     'upgrade.mitochondrie': 'Mitochondrien',
     'upgrade.membrana': 'Membranfluidität',
     'upgrade.cytotoxin': 'Zytotoxische Granula',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemotaxis',
+    'upgrade.neutralizace': 'Neutralisierung (IgA)',
+    'upgrade.hojeni': 'Heilende Makrophagen (M2)',
+    'upgrade.nadph': 'NADPH-Oxidase (ROS)',
     'enemy.swarmer': 'Schwarm (Kokken)',
     'enemy.tank': 'Biofilm (Staphylokokken-Haufen)',
     'enemy.boss': 'Goldener Staphylokokkus (Boss)',
@@ -54,5 +59,15 @@ const LoreTable loreDe = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximale Dash-Ladung.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} Grundschaden der Projektile.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} Tempo des Grundangriffs.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} Reichweite, aus der ATP zu dir treibt.',
+    'upgrade.neutralizace':
+        'Treffer verletzen dich um {{balance.neutralizaceDamageMulti|pctLess}} weniger.',
+    'upgrade.hojeni':
+        'Jede geschaffte Welle gibt dir {{balance.hojeniHealPerWave|int}} Leben zurück.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} Schaden durch den Puls des oxidativen Bursts.',
   },
 );

@@ -12,6 +12,11 @@ const LoreTable lorePa = LoreTable(
     'upgrade.mitochondrie': 'ਮਾਈਟੋਕਾਂਡਰੀਆ',
     'upgrade.membrana': 'ਝਿੱਲੀ ਦੀ ਤਰਲਤਾ',
     'upgrade.cytotoxin': 'ਸਾਈਟੋਟੌਕਸਿਕ ਦਾਣੇ',
+    'upgrade.interferon': 'ਇੰਟਰਫੇਰੌਨ ਗਾਮਾ (IFN-γ)',
+    'upgrade.chemotaxe': 'ਕੀਮੋਟੈਕਸਿਸ',
+    'upgrade.neutralizace': 'ਬੇਅਸਰ ਕਰਨਾ (IgA)',
+    'upgrade.hojeni': 'ਠੀਕ ਕਰਨ ਵਾਲੇ ਮੈਕਰੋਫੇਜ (M2)',
+    'upgrade.nadph': 'NADPH ਆਕਸੀਡੇਜ਼ (ROS)',
     'enemy.swarmer': 'ਝੁੰਡ (ਕੋਕਾਈ)',
     'enemy.tank': 'ਬਾਇਓਫ਼ਿਲਮ (ਸਟੈਫ਼ੀਲੋਕੋਕਸ ਦਾ ਗੁੱਛਾ)',
     'enemy.boss': 'ਸੁਨਹਿਰੀ ਸਟੈਫ਼ੀਲੋਕੋਕਸ (ਬੌਸ)',
@@ -54,5 +59,15 @@ const LoreTable lorePa = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} ਵੱਧ ਤੋਂ ਵੱਧ ਡੈਸ਼ ਚਾਰਜ।',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ਗੋਲੀਆਂ ਦਾ ਮੁੱਢਲਾ ਨੁਕਸਾਨ।',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} ਮੁੱਢਲੇ ਹਮਲੇ ਦੀ ਰਫ਼ਤਾਰ।',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} ਦੂਰੀ ਜਿੱਥੋਂ ATP ਤੇਰੇ ਵੱਲ ਆਉਂਦਾ ਹੈ।',
+    'upgrade.neutralizace':
+        'ਸੱਟ ਨਾਲ ਤੈਨੂੰ {{balance.neutralizaceDamageMulti|pctLess}} ਘੱਟ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ।',
+    'upgrade.hojeni':
+        'ਹਰ ਪੂਰੀ ਕੀਤੀ ਲਹਿਰ {{balance.hojeniHealPerWave|int}} ਸਿਹਤ ਵਾਪਸ ਦਿੰਦੀ ਹੈ।',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ਆਕਸੀਡੇਟਿਵ ਧਮਾਕੇ ਦੀ ਤਰੰਗ ਦਾ ਨੁਕਸਾਨ।',
   },
 );

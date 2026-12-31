@@ -12,6 +12,11 @@ const LoreTable loreFr = LoreTable(
     'upgrade.mitochondrie': 'Mitochondries',
     'upgrade.membrana': 'Fluidité membranaire',
     'upgrade.cytotoxin': 'Granules cytotoxiques',
+    'upgrade.interferon': 'Interféron gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chimiotaxie',
+    'upgrade.neutralizace': 'Neutralisation (IgA)',
+    'upgrade.hojeni': 'Macrophages réparateurs (M2)',
+    'upgrade.nadph': 'NADPH oxydase (ROS)',
     'enemy.swarmer': 'Essaim (coques)',
     'enemy.tank': 'Biofilm (amas de staphylocoques)',
     'enemy.boss': 'Staphylocoque doré (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreFr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} charge de ruée maximale.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} de dégâts de base des projectiles.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} de vitesse de l\'attaque de base.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} de portée d\'où l\'ATP dérive vers toi.',
+    'upgrade.neutralizace':
+        'Les coups te blessent {{balance.neutralizaceDamageMulti|pctLess}} de moins.',
+    'upgrade.hojeni':
+        'Chaque vague vaincue te rend {{balance.hojeniHealPerWave|int}} points de vie.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} de dégâts de l\'impulsion de l\'explosion oxydative.',
   },
 );

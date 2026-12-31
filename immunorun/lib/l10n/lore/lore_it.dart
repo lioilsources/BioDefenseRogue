@@ -12,6 +12,11 @@ const LoreTable loreIt = LoreTable(
     'upgrade.mitochondrie': 'Mitocondri',
     'upgrade.membrana': 'Fluidità di membrana',
     'upgrade.cytotoxin': 'Granuli citotossici',
+    'upgrade.interferon': 'Interferone gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemiotassi',
+    'upgrade.neutralizace': 'Neutralizzazione (IgA)',
+    'upgrade.hojeni': 'Macrofagi riparatori (M2)',
+    'upgrade.nadph': 'NADPH ossidasi (ROS)',
     'enemy.swarmer': 'Sciame (cocchi)',
     'enemy.tank': 'Biofilm (ammasso di stafilococchi)',
     'enemy.boss': 'Stafilococco aureo (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreIt = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} carica di scatto massima.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} di danno base dei proiettili.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} di velocità dell\'attacco base.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} di raggio da cui l\'ATP viene verso di te.',
+    'upgrade.neutralizace':
+        'I colpi ti feriscono il {{balance.neutralizaceDamageMulti|pctLess}} in meno.',
+    'upgrade.hojeni':
+        'Ogni ondata superata ti restituisce {{balance.hojeniHealPerWave|int}} di salute.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} di danno dall\'impulso del burst ossidativo.',
   },
 );

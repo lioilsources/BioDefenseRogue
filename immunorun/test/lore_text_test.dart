@@ -67,6 +67,11 @@ void main() {
       'Speciální útok stojí o 30 % méně ATP.',
       '+1 maximální dash náboj.',
       '+25 % základní poškození projektilů.',
+      '+20 % rychlost základního útoku.',
+      '+75 % dosah, ze kterého k tobě připlouvá ATP.',
+      'Zásahy tě zraní o 20 % méně.',
+      'Za každou vyčištěnou vlnu ti přibude 8 zdraví.',
+      'Pulz při švihnutí tam a zpět dá +200 % poškození.',
     ]);
   });
 

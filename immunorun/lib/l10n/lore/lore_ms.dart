@@ -12,6 +12,11 @@ const LoreTable loreMs = LoreTable(
     'upgrade.mitochondrie': 'Mitokondria',
     'upgrade.membrana': 'Kebendaliran membran',
     'upgrade.cytotoxin': 'Granul sitotoksik',
+    'upgrade.interferon': 'Interferon gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksis',
+    'upgrade.neutralizace': 'Peneutralan (IgA)',
+    'upgrade.hojeni': 'Makrofaj penyembuh (M2)',
+    'upgrade.nadph': 'NADPH oksidase (ROS)',
     'enemy.swarmer': 'Kawanan (kokus)',
     'enemy.tank': 'Biofilem (gugusan stafilokokus)',
     'enemy.boss': 'Stafilokokus emas (bos)',
@@ -54,5 +59,15 @@ const LoreTable loreMs = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} cas luru maksimum.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} kerosakan asas peluru.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} kelajuan serangan asas.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} jarak dari mana ATP hanyut kepadamu.',
+    'upgrade.neutralizace':
+        'Serangan mencederakanmu {{balance.neutralizaceDamageMulti|pctLess}} kurang.',
+    'upgrade.hojeni':
+        'Setiap gelombang yang selesai memulihkan {{balance.hojeniHealPerWave|int}} kesihatan.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} kerosakan daripada denyut letusan oksidatif.',
   },
 );

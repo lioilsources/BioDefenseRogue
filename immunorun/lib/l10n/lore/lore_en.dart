@@ -12,6 +12,11 @@ const LoreTable loreEn = LoreTable(
     'upgrade.mitochondrie': 'Mitochondria',
     'upgrade.membrana': 'Membrane fluidity',
     'upgrade.cytotoxin': 'Cytotoxic granules',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemotaxis',
+    'upgrade.neutralizace': 'Neutralization (IgA)',
+    'upgrade.hojeni': 'Healing macrophages (M2)',
+    'upgrade.nadph': 'NADPH oxidase (ROS)',
     'enemy.swarmer': 'Swarm (cocci)',
     'enemy.tank': 'Biofilm (staphylococcus cluster)',
     'enemy.boss': 'Golden staph (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreEn = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximum dash charge.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} base projectile damage.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} basic attack speed.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} range from which ATP drifts to you.',
+    'upgrade.neutralizace':
+        'Hits hurt you {{balance.neutralizaceDamageMulti|pctLess}} less.',
+    'upgrade.hojeni':
+        'Every cleared wave restores {{balance.hojeniHealPerWave|int}} health.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} damage from the oxidative burst pulse.',
   },
 );

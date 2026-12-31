@@ -111,7 +111,7 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return '$wave. DALGA';
   }
 

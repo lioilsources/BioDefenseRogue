@@ -12,6 +12,11 @@ const LoreTable loreSv = LoreTable(
     'upgrade.mitochondrie': 'Mitokondrier',
     'upgrade.membrana': 'Membranfluiditet',
     'upgrade.cytotoxin': 'Cytotoxiska granula',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaxi',
+    'upgrade.neutralizace': 'Neutralisering (IgA)',
+    'upgrade.hojeni': 'Läkande makrofager (M2)',
+    'upgrade.nadph': 'NADPH-oxidas (ROS)',
     'enemy.swarmer': 'Svärm (kocker)',
     'enemy.tank': 'Biofilm (kluster av stafylokocker)',
     'enemy.boss': 'Gyllene stafylokock (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreSv = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximal dashladdning.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} grundskada för projektiler.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} fart på grundattacken.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} räckvidd från vilken ATP driver till dig.',
+    'upgrade.neutralizace':
+        'Träffar skadar dig {{balance.neutralizaceDamageMulti|pctLess}} mindre.',
+    'upgrade.hojeni':
+        'Varje besegrad våg ger dig {{balance.hojeniHealPerWave|int}} hälsa tillbaka.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} skada från den oxidativa burstens puls.',
   },
 );

@@ -12,6 +12,11 @@ const LoreTable loreEl = LoreTable(
     'upgrade.mitochondrie': 'Μιτοχόνδρια',
     'upgrade.membrana': 'Ρευστότητα μεμβράνης',
     'upgrade.cytotoxin': 'Κυτταροτοξικά κοκκία',
+    'upgrade.interferon': 'Ιντερφερόνη γάμμα (IFN-γ)',
+    'upgrade.chemotaxe': 'Χημειοταξία',
+    'upgrade.neutralizace': 'Εξουδετέρωση (IgA)',
+    'upgrade.hojeni': 'Επουλωτικά μακροφάγα (M2)',
+    'upgrade.nadph': 'Οξειδάση NADPH (ROS)',
     'enemy.swarmer': 'Σμήνος (κόκκοι)',
     'enemy.tank': 'Βιοφίλμ (σωρός σταφυλόκοκκων)',
     'enemy.boss': 'Χρυσίζων σταφυλόκοκκος (αρχηγός)',
@@ -54,5 +59,15 @@ const LoreTable loreEl = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} μέγιστο φορτίο εφόρμησης.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} βασική ζημιά βλημάτων.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} ταχύτητα βασικής επίθεσης.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} εμβέλεια από την οποία έρχεται το ATP σε εσένα.',
+    'upgrade.neutralizace':
+        'Τα χτυπήματα σε πληγώνουν {{balance.neutralizaceDamageMulti|pctLess}} λιγότερο.',
+    'upgrade.hojeni':
+        'Κάθε κύμα που καθαρίζεις σου δίνει {{balance.hojeniHealPerWave|int}} ζωή.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ζημιά από τον παλμό της οξειδωτικής έκρηξης.',
   },
 );

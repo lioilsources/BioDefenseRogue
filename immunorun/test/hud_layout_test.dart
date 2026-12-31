@@ -58,6 +58,18 @@ void main() {
     });
   }
 
+  testWidgets('HUD ukazuje, kolikátá vlna z kolika běží', (tester) async {
+    final c = await _pump(tester, const Size(360, 640), const HudOverlay(), 'cs');
+    c.read(waveProvider.notifier).set(const WaveSnapshot(
+        wave: 1, waves: 2, phase: WavePhase.active, timeRemaining: 0));
+    await tester.pump();
+    expect(find.text('VLNA 1/2'), findsOneWidget);
+    c.read(waveProvider.notifier).set(const WaveSnapshot(
+        wave: 1, phase: WavePhase.active, timeRemaining: 0));
+    await tester.pump();
+    expect(find.text('VLNA 1'), findsOneWidget);
+  });
+
   final screens = <String, Widget Function(ImmunoGame)>{
     'menu':  (g) => MainMenuOverlay(game: g),
     'pauza': (g) => PauseOverlay(game: g),

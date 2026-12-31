@@ -12,6 +12,11 @@ const LoreTable loreRo = LoreTable(
     'upgrade.mitochondrie': 'Mitocondrii',
     'upgrade.membrana': 'Fluiditatea membranei',
     'upgrade.cytotoxin': 'Granule citotoxice',
+    'upgrade.interferon': 'Interferon gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Chimiotaxie',
+    'upgrade.neutralizace': 'Neutralizare (IgA)',
+    'upgrade.hojeni': 'Macrofage vindecătoare (M2)',
+    'upgrade.nadph': 'NADPH oxidază (ROS)',
     'enemy.swarmer': 'Roi (coci)',
     'enemy.tank': 'Biofilm (grup de stafilococi)',
     'enemy.boss': 'Stafilococul auriu (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreRo = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} încărcare maximă de salt.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} daune de bază ale proiectilelor.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} viteza atacului de bază.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} raza din care ATP-ul vine spre tine.',
+    'upgrade.neutralizace':
+        'Loviturile te rănesc cu {{balance.neutralizaceDamageMulti|pctLess}} mai puțin.',
+    'upgrade.hojeni':
+        'Fiecare val învins îți redă {{balance.hojeniHealPerWave|int}} viață.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} daune din pulsul exploziei oxidative.',
   },
 );

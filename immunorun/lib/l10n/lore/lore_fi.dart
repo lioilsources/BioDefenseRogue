@@ -12,6 +12,11 @@ const LoreTable loreFi = LoreTable(
     'upgrade.mitochondrie': 'Mitokondriot',
     'upgrade.membrana': 'Kalvon juoksevuus',
     'upgrade.cytotoxin': 'Sytotoksiset jyväset',
+    'upgrade.interferon': 'Interferoni gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksis',
+    'upgrade.neutralizace': 'Neutralointi (IgA)',
+    'upgrade.hojeni': 'Parantavat makrofagit (M2)',
+    'upgrade.nadph': 'NADPH-oksidaasi (ROS)',
     'enemy.swarmer': 'Parvi (kokit)',
     'enemy.tank': 'Biofilmi (stafylokokkirypäs)',
     'enemy.boss': 'Kultainen stafylokokki (pomo)',
@@ -54,5 +59,15 @@ const LoreTable loreFi = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} syöksylataus maksimiin.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ammusten perusvahinkoa.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} perushyökkäyksen nopeutta.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} etäisyyttä, jolta ATP ajautuu luoksesi.',
+    'upgrade.neutralizace':
+        'Osumat satuttavat sinua {{balance.neutralizaceDamageMulti|pctLess}} vähemmän.',
+    'upgrade.hojeni':
+        'Jokainen voitettu aalto palauttaa {{balance.hojeniHealPerWave|int}} elämää.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} vahinkoa oksidatiivisen purkauksen pulssista.',
   },
 );

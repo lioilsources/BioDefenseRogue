@@ -110,7 +110,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'ĐỢT $wave';
   }
 

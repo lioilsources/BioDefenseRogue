@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 202 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 210 konstant.
 
 import 'balance.dart';
 
@@ -83,6 +83,9 @@ const Map<String, num> balanceLookup = {
   'waveClearDelay': Balance.waveClearDelay,
   'waveBaseEnemies': Balance.waveBaseEnemies,
   'waveEnemiesPerWave': Balance.waveEnemiesPerWave,
+  'combatWavesPerRoom': Balance.combatWavesPerRoom,
+  'waveExtraEnemies': Balance.waveExtraEnemies,
+  'waveBreak': Balance.waveBreak,
   'gateSize': Balance.gateSize,
   'gatePointerDistance': Balance.gatePointerDistance,
   'gatePointerSize': Balance.gatePointerSize,
@@ -150,6 +153,11 @@ const Map<String, num> balanceLookup = {
   'mitochondrieCostMulti': Balance.mitochondrieCostMulti,
   'cytotoxinDamageMulti': Balance.cytotoxinDamageMulti,
   'membranaExtraDashCharges': Balance.membranaExtraDashCharges,
+  'interferonFireRateMulti': Balance.interferonFireRateMulti,
+  'chemotaxeMagnetMulti': Balance.chemotaxeMagnetMulti,
+  'neutralizaceDamageMulti': Balance.neutralizaceDamageMulti,
+  'hojeniHealPerWave': Balance.hojeniHealPerWave,
+  'nadphPulseMulti': Balance.nadphPulseMulti,
   'upgradeCardIconSize': Balance.upgradeCardIconSize,
   'overlayScreenMargin': Balance.overlayScreenMargin,
   'memoryCellsPerRoom': Balance.memoryCellsPerRoom,

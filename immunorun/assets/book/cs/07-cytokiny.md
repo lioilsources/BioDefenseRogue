@@ -6,6 +6,8 @@ palette: peach
 hero: 07-cytokiny-hero.webp
 lore:
   - upgrade.treg
+  - upgrade.interferon
+  - upgrade.chemotaxe
 quiz:
   - question: Co jsou cytokiny?
     answers:
@@ -40,14 +42,16 @@ a jiná je zachytí na svém povrchu. Tak se dozví, co se děje a co má dělat
 <!-- TODO-FACT: JANEWAY – cytokiny jako signální bílkoviny, receptory na povrchu buněk -->
 
 Velkou skupinu cytokinů tvoří **interleukiny|interleukin**, zkráceně IL. Mají čísla. Název
-znamená zhruba „zpráva mezi bílými krvinkami“.
+znamená zhruba „zpráva mezi bílými krvinkami“. Zpráva
+{{lore.upgrade.interferon}} pomáhá makrofágu ničit pohlcené bakterie.
 <!-- TODO-FACT: JANEWAY – interleukiny, původ názvu (inter + leukocyt), číslování -->
+<!-- TODO-FACT: JANEWAY – IFN-gama, aktivace makrofágů -->
 
 ---
 
 ## Chemotaxe {#chemotaxe}
 
-Ve hře nepřátelé přicházejí za tebou. V těle to bývá naopak: obránci hledají nepřítele.
+Ve hře nepřátelé přicházejí za tebou a karta {{lore.upgrade.chemotaxe}} k tobě přitáhne ATP. V těle to bývá naopak: obránci hledají nepřítele.
 
 Kde je infekce, tam buňky vypouštějí zprávy. Čím blíž k infekci, tím je zpráv víc. Obránce jde
 tam, kde je zpráva nejsilnější, až dorazí na místo. Tomu se říká **chemotaxe**.

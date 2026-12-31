@@ -12,6 +12,11 @@ const LoreTable loreEs = LoreTable(
     'upgrade.mitochondrie': 'Mitocondrias',
     'upgrade.membrana': 'Fluidez de membrana',
     'upgrade.cytotoxin': 'Gránulos citotóxicos',
+    'upgrade.interferon': 'Interferón gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Quimiotaxis',
+    'upgrade.neutralizace': 'Neutralización (IgA)',
+    'upgrade.hojeni': 'Macrófagos reparadores (M2)',
+    'upgrade.nadph': 'NADPH oxidasa (ROS)',
     'enemy.swarmer': 'Enjambre (cocos)',
     'enemy.tank': 'Biopelícula (racimo de estafilococos)',
     'enemy.boss': 'Estafilococo dorado (jefe)',
@@ -54,5 +59,15 @@ const LoreTable loreEs = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} carga máxima de embestida.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} de daño base de los proyectiles.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} de velocidad del ataque básico.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} de alcance desde el que el ATP viene hacia ti.',
+    'upgrade.neutralizace':
+        'Los golpes te hacen un {{balance.neutralizaceDamageMulti|pctLess}} menos de daño.',
+    'upgrade.hojeni':
+        'Cada oleada superada te devuelve {{balance.hojeniHealPerWave|int}} de vida.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} de daño del pulso del estallido oxidativo.',
   },
 );

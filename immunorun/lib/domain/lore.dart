@@ -356,6 +356,75 @@ const List<LoreEntry> allLore = [
     anchor:    'granule',
     sourceRef: '$loreTodoFact: JANEWAY – NK buňky, CD8 T, perforin',
   ),
+  LoreEntry(
+    id:        'upgrade.interferon',
+    kind:      LoreKind.upgrade,
+    ref:       UpgradeId.interferon,
+    nameCz:    'Interferon gama (IFN-γ)',
+    inGameCz:  '{{balance.interferonFireRateMulti|pctDelta}} rychlost základního '
+               'útoku.',
+    realityCz: 'Interferon gama posílají hlavně T buňky a NK buňky. Makrofág po '
+               'něm nestřílí rychleji, ale lépe ničí bakterie, které už pohltil.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.cytokiny,
+    anchor:    'cytokiny',
+    sourceRef: '$loreTodoFact: JANEWAY – IFN-gama, aktivace makrofágů',
+  ),
+  LoreEntry(
+    id:        'upgrade.chemotaxe',
+    kind:      LoreKind.upgrade,
+    ref:       UpgradeId.chemotaxe,
+    nameCz:    'Chemotaxe',
+    inGameCz:  '{{balance.chemotaxeMagnetMulti|pctDelta}} dosah, ze kterého k tobě '
+               'připlouvá ATP.',
+    realityCz: 'Chemotaxe nic nepřitahuje k buňce. Naopak buňka sama leze tam, '
+               'odkud přichází nejvíc zpráv.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.cytokiny,
+    anchor:    'chemotaxe',
+    sourceRef: '$loreTodoFact: JANEWAY – chemotaxe, chemokiny',
+  ),
+  LoreEntry(
+    id:        'upgrade.neutralizace',
+    kind:      LoreKind.upgrade,
+    ref:       UpgradeId.neutralizace,
+    nameCz:    'Neutralizace (IgA)',
+    inGameCz:  'Zásahy tě zraní o {{balance.neutralizaceDamageMulti|pctLess}} méně.',
+    realityCz: 'Neutralizační protilátka není brnění. Přilepí se na virus nebo '
+               'jed a zakryje mu místo, kterým by škodil.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.protilatky,
+    anchor:    'znacka-ne-zbran',
+    sourceRef: '$loreTodoFact: JANEWAY – neutralizace toxinů a virů, IgA',
+  ),
+  LoreEntry(
+    id:        'upgrade.hojeni',
+    kind:      LoreKind.upgrade,
+    ref:       UpgradeId.hojeni,
+    nameCz:    'Hojivé makrofágy (M2)',
+    inGameCz:  'Za každou vyčištěnou vlnu ti přibude '
+               '{{balance.hojeniHealPerWave|int}} zdraví.',
+    realityCz: 'Hojivé makrofágy neléčí samy sebe. Uklidí po boji a pošlou zprávy, '
+               'podle kterých se opravuje tkáň; trvá to dny, ne vteřiny.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.zanet,
+    anchor:    'konec-zanetu',
+    sourceRef: '$loreTodoFact: JANEWAY – makrofágy M2, hojení tkáně',
+  ),
+  LoreEntry(
+    id:        'upgrade.nadph',
+    kind:      LoreKind.upgrade,
+    ref:       UpgradeId.nadph,
+    nameCz:    'NADPH oxidáza (ROS)',
+    inGameCz:  'Pulz při švihnutí tam a zpět dá '
+               '{{balance.nadphPulseMulti|pctDelta}} poškození.',
+    realityCz: 'Tenhle enzym opravdu vyrábí kyslíkové radikály z kyslíku. Pouští je '
+               'ale hlavně dovnitř váčku s pohlcenou bakterií, ne do okolí.',
+    lie:       LieSize.small,
+    chapter:   BookChapter.fagocytoza,
+    anchor:    'ros',
+    sourceRef: '$loreTodoFact: JANEWAY – NADPH oxidáza, oxidativní vzplanutí',
+  ),
 
   // ── Nepřátelé ─────────────────────────────────────────────────────────────
   LoreEntry(

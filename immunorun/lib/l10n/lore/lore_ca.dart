@@ -12,6 +12,11 @@ const LoreTable loreCa = LoreTable(
     'upgrade.mitochondrie': 'Mitocondris',
     'upgrade.membrana': 'Fluïdesa de membrana',
     'upgrade.cytotoxin': 'Grànuls citotòxics',
+    'upgrade.interferon': 'Interferó gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Quimiotaxi',
+    'upgrade.neutralizace': 'Neutralització (IgA)',
+    'upgrade.hojeni': 'Macròfags reparadors (M2)',
+    'upgrade.nadph': 'NADPH oxidasa (ROS)',
     'enemy.swarmer': 'Eixam (cocs)',
     'enemy.tank': 'Biofilm (grup d\'estafilococs)',
     'enemy.boss': 'Estafilococ daurat (cap)',
@@ -54,5 +59,15 @@ const LoreTable loreCa = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} càrrega màxima d\'envestida.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} de dany base dels projectils.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} de velocitat de l\'atac bàsic.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} d\'abast des d\'on l\'ATP ve cap a tu.',
+    'upgrade.neutralizace':
+        'Els cops et fan un {{balance.neutralizaceDamageMulti|pctLess}} menys de dany.',
+    'upgrade.hojeni':
+        'Cada onada superada et torna {{balance.hojeniHealPerWave|int}} de vida.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} de dany del pols de l\'esclat oxidatiu.',
   },
 );

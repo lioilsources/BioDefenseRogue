@@ -60,6 +60,12 @@ String upgradeIconAsset(UpgradeId id) => 'assets/images/icons/${switch (id) {
       UpgradeId.mitochondrie => 'mitochondrie',
       UpgradeId.membrana     => 'membrana',
       UpgradeId.cytotoxin    => 'cytotoxin',
+      // Sdílené s knihou a dveřmi: kdo signál nebo látku v těle dodává.
+      UpgradeId.interferon   => 't-bunka',
+      UpgradeId.chemotaxe    => 'dendriticka-bunka',
+      UpgradeId.neutralizace => 'b-bunka',
+      UpgradeId.hojeni       => 'leceni',
+      UpgradeId.nadph        => 'cervena-krvinka',
     }}.webp';
 
 class _UpgradeCard extends StatelessWidget {

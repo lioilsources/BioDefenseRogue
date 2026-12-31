@@ -76,8 +76,8 @@
   },
   "hudWave": "VLNA {wave}",
   "@hudWave": {
-    "description": "Probíhající vlna nepřátel.",
-    "placeholders": {"wave": {"type": "int"}}
+    "description": "Probíhající vlna nepřátel; wave je pořadí, nebo „1/2“ (z kolika).",
+    "placeholders": {"wave": {"type": "String"}}
   },
   "hudWaveCleared": "VLNA {wave} — VYČIŠTĚNO!",
   "@hudWaveCleared": {

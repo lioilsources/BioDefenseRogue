@@ -12,6 +12,11 @@ const LoreTable loreBn = LoreTable(
     'upgrade.mitochondrie': 'মাইটোকন্ড্রিয়া',
     'upgrade.membrana': 'ঝিল্লির তরলতা',
     'upgrade.cytotoxin': 'সাইটোটক্সিক দানা',
+    'upgrade.interferon': 'ইন্টারফেরন গামা (IFN-γ)',
+    'upgrade.chemotaxe': 'কেমোট্যাক্সিস',
+    'upgrade.neutralizace': 'নিষ্ক্রিয়করণ (IgA)',
+    'upgrade.hojeni': 'নিরাময়কারী ম্যাক্রোফেজ (M2)',
+    'upgrade.nadph': 'NADPH অক্সিডেজ (ROS)',
     'enemy.swarmer': 'ঝাঁক (কক্কাই)',
     'enemy.tank': 'বায়োফিল্ম (স্ট্যাফাইলোকক্কাসের গুচ্ছ)',
     'enemy.boss': 'সোনালি স্ট্যাফাইলোকক্কাস (বস)',
@@ -54,5 +59,15 @@ const LoreTable loreBn = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} সর্বোচ্চ ড্যাশ চার্জ।',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} প্রক্ষেপকের মৌলিক ক্ষতি।',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} মৌলিক আক্রমণের গতি।',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} দূরত্ব থেকে ATP তোমার দিকে ভেসে আসে।',
+    'upgrade.neutralizace':
+        'আঘাতে তোমার {{balance.neutralizaceDamageMulti|pctLess}} কম ক্ষতি হয়।',
+    'upgrade.hojeni':
+        'প্রতিটি ঢেউ শেষ করলে {{balance.hojeniHealPerWave|int}} স্বাস্থ্য ফিরে পাও।',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} অক্সিডেটিভ বিস্ফোরণের পালসের ক্ষতি।',
   },
 );

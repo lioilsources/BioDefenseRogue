@@ -12,6 +12,11 @@ const LoreTable loreSl = LoreTable(
     'upgrade.mitochondrie': 'Mitohondriji',
     'upgrade.membrana': 'Fluidnost membrane',
     'upgrade.cytotoxin': 'Citotoksična zrnca',
+    'upgrade.interferon': 'Interferon gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksa',
+    'upgrade.neutralizace': 'Nevtralizacija (IgA)',
+    'upgrade.hojeni': 'Celilni makrofagi (M2)',
+    'upgrade.nadph': 'NADPH-oksidaza (ROS)',
     'enemy.swarmer': 'Roj (koki)',
     'enemy.tank': 'Biofilm (skupek stafilokokov)',
     'enemy.boss': 'Zlati stafilokok (šef)',
@@ -54,5 +59,15 @@ const LoreTable loreSl = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} največji naboj sunka.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} osnovne škode izstrelkov.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} hitrosti osnovnega napada.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} dosega, iz katerega ATP priplava k tebi.',
+    'upgrade.neutralizace':
+        'Zadetki te ranijo {{balance.neutralizaceDamageMulti|pctLess}} manj.',
+    'upgrade.hojeni':
+        'Vsak premagan val ti povrne {{balance.hojeniHealPerWave|int}} zdravja.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} škode pulza oksidativnega izbruha.',
   },
 );

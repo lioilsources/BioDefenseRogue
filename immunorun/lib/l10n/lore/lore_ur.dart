@@ -12,6 +12,11 @@ const LoreTable loreUr = LoreTable(
     'upgrade.mitochondrie': 'مائٹوکونڈریا',
     'upgrade.membrana': 'جھلی کی روانی',
     'upgrade.cytotoxin': 'سائٹوٹاکسک دانے',
+    'upgrade.interferon': 'انٹرفیرون گاما (IFN-γ)',
+    'upgrade.chemotaxe': 'کیموٹیکسس',
+    'upgrade.neutralizace': 'بے اثر کرنا (IgA)',
+    'upgrade.hojeni': 'شفا بخش میکروفیج (M2)',
+    'upgrade.nadph': 'NADPH آکسیڈیز (ROS)',
     'enemy.swarmer': 'غول (کوکائی)',
     'enemy.tank': 'بائیوفلم (اسٹیفیلوکوکس کا گچھا)',
     'enemy.boss': 'سنہری اسٹیفیلوکوکس (باس)',
@@ -54,5 +59,15 @@ const LoreTable loreUr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} زیادہ سے زیادہ ڈیش چارج۔',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} گولیوں کا بنیادی نقصان۔',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} بنیادی حملے کی رفتار۔',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} فاصلہ جہاں سے ATP تمہاری طرف آتا ہے۔',
+    'upgrade.neutralizace':
+        'ضرب سے تمہیں {{balance.neutralizaceDamageMulti|pctLess}} کم نقصان ہوتا ہے۔',
+    'upgrade.hojeni':
+        'ہر مکمل لہر {{balance.hojeniHealPerWave|int}} صحت واپس دیتی ہے۔',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} آکسیڈیٹو دھماکے کی لہر کا نقصان۔',
   },
 );

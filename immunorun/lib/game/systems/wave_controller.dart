@@ -17,11 +17,13 @@ class WaveSnapshot {
     required this.wave,
     required this.phase,
     required this.timeRemaining,
+    this.waves = 1,
   });
 
   final int       wave;
   final WavePhase phase;
   final double    timeRemaining;
+  final int       waves; // vln v místnosti celkem
 }
 
 class WaveController extends Component {
@@ -39,7 +41,8 @@ class WaveController extends Component {
 
   // Callbacks pro ImmunoGame
   void Function(int wave)? onWaveStart;
-  void Function(int wave)? onWaveCleared;
+  void Function(int wave)? onWaveCleared; // každá vlna
+  void Function()?         onRoomCleared; // poslední vlna místnosti
 
   int       _wave       = 0;
   WavePhase _phase      = WavePhase.countdown;
@@ -52,12 +55,14 @@ class WaveController extends Component {
   bool hold = false;
 
   int       get wave  => _wave;
+  int       get waves => wavesInRoom(_roomType);
   WavePhase get phase => _phase;
 
   WaveSnapshot get snapshot => WaveSnapshot(
         wave:          _wave,
         phase:         _phase,
         timeRemaining: _timer.clamp(0.0, double.infinity),
+        waves:         waves,
       );
 
   void setRoom(RoomType type, {int difficulty = 0}) {
@@ -107,7 +112,11 @@ class WaveController extends Component {
 
     // Boss a treasure nerozrodí řadové nepřátele (composeWave vrátí nuly);
     // bosse spawne ImmunoGame via onWaveStart callback
-    final comp = composeWave(roomType: _roomType, difficulty: _difficulty);
+    final comp = composeWave(
+      roomType:   _roomType,
+      difficulty: _difficulty,
+      wave:       _wave,
+    );
     _spawnSwarmers(comp.swarmers);
     _spawnTanks(comp.tanks);
     onWaveStart?.call(_wave);
@@ -135,17 +144,24 @@ class WaveController extends Component {
   }
 
   void _onCleared() {
-    _phase = WavePhase.cleared;
-    _timer = Balance.waveClearDelay;
+    final last = _wave >= waves;
+    _phase = last ? WavePhase.cleared : WavePhase.countdown;
+    _timer = last ? Balance.waveClearDelay : Balance.waveBreak;
     onWaveCleared?.call(_wave);
+    if (last) onRoomCleared?.call();
   }
 
-  void reset() {
-    // Nepřipojený nepřítel z minulé místnosti by se jinak připojil v nové.
+  /// Zahodí nepřátele, kteří se ještě nepřipojili.
+  void dropPending() {
     for (final e in _pending) {
       e.removeFromParent();
     }
     _pending.clear();
+  }
+
+  void reset() {
+    // Nepřipojený nepřítel z minulé místnosti by se jinak připojil v nové.
+    dropPending();
     _wave  = 0;
     _phase = WavePhase.countdown;
     _timer = Balance.waveCountdown;

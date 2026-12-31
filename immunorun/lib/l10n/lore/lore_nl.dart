@@ -12,6 +12,11 @@ const LoreTable loreNl = LoreTable(
     'upgrade.mitochondrie': 'Mitochondriën',
     'upgrade.membrana': 'Membraanvloeibaarheid',
     'upgrade.cytotoxin': 'Cytotoxische korrels',
+    'upgrade.interferon': 'Interferon-gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemotaxis',
+    'upgrade.neutralizace': 'Neutralisatie (IgA)',
+    'upgrade.hojeni': 'Helende macrofagen (M2)',
+    'upgrade.nadph': 'NADPH-oxidase (ROS)',
     'enemy.swarmer': 'Zwerm (kokken)',
     'enemy.tank': 'Biofilm (stafylokokkenkluit)',
     'enemy.boss': 'Gouden stafylokok (baas)',
@@ -54,5 +59,15 @@ const LoreTable loreNl = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximale dashlading.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} basisschade van projectielen.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} snelheid van de basisaanval.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} bereik waaruit ATP naar je toe drijft.',
+    'upgrade.neutralizace':
+        'Treffers verwonden je {{balance.neutralizaceDamageMulti|pctLess}} minder.',
+    'upgrade.hojeni':
+        'Elke verslagen golf geeft je {{balance.hojeniHealPerWave|int}} levenspunten terug.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} schade door de puls van de oxidatieve uitbarsting.',
   },
 );

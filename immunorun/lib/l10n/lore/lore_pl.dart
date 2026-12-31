@@ -12,6 +12,11 @@ const LoreTable lorePl = LoreTable(
     'upgrade.mitochondrie': 'Mitochondria',
     'upgrade.membrana': 'Płynność błony',
     'upgrade.cytotoxin': 'Ziarnistości cytotoksyczne',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemotaksja',
+    'upgrade.neutralizace': 'Neutralizacja (IgA)',
+    'upgrade.hojeni': 'Gojące makrofagi (M2)',
+    'upgrade.nadph': 'Oksydaza NADPH (ROS)',
     'enemy.swarmer': 'Rój (ziarniaki)',
     'enemy.tank': 'Biofilm (skupisko gronkowców)',
     'enemy.boss': 'Gronkowiec złocisty (boss)',
@@ -54,5 +59,15 @@ const LoreTable lorePl = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maksymalny ładunek zrywu.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} podstawowych obrażeń pocisków.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} szybkości ataku podstawowego.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} zasięgu, z którego ATP płynie do ciebie.',
+    'upgrade.neutralizace':
+        'Trafienia ranią cię o {{balance.neutralizaceDamageMulti|pctLess}} mniej.',
+    'upgrade.hojeni':
+        'Każda pokonana fala przywraca {{balance.hojeniHealPerWave|int}} zdrowia.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} obrażeń impulsu wybuchu tlenowego.',
   },
 );

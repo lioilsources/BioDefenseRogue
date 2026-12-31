@@ -111,7 +111,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'ONADA $wave';
   }
 

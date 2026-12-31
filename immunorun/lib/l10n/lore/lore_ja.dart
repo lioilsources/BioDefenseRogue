@@ -12,6 +12,11 @@ const LoreTable loreJa = LoreTable(
     'upgrade.mitochondrie': 'ミトコンドリア',
     'upgrade.membrana': '膜の流動性',
     'upgrade.cytotoxin': '細胞傷害性顆粒',
+    'upgrade.interferon': 'インターフェロンγ（IFN-γ）',
+    'upgrade.chemotaxe': '走化性',
+    'upgrade.neutralizace': '中和（IgA）',
+    'upgrade.hojeni': '治癒マクロファージ（M2）',
+    'upgrade.nadph': 'NADPHオキシダーゼ（ROS）',
     'enemy.swarmer': '群れ（球菌）',
     'enemy.tank': 'バイオフィルム（ブドウ球菌の塊）',
     'enemy.boss': '黄色ブドウ球菌（ボス）',
@@ -54,5 +59,15 @@ const LoreTable loreJa = LoreTable(
         'ダッシュの最大チャージ+{{balance.membranaExtraDashCharges|int}}。',
     'upgrade.cytotoxin':
         '弾の基本ダメージ{{balance.cytotoxinDamageMulti|pctDelta}}。',
+    'upgrade.interferon':
+        '通常攻撃の速さ{{balance.interferonFireRateMulti|pctDelta}}。',
+    'upgrade.chemotaxe':
+        'ATPを引き寄せる範囲{{balance.chemotaxeMagnetMulti|pctDelta}}。',
+    'upgrade.neutralizace':
+        '受けるダメージが{{balance.neutralizaceDamageMulti|pctLess}}減る。',
+    'upgrade.hojeni':
+        'ウェーブをクリアするたびに体力が{{balance.hojeniHealPerWave|int}}回復する。',
+    'upgrade.nadph':
+        '酸化的バーストのパルスダメージ{{balance.nadphPulseMulti|pctDelta}}。',
   },
 );

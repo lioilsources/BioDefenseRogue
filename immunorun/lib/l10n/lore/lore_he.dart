@@ -12,6 +12,11 @@ const LoreTable loreHe = LoreTable(
     'upgrade.mitochondrie': 'מיטוכונדריה',
     'upgrade.membrana': 'נזילות הקרום',
     'upgrade.cytotoxin': 'גרנולות ציטוטוקסיות',
+    'upgrade.interferon': 'אינטרפרון גמא (IFN-γ)',
+    'upgrade.chemotaxe': 'כימוטקסיס',
+    'upgrade.neutralizace': 'נטרול (IgA)',
+    'upgrade.hojeni': 'מקרופאגים מרפאים (M2)',
+    'upgrade.nadph': 'NADPH אוקסידאז (ROS)',
     'enemy.swarmer': 'נחיל (קוקים)',
     'enemy.tank': 'ביופילם (צביר סטפילוקוקים)',
     'enemy.boss': 'סטפילוקוק זהוב (בוס)',
@@ -54,5 +59,15 @@ const LoreTable loreHe = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} מטען זינוק מרבי.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} לנזק הבסיסי של הקליעים.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} למהירות ההתקפה הבסיסית.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} לטווח שממנו ATP נסחף אליך.',
+    'upgrade.neutralizace':
+        'פגיעות מזיקות לך {{balance.neutralizaceDamageMulti|pctLess}} פחות.',
+    'upgrade.hojeni':
+        'כל גל שמנצחים מחזיר {{balance.hojeniHealPerWave|int}} חיים.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} לנזק של פעימת ההתפרצות החמצונית.',
   },
 );

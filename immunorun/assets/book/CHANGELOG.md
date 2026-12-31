@@ -14,3 +14,5 @@
   a u 17 hesel slovníčku; soubory sdílené se hrou (`assets/images/icons/`, `art/icons/manifest.json`).
 - 2026-11-14: strana pro rodiče, Soukromí: hra posílá anonymní statistiky hraní a jdou vypnout
   (`docs/telemetry.md`).
+- 2026-12-31: kapitoly 04, 06, 07 a 08 zmiňují nové karty (NADPH oxidáza, hojivé makrofágy, interferon
+  gama, chemotaxe, neutralizace); tvrzení čekají na garanta.

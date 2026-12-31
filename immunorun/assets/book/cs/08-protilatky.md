@@ -7,6 +7,7 @@ hero: 08-protilatky-hero.webp
 lore:
   - upgrade.opsonin
   - status.opsonized
+  - upgrade.neutralizace
 quiz:
   - question: Jaký tvar má protilátka?
     answers:
@@ -90,7 +91,7 @@ nepřítele rychleji najdou a pohltí.
 <!-- TODO-FACT: JANEWAY – protilátka sama nezabíjí, usnadňuje fagocytózu -->
 
 Protilátky umějí ještě jednu věc. Přilepí se na virus nebo na jed a zakryjí mu místo, kterým by
-škodil.
+škodil. Ve hře to dělá karta {{lore.upgrade.neutralizace}}: zásahy tě zraní méně. Brnění to ale není.
 <!-- TODO-FACT: JANEWAY – neutralizace virů a toxinů protilátkami -->
 
 > [!doopravdy]

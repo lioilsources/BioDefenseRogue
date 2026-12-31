@@ -8,6 +8,7 @@ lore:
   - ability.phagocytosis
   - ability.oxidativeBurst
   - ability.lysozymeBurst
+  - upgrade.nadph
 quiz:
   - question: Co znamená fagocytóza?
     answers:
@@ -69,7 +70,8 @@ drobné kousky.
 ## Kyslíkové radikály {#ros}
 
 Ve hře švihneš prstem tam a zpět a kolem tebe projde pulz. Na {{balance.jukeIframes|s}} tě nic
-nezraní. Hra tomu říká oxidativní vzplanutí.
+nezraní. Hra tomu říká oxidativní vzplanutí. Karta {{lore.upgrade.nadph}} dá pulzu
+{{balance.nadphPulseMulti|pctDelta}} poškození.
 
 Doopravdy makrofág umí z kyslíku vyrobit velmi reaktivní látky. Jsou to **kyslíkové
 radikály|ros**, zkráceně ROS (anglicky reactive oxygen species). Rozbijí skoro všechno, na co
@@ -81,7 +83,7 @@ fagozomu. Tam zasáhnou jen pohlcenou bakterii.
 <!-- TODO-FACT: JANEWAY – ROS převážně do fagozomu; riziko poškození vlastní tkáně -->
 
 > [!zvedave]
-> ROS vyrábí zvláštní enzym ve stěně fagozomu. Z kyslíku udělá nestálou molekulu a z ní vznikají
+> ROS vyrábí zvláštní enzym ve stěně fagozomu, NADPH oxidáza. Z kyslíku udělá nestálou molekulu a z ní vznikají
 > další, třeba peroxid vodíku. Při silném zánětu může část ROS uniknout ven. Pak trochu poškodí
 > i okolní tkáň.
 <!-- TODO-FACT: JANEWAY – NADPH oxidáza, superoxid, peroxid vodíku; únik ROS a poškození tkáně -->

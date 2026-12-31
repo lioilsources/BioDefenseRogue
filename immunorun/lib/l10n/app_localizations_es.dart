@@ -111,7 +111,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'OLEADA $wave';
   }
 

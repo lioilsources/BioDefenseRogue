@@ -12,6 +12,11 @@ const LoreTable loreVi = LoreTable(
     'upgrade.mitochondrie': 'Ty thể',
     'upgrade.membrana': 'Tính lưu động của màng',
     'upgrade.cytotoxin': 'Hạt gây độc tế bào',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Hóa hướng động',
+    'upgrade.neutralizace': 'Trung hòa (IgA)',
+    'upgrade.hojeni': 'Đại thực bào chữa lành (M2)',
+    'upgrade.nadph': 'NADPH oxidase (ROS)',
     'enemy.swarmer': 'Bầy (cầu khuẩn)',
     'enemy.tank': 'Màng sinh học (cụm tụ cầu)',
     'enemy.boss': 'Tụ cầu vàng (trùm)',
@@ -54,5 +59,15 @@ const LoreTable loreVi = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} lượt lướt tối đa.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} sát thương cơ bản của đạn.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} tốc độ đòn cơ bản.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} tầm hút ATP về phía bạn.',
+    'upgrade.neutralizace':
+        'Bạn chịu ít hơn {{balance.neutralizaceDamageMulti|pctLess}} sát thương khi trúng đòn.',
+    'upgrade.hojeni':
+        'Mỗi đợt vượt qua hồi {{balance.hojeniHealPerWave|int}} máu.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} sát thương của xung bùng nổ oxy hóa.',
   },
 );

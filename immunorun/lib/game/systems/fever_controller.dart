@@ -26,6 +26,7 @@ class FeverController {
   double _tempC;
   double _criticalAccumulator = 0.0;
   bool   _roomClear           = false;
+  double _hpDebt              = 0.0; // nasčítaná ztráta zdraví pod 1 HP
 
   double get tempC      => _tempC;
   bool   get isDead     => _criticalAccumulator >= Balance.feverCriticalKillDelay;
@@ -75,12 +76,24 @@ class FeverController {
     _tempC = (_tempC - decay * dt)
              .clamp(Balance.feverMin, Balance.feverMax);
 
+    // vysoká horečka ubírá zdraví po zlomcích; celé body bere takeHpDrain()
+    if (_tempC >= Balance.feverHyperStart) {
+      _hpDebt += Balance.feverHpDrainHyper * dt;
+    }
+
     // kritický akumulátor
     if (_zone == FeverZone.critical) {
       _criticalAccumulator += dt;
     } else {
       _criticalAccumulator = (_criticalAccumulator - dt * 0.5).clamp(0.0, double.infinity);
     }
+  }
+
+  /// Celé body zdraví, které horečka od posledního volání ubrala.
+  int takeHpDrain() {
+    final whole = _hpDebt.floor();
+    _hpDebt -= whole;
+    return whole;
   }
 
   void _rise(double amount) {
@@ -90,6 +103,7 @@ class FeverController {
   void reset() {
     _tempC = Balance.feverMin;
     _criticalAccumulator = 0.0;
+    _hpDebt = 0.0;
     _roomClear = false;
   }
 }

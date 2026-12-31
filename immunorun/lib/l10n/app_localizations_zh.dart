@@ -110,7 +110,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return '第 $wave 波';
   }
 
@@ -248,7 +248,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return '第 $wave 波';
   }
 

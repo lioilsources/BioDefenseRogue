@@ -29,6 +29,28 @@ void main() {
       expect(c.feverPerShot, Balance.pyrogenFeverPerShot);
     });
 
+    test('nové karty mění každá jen svůj modifikátor', () {
+      final c = UpgradeController();
+      expect(c.fireRateMulti, 1.0);
+      expect(c.pickupMagnetMulti, 1.0);
+      expect(c.damageTakenMulti, 1.0);
+      expect(c.healPerWave, 0);
+      expect(c.pulseDamageMulti, 1.0);
+      c
+        ..acquire(UpgradeId.interferon)
+        ..acquire(UpgradeId.chemotaxe)
+        ..acquire(UpgradeId.neutralizace)
+        ..acquire(UpgradeId.hojeni)
+        ..acquire(UpgradeId.nadph);
+      expect(c.fireRateMulti, Balance.interferonFireRateMulti);
+      expect(c.pickupMagnetMulti, Balance.chemotaxeMagnetMulti);
+      expect(c.damageTakenMulti, Balance.neutralizaceDamageMulti);
+      expect(c.healPerWave, Balance.hojeniHealPerWave);
+      expect(c.pulseDamageMulti, Balance.nadphPulseMulti);
+      expect(c.damageMulti, 1.0);
+      expect(c.onHitStatuses, isEmpty);
+    });
+
     test('opsonin + histamin: on-hit statusy', () {
       final c = UpgradeController()
         ..acquire(UpgradeId.opsonin)
