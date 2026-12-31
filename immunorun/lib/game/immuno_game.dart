@@ -198,6 +198,7 @@ class ImmunoGame extends FlameGame
     );
     _waves.onWaveStart   = _onWaveStart;
     _waves.onWaveCleared = _onWaveCleared;
+    _waves.onRoomCleared = _onRoomCleared;
 
     await _activeWorld.add(_waves);
     _activeWorld.children.register<Enemy>();
@@ -458,7 +459,12 @@ class ImmunoGame extends FlameGame
   }
 
   void _onWaveCleared(int wave) {
-    _wavesCleared = wave;
+    // Léčebná místnost je bez boje, do počtu vln nepatří.
+    if (_currentNode?.type != RoomType.treasure) _wavesCleared++;
+    _player.heal(upgrades.healPerWave);
+  }
+
+  void _onRoomCleared() {
     _roomsCleared++;
     _fever.setRoomClear(true);
     _flushEncounters(toast: true);
@@ -774,11 +780,7 @@ class ImmunoGame extends FlameGame
     );
     encounters.reportFeverZone(_fever.snapshot.zone);
 
-    if (_fever.snapshot.zone == FeverZone.hyper ||
-        _fever.snapshot.zone == FeverZone.critical) {
-      _player.takeDamage((Balance.feverHpDrainHyper * dt).round());
-      if (_player.isDead) _lastDamageSource = 'fever';
-    }
+    if (_player.drainHp(_fever.takeHpDrain())) _lastDamageSource = 'fever';
 
     if (_player.isDead || _fever.isDead) _triggerGameOver();
 

@@ -12,6 +12,11 @@ const LoreTable loreTh = LoreTable(
     'upgrade.mitochondrie': 'ไมโทคอนเดรีย',
     'upgrade.membrana': 'ความลื่นไหลของเยื่อหุ้ม',
     'upgrade.cytotoxin': 'แกรนูลพิษต่อเซลล์',
+    'upgrade.interferon': 'อินเตอร์เฟียรอนแกมมา (IFN-γ)',
+    'upgrade.chemotaxe': 'เคโมแทกซิส',
+    'upgrade.neutralizace': 'การลบล้างฤทธิ์ (IgA)',
+    'upgrade.hojeni': 'แมโครฟาจสมานแผล (M2)',
+    'upgrade.nadph': 'เอนไซม์ NADPH ออกซิเดส (ROS)',
     'enemy.swarmer': 'ฝูง (ค็อกไค)',
     'enemy.tank': 'ไบโอฟิล์ม (กลุ่มสแตฟิโลค็อกคัส)',
     'enemy.boss': 'สแตฟิโลค็อกคัสสีทอง (บอส)',
@@ -54,5 +59,15 @@ const LoreTable loreTh = LoreTable(
         'จำนวนพุ่งตัวสูงสุด +{{balance.membranaExtraDashCharges|int}}',
     'upgrade.cytotoxin':
         'ความเสียหายพื้นฐานของกระสุน {{balance.cytotoxinDamageMulti|pctDelta}}',
+    'upgrade.interferon':
+        'ความเร็วการโจมตีพื้นฐาน {{balance.interferonFireRateMulti|pctDelta}}',
+    'upgrade.chemotaxe':
+        'ระยะที่ ATP ลอยเข้าหาคุณ {{balance.chemotaxeMagnetMulti|pctDelta}}',
+    'upgrade.neutralizace':
+        'คุณเจ็บจากการโดนโจมตีน้อยลง {{balance.neutralizaceDamageMulti|pctLess}}',
+    'upgrade.hojeni':
+        'ผ่านแต่ละคลื่นแล้วฟื้นพลังชีวิต {{balance.hojeniHealPerWave|int}}',
+    'upgrade.nadph':
+        'ความเสียหายของคลื่นระเบิดออกซิเดชัน {{balance.nadphPulseMulti|pctDelta}}',
   },
 );

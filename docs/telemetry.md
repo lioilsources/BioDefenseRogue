@@ -256,7 +256,7 @@ upgrades they rely on and which they never take.*
 
 | Property | Type | Values |
 |---|---|---|
-| `upgrade` | enum | `opsonin`, `histamin`, `pyrogen`, `treg`, `mitochondrie`, `membrana`, `cytotoxin` |
+| `upgrade` | enum | `opsonin`, `histamin`, `pyrogen`, `treg`, `mitochondrie`, `membrana`, `cytotoxin`, `interferon`, `chemotaxe`, `neutralizace`, `hojeni`, `nadph` |
 | `level` | int | the room it was picked in, 1 = first |
 
 ### `core_action`

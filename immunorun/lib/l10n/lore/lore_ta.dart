@@ -12,6 +12,11 @@ const LoreTable loreTa = LoreTable(
     'upgrade.mitochondrie': 'மைட்டோகாண்ட்ரியா',
     'upgrade.membrana': 'சவ்வு நீர்மை',
     'upgrade.cytotoxin': 'செல் நச்சுத் துகள்கள்',
+    'upgrade.interferon': 'இன்டர்ஃபெரான் காமா (IFN-γ)',
+    'upgrade.chemotaxe': 'வேதியியக்கம்',
+    'upgrade.neutralizace': 'செயலிழக்கச் செய்தல் (IgA)',
+    'upgrade.hojeni': 'குணப்படுத்தும் மேக்ரோபேஜ்கள் (M2)',
+    'upgrade.nadph': 'NADPH ஆக்ஸிடேஸ் (ROS)',
     'enemy.swarmer': 'கூட்டம் (கோக்கை)',
     'enemy.tank': 'உயிர்ப்படலம் (ஸ்டாஃபிலோகாக்கஸ் கொத்து)',
     'enemy.boss': 'தங்க ஸ்டாஃபிலோகாக்கஸ் (பாஸ்)',
@@ -54,5 +59,15 @@ const LoreTable loreTa = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} அதிகபட்ச டாஷ் சார்ஜ்.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} எறிகணைகளின் அடிப்படைச் சேதம்.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} அடிப்படைத் தாக்குதல் வேகம்.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} தூரத்திலிருந்து ATP உன்னிடம் மிதந்து வரும்.',
+    'upgrade.neutralizace':
+        'அடிகள் உனக்கு {{balance.neutralizaceDamageMulti|pctLess}} குறைவான சேதம் தரும்.',
+    'upgrade.hojeni':
+        'முடிக்கும் ஒவ்வொரு அலையும் {{balance.hojeniHealPerWave|int}} உடல்நலம் திருப்பித் தரும்.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ஆக்ஸிஜனேற்ற வெடிப்பு அலையின் சேதம்.',
   },
 );

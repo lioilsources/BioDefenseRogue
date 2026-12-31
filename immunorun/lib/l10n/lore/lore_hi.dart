@@ -12,6 +12,11 @@ const LoreTable loreHi = LoreTable(
     'upgrade.mitochondrie': 'माइटोकॉन्ड्रिया',
     'upgrade.membrana': 'झिल्ली की तरलता',
     'upgrade.cytotoxin': 'साइटोटॉक्सिक कणिकाएँ',
+    'upgrade.interferon': 'इंटरफ़ेरॉन गामा (IFN-γ)',
+    'upgrade.chemotaxe': 'कीमोटैक्सिस',
+    'upgrade.neutralizace': 'निष्क्रियण (IgA)',
+    'upgrade.hojeni': 'घाव भरने वाले मैक्रोफ़ेज (M2)',
+    'upgrade.nadph': 'NADPH ऑक्सीडेज़ (ROS)',
     'enemy.swarmer': 'झुंड (कोकाई)',
     'enemy.tank': 'बायोफ़िल्म (स्टैफ़िलोकोकस का गुच्छा)',
     'enemy.boss': 'सुनहरा स्टैफ़िलोकोकस (बॉस)',
@@ -54,5 +59,15 @@ const LoreTable loreHi = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} अधिकतम डैश चार्ज।',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} गोलियों का मूल नुकसान।',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} मूल हमले की रफ़्तार।',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} दूरी जहाँ से ATP तुम्हारी ओर आता है।',
+    'upgrade.neutralizace':
+        'चोट से तुम्हें {{balance.neutralizaceDamageMulti|pctLess}} कम नुकसान होता है।',
+    'upgrade.hojeni':
+        'हर लहर पूरी होने पर {{balance.hojeniHealPerWave|int}} सेहत लौटती है।',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ऑक्सीडेटिव विस्फोट की तरंग का नुकसान।',
   },
 );

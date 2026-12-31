@@ -4,7 +4,7 @@ Vygenerováno ze `immunorun/assets/book/cs/` (K3, 2026-10-16). Pro odborného ga
 potvrdit nebo opravit tvrzení a doplnit místo ve zdroji. Pak se `TODO-FACT` v kapitole nahradí
 `<!-- src: KLÍČ místo -->`. Release build nesmí obsahovat žádný TODO-FACT (ADR 0003).
 
-Celkem 241 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
+Celkem 243 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 
 | soubor | kotva | co ověřit |
 |---|---|---|
@@ -99,8 +99,10 @@ Celkem 241 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 | 06-zanet-a-histamin.md | `alergie` | SZU, PEDIATRIE – varovné příznaky alergické reakce u dětí, kdy volat lékaře |
 | 06-zanet-a-histamin.md | `konec-zanetu` | HOREJSI – ukončení zánětu a hojení |
 | 06-zanet-a-histamin.md | `konec-zanetu` | HOREJSI – dlouhotrvající zánět a poškození tkáně |
+| 06-zanet-a-histamin.md | `konec-zanetu` | JANEWAY – makrofágy M2, hojení tkáně |
 | 07-cytokiny.md | `cytokiny` | JANEWAY – cytokiny jako signální bílkoviny, receptory na povrchu buněk |
 | 07-cytokiny.md | `cytokiny` | JANEWAY – interleukiny, původ názvu (inter + leukocyt), číslování |
+| 07-cytokiny.md | `cytokiny` | JANEWAY – IFN-gama, aktivace makrofágů |
 | 07-cytokiny.md | `chemotaxe` | JANEWAY – chemotaxe leukocytů po koncentračním spádu chemokinů |
 | 07-cytokiny.md | `chemotaxe` | JANEWAY – rozpoznání koncentračního spádu receptory na povrchu buňky |
 | 07-cytokiny.md | `brzda` | JANEWAY – IL-6 jako prozánětlivý cytokin a pyrogen |

@@ -12,6 +12,11 @@ const LoreTable loreUk = LoreTable(
     'upgrade.mitochondrie': 'Мітохондрії',
     'upgrade.membrana': 'Плинність мембрани',
     'upgrade.cytotoxin': 'Цитотоксичні гранули',
+    'upgrade.interferon': 'Гамма-інтерферон (IFN-γ)',
+    'upgrade.chemotaxe': 'Хемотаксис',
+    'upgrade.neutralizace': 'Нейтралізація (IgA)',
+    'upgrade.hojeni': 'Загоювальні макрофаги (M2)',
+    'upgrade.nadph': 'НАДФН-оксидаза (АФК)',
     'enemy.swarmer': 'Рій (коки)',
     'enemy.tank': 'Біоплівка (скупчення стафілококів)',
     'enemy.boss': 'Золотистий стафілокок (бос)',
@@ -54,5 +59,15 @@ const LoreTable loreUk = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} до максимуму зарядів ривка.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} до базової шкоди снарядів.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} до швидкості базової атаки.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} до дальності, з якої до тебе пливе АТФ.',
+    'upgrade.neutralizace':
+        'Удари ранять тебе на {{balance.neutralizaceDamageMulti|pctLess}} менше.',
+    'upgrade.hojeni':
+        'Кожна пройдена хвиля повертає {{balance.hojeniHealPerWave|int}} здоров\'я.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} до шкоди імпульсу оксидативного вибуху.',
   },
 );

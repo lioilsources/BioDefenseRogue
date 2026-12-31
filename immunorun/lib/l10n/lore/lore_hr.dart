@@ -12,6 +12,11 @@ const LoreTable loreHr = LoreTable(
     'upgrade.mitochondrie': 'Mitohondriji',
     'upgrade.membrana': 'Fluidnost membrane',
     'upgrade.cytotoxin': 'Citotoksične granule',
+    'upgrade.interferon': 'Interferon gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksija',
+    'upgrade.neutralizace': 'Neutralizacija (IgA)',
+    'upgrade.hojeni': 'Iscjeliteljski makrofagi (M2)',
+    'upgrade.nadph': 'NADPH oksidaza (ROS)',
     'enemy.swarmer': 'Roj (koki)',
     'enemy.tank': 'Biofilm (nakupina stafilokoka)',
     'enemy.boss': 'Zlatni stafilokok (šef)',
@@ -54,5 +59,15 @@ const LoreTable loreHr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maksimalni naboj trzaja.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} osnovne štete projektila.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} brzine osnovnog napada.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} dometa iz kojeg ATP dolazi k tebi.',
+    'upgrade.neutralizace':
+        'Udarci te ozljeđuju {{balance.neutralizaceDamageMulti|pctLess}} manje.',
+    'upgrade.hojeni':
+        'Svaki očišćeni val vraća ti {{balance.hojeniHealPerWave|int}} zdravlja.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} štete od pulsa oksidativnog praska.',
   },
 );

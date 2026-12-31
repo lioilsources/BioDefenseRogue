@@ -112,7 +112,7 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'GOLF $wave';
   }
 

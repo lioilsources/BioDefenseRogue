@@ -12,6 +12,11 @@ const LoreTable loreAr = LoreTable(
     'upgrade.mitochondrie': 'الميتوكوندريا',
     'upgrade.membrana': 'سيولة الغشاء',
     'upgrade.cytotoxin': 'الحبيبات السامة للخلايا',
+    'upgrade.interferon': 'إنترفيرون غاما (IFN-γ)',
+    'upgrade.chemotaxe': 'الانجذاب الكيميائي',
+    'upgrade.neutralizace': 'التحييد (IgA)',
+    'upgrade.hojeni': 'البلاعم الشافية (M2)',
+    'upgrade.nadph': 'أوكسيداز NADPH (ROS)',
     'enemy.swarmer': 'سرب (مكورات)',
     'enemy.tank': 'غشاء حيوي (تجمع مكورات عنقودية)',
     'enemy.boss': 'المكورة العنقودية الذهبية (الزعيم)',
@@ -54,5 +59,15 @@ const LoreTable loreAr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} شحنة اندفاع قصوى.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} للضرر الأساسي للمقذوفات.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} لسرعة الهجوم الأساسي.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} للمدى الذي ينجذب منه ATP إليك.',
+    'upgrade.neutralizace':
+        'الضربات تؤذيك أقل بنسبة {{balance.neutralizaceDamageMulti|pctLess}}.',
+    'upgrade.hojeni':
+        'كل موجة تهزمها تعيد إليك {{balance.hojeniHealPerWave|int}} من الصحة.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} لضرر نبضة الانفجار التأكسدي.',
   },
 );

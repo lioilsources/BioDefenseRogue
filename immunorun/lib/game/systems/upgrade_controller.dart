@@ -34,6 +34,26 @@ class UpgradeController {
   double get feverPerShot =>
       has(UpgradeId.pyrogen) ? Balance.pyrogenFeverPerShot : 0.0;
 
+  /// Multiplikátor kadence základního útoku (interferon).
+  double get fireRateMulti =>
+      has(UpgradeId.interferon) ? Balance.interferonFireRateMulti : 1.0;
+
+  /// Multiplikátor dosahu, ze kterého hráč přitahuje ATP (chemotaxe).
+  double get pickupMagnetMulti =>
+      has(UpgradeId.chemotaxe) ? Balance.chemotaxeMagnetMulti : 1.0;
+
+  /// Multiplikátor poškození, které hráč dostane zásahem (neutralizace).
+  double get damageTakenMulti =>
+      has(UpgradeId.neutralizace) ? Balance.neutralizaceDamageMulti : 1.0;
+
+  /// Zdraví za vyčištěnou vlnu (hojení).
+  int get healPerWave =>
+      has(UpgradeId.hojeni) ? Balance.hojeniHealPerWave : 0;
+
+  /// Multiplikátor poškození pulzu oxidativního vzplanutí (NADPH oxidáza).
+  double get pulseDamageMulti =>
+      has(UpgradeId.nadph) ? Balance.nadphPulseMulti : 1.0;
+
   /// Statusy aplikované projektily při zásahu.
   List<StatusEffect> get onHitStatuses => [
         if (has(UpgradeId.opsonin))  StatusEffect.opsonized,

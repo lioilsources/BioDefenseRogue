@@ -131,8 +131,11 @@ abstract final class Balance {
   static const int    maxActiveEnemies    = 20;
   static const double waveCountdown       = 3.0;    // s před začátkem vlny
   static const double waveClearDelay      = 3.0;    // s po vyčištění vlny
-  static const int    waveBaseEnemies     = 3;      // enemies ve vlně 1
-  static const int    waveEnemiesPerWave  = 2;      // +N za každou vlnu
+  static const int    waveBaseEnemies     = 3;      // enemies v první místnosti
+  static const int    waveEnemiesPerWave  = 2;      // +N za každou další místnost
+  static const int    combatWavesPerRoom  = 2;      // vln v místnosti Boj a Elite
+  static const int    waveExtraEnemies    = 1;      // +N za každou další vlnu v místnosti
+  static const double waveBreak           = 3.0;    // s oddechu mezi vlnami místnosti
   // ── Arena brány ───────────────────────────────────────────────────────────
   static const double gateSize            = 120.0;  // šířka/výška brány
 
@@ -195,7 +198,7 @@ abstract final class Balance {
   static const double feverDecayRoomClear       = 0.4;  // /s bonus
   static const double feverAtkSpeedMin          = 1.0;
   static const double feverAtkSpeedMax          = 1.25;
-  static const double feverHpDrainHyper         = 2.0;  // HP/s
+  static const double feverHpDrainHyper         = 2.0;  // HP/s od hyper zóny výš
   // Ofenzivní bonusy horečky (CombatResolver)
   static const double feverDamageMulti          = 1.1;  // febrilní+ zóna: ×dmg
   static const double feverCritMulti            = 1.5;  // hyper zóna: krit ×dmg
@@ -221,6 +224,11 @@ abstract final class Balance {
   static const double mitochondrieCostMulti     = 0.7;  // ATP cost specialu −30 %
   static const double cytotoxinDamageMulti      = 1.25; // +25 % base dmg projektilu
   static const int    membranaExtraDashCharges  = 1;    // +1 max dash náboj
+  static const double interferonFireRateMulti   = 1.2;  // +20 % kadence základního útoku
+  static const double chemotaxeMagnetMulti      = 1.75; // +75 % dosah sběru ATP
+  static const double neutralizaceDamageMulti   = 0.8;  // −20 % poškození ze zásahů
+  static const int    hojeniHealPerWave         = 8;    // HP za každou vyčištěnou vlnu
+  static const double nadphPulseMulti           = 3.0;  // +200 % poškození pulzu (juke)
   static const Color  opsonizedRingColor        = Color(0xFFF1C40F); // žlutý ring
   static const double upgradeCardIconSize       = 72.0; // pt, ilustrace na kartě
   static const double overlayScreenMargin       = 12.0; // pt, dialog se zmenší, nepřeteče

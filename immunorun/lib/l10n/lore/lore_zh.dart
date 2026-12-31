@@ -12,6 +12,11 @@ const LoreTable loreZh = LoreTable(
     'upgrade.mitochondrie': '线粒体',
     'upgrade.membrana': '膜流动性',
     'upgrade.cytotoxin': '细胞毒性颗粒',
+    'upgrade.interferon': 'γ干扰素（IFN-γ）',
+    'upgrade.chemotaxe': '趋化作用',
+    'upgrade.neutralizace': '中和作用（IgA）',
+    'upgrade.hojeni': '修复型巨噬细胞（M2）',
+    'upgrade.nadph': 'NADPH 氧化酶（ROS）',
     'enemy.swarmer': '菌群（球菌）',
     'enemy.tank': '生物膜（葡萄球菌团）',
     'enemy.boss': '金黄色葡萄球菌（首领）',
@@ -54,5 +59,15 @@ const LoreTable loreZh = LoreTable(
         '冲刺最大次数 +{{balance.membranaExtraDashCharges|int}}。',
     'upgrade.cytotoxin':
         '弹体基础伤害 {{balance.cytotoxinDamageMulti|pctDelta}}。',
+    'upgrade.interferon':
+        '基础攻击速度 {{balance.interferonFireRateMulti|pctDelta}}。',
+    'upgrade.chemotaxe':
+        '吸引 ATP 的范围 {{balance.chemotaxeMagnetMulti|pctDelta}}。',
+    'upgrade.neutralizace':
+        '受击时受到的伤害减少 {{balance.neutralizaceDamageMulti|pctLess}}。',
+    'upgrade.hojeni':
+        '每清除一波敌人恢复 {{balance.hojeniHealPerWave|int}} 点生命。',
+    'upgrade.nadph':
+        '氧化爆发脉冲伤害 {{balance.nadphPulseMulti|pctDelta}}。',
   },
 );

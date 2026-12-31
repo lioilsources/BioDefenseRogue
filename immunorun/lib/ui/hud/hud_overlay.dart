@@ -216,7 +216,9 @@ class _WaveIndicator extends StatelessWidget {
             : l10n.hudWaveIn(snapshot.wave + 1, secs);
         color = const Color(0xFF2ECC71);
       case WavePhase.active:
-        label = l10n.hudWave(snapshot.wave);
+        label = l10n.hudWave(snapshot.waves > 1
+            ? '${snapshot.wave}/${snapshot.waves}'
+            : '${snapshot.wave}');
         color = const Color(0xFFE74C3C);
       case WavePhase.cleared:
         label = l10n.hudWaveCleared(snapshot.wave);

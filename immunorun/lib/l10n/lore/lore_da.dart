@@ -12,6 +12,11 @@ const LoreTable loreDa = LoreTable(
     'upgrade.mitochondrie': 'Mitokondrier',
     'upgrade.membrana': 'Membranfluiditet',
     'upgrade.cytotoxin': 'Cytotoksiske granula',
+    'upgrade.interferon': 'Interferon gamma (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksi',
+    'upgrade.neutralizace': 'Neutralisering (IgA)',
+    'upgrade.hojeni': 'Helende makrofager (M2)',
+    'upgrade.nadph': 'NADPH-oxidase (ROS)',
     'enemy.swarmer': 'Sværm (kokker)',
     'enemy.tank': 'Biofilm (klynge af stafylokokker)',
     'enemy.boss': 'Gylden stafylokok (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreDa = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maksimal dash-ladning.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} grundskade fra projektiler.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} hastighed på basisangrebet.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} rækkevidde, hvorfra ATP driver hen til dig.',
+    'upgrade.neutralizace':
+        'Træffere skader dig {{balance.neutralizaceDamageMulti|pctLess}} mindre.',
+    'upgrade.hojeni':
+        'Hver ryddet bølge giver dig {{balance.hojeniHealPerWave|int}} liv tilbage.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} skade fra det oxidative udbruds puls.',
   },
 );

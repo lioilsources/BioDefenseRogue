@@ -12,6 +12,11 @@ const LoreTable loreGu = LoreTable(
     'upgrade.mitochondrie': 'માઇટોકોન્ડ્રિયા',
     'upgrade.membrana': 'પટલની પ્રવાહિતા',
     'upgrade.cytotoxin': 'સાયટોટોક્સિક દાણા',
+    'upgrade.interferon': 'ઇન્ટરફેરોન ગામા (IFN-γ)',
+    'upgrade.chemotaxe': 'કેમોટેક્સિસ',
+    'upgrade.neutralizace': 'નિષ્ક્રિયકરણ (IgA)',
+    'upgrade.hojeni': 'રૂઝ લાવતા મેક્રોફેજ (M2)',
+    'upgrade.nadph': 'NADPH ઑક્સિડેઝ (ROS)',
     'enemy.swarmer': 'ટોળું (કોકાઈ)',
     'enemy.tank': 'બાયોફિલ્મ (સ્ટેફાયલોકોકસનો ઝૂમખો)',
     'enemy.boss': 'સોનેરી સ્ટેફાયલોકોકસ (બોસ)',
@@ -54,5 +59,15 @@ const LoreTable loreGu = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} મહત્તમ ડૅશ ચાર્જ.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ગોળીઓનું મૂળ નુકસાન.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} મૂળ હુમલાની ઝડપ.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} અંતરેથી ATP તારી તરફ તરી આવે છે.',
+    'upgrade.neutralizace':
+        'ફટકાથી તને {{balance.neutralizaceDamageMulti|pctLess}} ઓછું નુકસાન થાય છે.',
+    'upgrade.hojeni':
+        'દરેક પૂરી થયેલી લહેર {{balance.hojeniHealPerWave|int}} આરોગ્ય પાછું આપે છે.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ઑક્સિડેટિવ વિસ્ફોટના ધબકારાનું નુકસાન.',
   },
 );

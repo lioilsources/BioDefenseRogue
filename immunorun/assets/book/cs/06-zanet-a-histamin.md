@@ -7,6 +7,7 @@ hero: 06-zanet-a-histamin-hero.webp
 lore:
   - upgrade.histamin
   - status.slowed
+  - upgrade.hojeni
 quiz:
   - question: Co udělá histamin?
     answers:
@@ -108,6 +109,10 @@ Alergii umí zjistit lékař a dá se s ní dobře žít. Léky proti alergii č
 Zánět je dobrý, když je krátký. Jakmile obránci nepřítele zničí, posílají zprávy, které poplach
 tlumí. Otok splaskne a rána se začne hojit.
 <!-- TODO-FACT: HOREJSI – ukončení zánětu a hojení -->
+
+Karta {{lore.upgrade.hojeni}} ti po každé vlně přidá zdraví. Doopravdy hojivé makrofágy neléčí samy
+sebe. Uklidí po boji a pošlou zprávy, podle kterých se tkáň opraví. Trvá to dny.
+<!-- TODO-FACT: JANEWAY – makrofágy M2, hojení tkáně -->
 
 Když zánět trvá dlouho, unavuje tkáň a místo se hojí hůř. Proto má tělo brzdy. O zprávách, které
 obranu zapínají a vypínají, je kapitola 7.

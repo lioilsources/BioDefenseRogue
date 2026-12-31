@@ -13,6 +13,11 @@ enum UpgradeId {
   mitochondrie,
   membrana,
   cytotoxin,
+  interferon,
+  chemotaxe,
+  neutralizace,
+  hojeni,
+  nadph,
 }
 
 class UpgradeDef {

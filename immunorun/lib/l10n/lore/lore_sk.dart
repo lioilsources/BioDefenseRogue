@@ -12,6 +12,11 @@ const LoreTable loreSk = LoreTable(
     'upgrade.mitochondrie': 'Mitochondrie',
     'upgrade.membrana': 'Fluidita membrány',
     'upgrade.cytotoxin': 'Cytotoxické granuly',
+    'upgrade.interferon': 'Interferón gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Chemotaxia',
+    'upgrade.neutralizace': 'Neutralizácia (IgA)',
+    'upgrade.hojeni': 'Hojivé makrofágy (M2)',
+    'upgrade.nadph': 'NADPH oxidáza (ROS)',
     'enemy.swarmer': 'Roj (koky)',
     'enemy.tank': 'Biofilm (zhluk stafylokokov)',
     'enemy.boss': 'Zlatý stafylokok (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreSk = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximálny náboj dashu.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} základného poškodenia projektilov.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} rýchlosti základného útoku.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} dosahu, z ktorého k tebe pripláva ATP.',
+    'upgrade.neutralizace':
+        'Zásahy ťa zrania o {{balance.neutralizaceDamageMulti|pctLess}} menej.',
+    'upgrade.hojeni':
+        'Za každú vyčistenú vlnu ti pribudne {{balance.hojeniHealPerWave|int}} zdravia.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} poškodenia pulzu oxidačného vzplanutia.',
   },
 );

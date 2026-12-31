@@ -112,7 +112,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'VAGA $wave';
   }
 
@@ -251,7 +251,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return 'ONDA $wave';
   }
 

@@ -350,11 +350,11 @@ abstract class AppLocalizations {
   /// **'VLNA {wave} ZA {secs}s'**
   String hudWaveIn(int wave, int secs);
 
-  /// Probíhající vlna nepřátel.
+  /// Probíhající vlna nepřátel; wave je pořadí, nebo „1/2“ (z kolika).
   ///
   /// In cs, this message translates to:
   /// **'VLNA {wave}'**
-  String hudWave(int wave);
+  String hudWave(String wave);
 
   /// Vlna nepřátel poražena.
   ///

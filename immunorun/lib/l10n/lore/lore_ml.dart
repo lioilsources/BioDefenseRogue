@@ -12,6 +12,11 @@ const LoreTable loreMl = LoreTable(
     'upgrade.mitochondrie': 'മൈറ്റോകോൺ‌ഡ്രിയ',
     'upgrade.membrana': 'സ്തരത്തിന്റെ ദ്രവത്വം',
     'upgrade.cytotoxin': 'കോശവിഷ തരികൾ',
+    'upgrade.interferon': 'ഇന്റർഫെറോൺ ഗാമ (IFN-γ)',
+    'upgrade.chemotaxe': 'കീമോടാക്സിസ്',
+    'upgrade.neutralizace': 'നിർവീര്യമാക്കൽ (IgA)',
+    'upgrade.hojeni': 'സുഖപ്പെടുത്തുന്ന മാക്രോഫേജുകൾ (M2)',
+    'upgrade.nadph': 'NADPH ഓക്സിഡേസ് (ROS)',
     'enemy.swarmer': 'കൂട്ടം (കോക്കൈ)',
     'enemy.tank': 'ബയോഫിലിം (സ്റ്റഫൈലോകോക്കസ് കൂട്ടം)',
     'enemy.boss': 'സ്വർണ സ്റ്റഫൈലോകോക്കസ് (ബോസ്)',
@@ -54,5 +59,15 @@ const LoreTable loreMl = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} പരമാവധി ഡാഷ് ചാർജ്.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} പ്രൊജക്റ്റൈലുകളുടെ അടിസ്ഥാന കേട്.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} അടിസ്ഥാന ആക്രമണ വേഗം.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} ദൂരത്തുനിന്ന് ATP നിന്റെ അടുത്തേക്ക് ഒഴുകിവരും.',
+    'upgrade.neutralizace':
+        'അടിയേറ്റാൽ നിനക്ക് {{balance.neutralizaceDamageMulti|pctLess}} കുറവ് കേട്.',
+    'upgrade.hojeni':
+        'തീർക്കുന്ന ഓരോ തരംഗവും {{balance.hojeniHealPerWave|int}} ആരോഗ്യം തിരികെ തരും.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ഓക്സിഡേറ്റീവ് സ്ഫോടന സ്പന്ദനത്തിന്റെ കേട്.',
   },
 );

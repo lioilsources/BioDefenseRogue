@@ -38,6 +38,19 @@ void main() {
       expect(elite.tanks, greaterThan(combat.tanks));
     });
 
+    test('boj a elite mají dvě vlny, léčení a boss jednu', () {
+      expect(wavesInRoom(RoomType.combat), Balance.combatWavesPerRoom);
+      expect(wavesInRoom(RoomType.elite), Balance.combatWavesPerRoom);
+      expect(wavesInRoom(RoomType.treasure), 1);
+      expect(wavesInRoom(RoomType.boss), 1);
+    });
+
+    test('druhá vlna je o waveExtraEnemies větší', () {
+      final a = composeWave(roomType: RoomType.combat, difficulty: 0);
+      final b = composeWave(roomType: RoomType.combat, difficulty: 0, wave: 2);
+      expect(b.swarmers - a.swarmers, Balance.waveExtraEnemies);
+    });
+
     test('počet tanků je capnutý', () {
       final c = composeWave(roomType: RoomType.elite, difficulty: 20);
       expect(c.tanks, lessThanOrEqualTo(Balance.tankMaxPerWave));

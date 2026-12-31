@@ -12,6 +12,11 @@ const LoreTable loreHu = LoreTable(
     'upgrade.mitochondrie': 'Mitokondriumok',
     'upgrade.membrana': 'Membránfluiditás',
     'upgrade.cytotoxin': 'Citotoxikus granulumok',
+    'upgrade.interferon': 'Gamma-interferon (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaxis',
+    'upgrade.neutralizace': 'Semlegesítés (IgA)',
+    'upgrade.hojeni': 'Gyógyító makrofágok (M2)',
+    'upgrade.nadph': 'NADPH-oxidáz (ROS)',
     'enemy.swarmer': 'Raj (coccusok)',
     'enemy.tank': 'Biofilm (staphylococcus-csomó)',
     'enemy.boss': 'Arany staphylococcus (főellenség)',
@@ -54,5 +59,15 @@ const LoreTable loreHu = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maximális rohamtöltet.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} lövedék-alapsebzés.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} alaptámadás-sebesség.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} hatótáv, ahonnan az ATP feléd sodródik.',
+    'upgrade.neutralizace':
+        'A találatok {{balance.neutralizaceDamageMulti|pctLess}}-kal kevesebbet sebeznek rajtad.',
+    'upgrade.hojeni':
+        'Minden legyőzött hullám {{balance.hojeniHealPerWave|int}} életerőt ad vissza.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} sebzés az oxidatív robbanás pulzusából.',
   },
 );

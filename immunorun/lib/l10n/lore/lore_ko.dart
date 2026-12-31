@@ -12,6 +12,11 @@ const LoreTable loreKo = LoreTable(
     'upgrade.mitochondrie': '미토콘드리아',
     'upgrade.membrana': '막 유동성',
     'upgrade.cytotoxin': '세포독성 과립',
+    'upgrade.interferon': '인터페론 감마 (IFN-γ)',
+    'upgrade.chemotaxe': '화학주성',
+    'upgrade.neutralizace': '중화 (IgA)',
+    'upgrade.hojeni': '치유 대식세포 (M2)',
+    'upgrade.nadph': 'NADPH 산화효소 (ROS)',
     'enemy.swarmer': '무리 (구균)',
     'enemy.tank': '바이오필름 (포도상구균 덩어리)',
     'enemy.boss': '황색포도상구균 (보스)',
@@ -54,5 +59,15 @@ const LoreTable loreKo = LoreTable(
         '최대 대시 충전 +{{balance.membranaExtraDashCharges|int}}.',
     'upgrade.cytotoxin':
         '투사체 기본 피해 {{balance.cytotoxinDamageMulti|pctDelta}}.',
+    'upgrade.interferon':
+        '기본 공격 속도 {{balance.interferonFireRateMulti|pctDelta}}.',
+    'upgrade.chemotaxe':
+        'ATP가 끌려오는 범위 {{balance.chemotaxeMagnetMulti|pctDelta}}.',
+    'upgrade.neutralizace':
+        '맞을 때 받는 피해가 {{balance.neutralizaceDamageMulti|pctLess}} 줄어요.',
+    'upgrade.hojeni':
+        '웨이브를 끝낼 때마다 체력을 {{balance.hojeniHealPerWave|int}} 회복해요.',
+    'upgrade.nadph':
+        '산화적 폭발 파동의 피해 {{balance.nadphPulseMulti|pctDelta}}.',
   },
 );

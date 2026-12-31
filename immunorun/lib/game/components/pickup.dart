@@ -78,7 +78,7 @@ class AtpPickup extends CircleComponent with FxSpriteRender {
       return;
     }
 
-    if (dist < Balance.pickupMagnetRadius && dist > 1.0) {
+    if (dist < player.pickupMagnetRadius && dist > 1.0) {
       position += delta / dist * Balance.pickupMagnetSpeed * dt;
     }
   }

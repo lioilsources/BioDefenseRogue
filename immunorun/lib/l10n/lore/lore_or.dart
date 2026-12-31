@@ -12,6 +12,11 @@ const LoreTable loreOr = LoreTable(
     'upgrade.mitochondrie': 'ମାଇଟୋକଣ୍ଡ୍ରିଆ',
     'upgrade.membrana': 'ଝିଲ୍ଲୀର ତରଳତା',
     'upgrade.cytotoxin': 'ସାଇଟୋଟକ୍ସିକ୍ ଦାନା',
+    'upgrade.interferon': 'ଇଣ୍ଟରଫେରନ୍ ଗାମା (IFN-γ)',
+    'upgrade.chemotaxe': 'କେମୋଟାକ୍ସିସ୍',
+    'upgrade.neutralizace': 'ନିଷ୍କ୍ରିୟକରଣ (IgA)',
+    'upgrade.hojeni': 'ଆରୋଗ୍ୟକାରୀ ମାକ୍ରୋଫେଜ୍ (M2)',
+    'upgrade.nadph': 'NADPH ଅକ୍ସିଡେଜ୍ (ROS)',
     'enemy.swarmer': 'ଝାଙ୍କ (କକାଇ)',
     'enemy.tank': 'ବାୟୋଫିଲ୍ମ (ଷ୍ଟାଫିଲୋକକସ୍ ଗୁଚ୍ଛ)',
     'enemy.boss': 'ସୁନେଲି ଷ୍ଟାଫିଲୋକକସ୍ (ବସ୍)',
@@ -54,5 +59,15 @@ const LoreTable loreOr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} ସର୍ବାଧିକ ଡ୍ୟାସ୍ ଚାର୍ଜ।',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ଗୁଳିର ମୌଳିକ କ୍ଷତି।',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} ମୌଳିକ ଆକ୍ରମଣର ବେଗ।',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} ଦୂରତାରୁ ATP ତୁମ ଆଡ଼କୁ ଭାସି ଆସେ।',
+    'upgrade.neutralizace':
+        'ଆଘାତରେ ତୁମର {{balance.neutralizaceDamageMulti|pctLess}} କମ୍ କ୍ଷତି ହୁଏ।',
+    'upgrade.hojeni':
+        'ଶେଷ କରିଥିବା ପ୍ରତ୍ୟେକ ଲହର {{balance.hojeniHealPerWave|int}} ସ୍ୱାସ୍ଥ୍ୟ ଫେରାଏ।',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ଅକ୍ସିଡେଟିଭ୍ ବିସ୍ଫୋରଣ ତରଙ୍ଗର କ୍ଷତି।',
   },
 );

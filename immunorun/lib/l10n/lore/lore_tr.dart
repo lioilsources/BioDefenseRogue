@@ -12,6 +12,11 @@ const LoreTable loreTr = LoreTable(
     'upgrade.mitochondrie': 'Mitokondri',
     'upgrade.membrana': 'Zar akışkanlığı',
     'upgrade.cytotoxin': 'Sitotoksik granüller',
+    'upgrade.interferon': 'İnterferon gama (IFN-γ)',
+    'upgrade.chemotaxe': 'Kemotaksi',
+    'upgrade.neutralizace': 'Nötralizasyon (IgA)',
+    'upgrade.hojeni': 'İyileştirici makrofajlar (M2)',
+    'upgrade.nadph': 'NADPH oksidaz (ROS)',
     'enemy.swarmer': 'Sürü (koklar)',
     'enemy.tank': 'Biyofilm (stafilokok kümesi)',
     'enemy.boss': 'Altın stafilokok (boss)',
@@ -54,5 +59,15 @@ const LoreTable loreTr = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} maksimum atılma hakkı.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} temel mermi hasarı.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} temel saldırı hızı.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} ATP\'nin sana süzüldüğü menzil.',
+    'upgrade.neutralizace':
+        'Darbeler sana {{balance.neutralizaceDamageMulti|pctLess}} daha az zarar verir.',
+    'upgrade.hojeni':
+        'Temizlenen her dalga {{balance.hojeniHealPerWave|int}} can geri verir.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} oksidatif patlama dalgası hasarı.',
   },
 );

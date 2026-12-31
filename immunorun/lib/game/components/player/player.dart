@@ -86,6 +86,10 @@ class Player extends CircleComponent with CollisionCallbacks {
   /// Voláno při startu dashe (SFX)
   void Function()? onDash;
 
+  /// Dosah, ze kterého k hráči připlouvá ATP.
+  double get pickupMagnetRadius =>
+      Balance.pickupMagnetRadius * (upgrades?.pickupMagnetMulti ?? 1.0);
+
   int get _maxDashCharges =>
       Balance.dashMaxCharges + (upgrades?.extraDashCharges ?? 0);
 
@@ -269,7 +273,9 @@ class Player extends CircleComponent with CollisionCallbacks {
       if (delta.length2 <= r2) {
         final hit = _resolver.resolveHit(
           Attacker(
-            baseDamage: Balance.jukePulseDamage * _vsBonus(e),
+            baseDamage: Balance.jukePulseDamage *
+                (upgrades?.pulseDamageMulti ?? 1.0) *
+                _vsBonus(e),
             type:       DamageType.kinetic,
           ),
           Target(currentHp: e.hp, maxHp: e.archetype.maxHp),
@@ -309,11 +315,21 @@ class Player extends CircleComponent with CollisionCallbacks {
 
   void takeDamage(int amount) {
     if (debugImmortal || isInvulnerable || isDead) return;
-    _hp = (_hp - amount).clamp(0, maxHp);
+    final taken = (amount * (upgrades?.damageTakenMulti ?? 1.0)).round();
+    _hp = (_hp - taken).clamp(0, maxHp);
     _invulnerableTimer = max(_invulnerableTimer, Balance.hitInvulnerability);
   }
 
+  /// Ztráta zdraví, která není zásah (horečka): neporazitelnost ji nezastaví
+  /// a sama žádnou nedává. Vrátí true, když hráče zabila.
+  bool drainHp(int amount) {
+    if (debugImmortal || isDead || amount <= 0) return false;
+    _hp = (_hp - amount).clamp(0, maxHp);
+    return isDead;
+  }
+
   void heal(int amount) {
+    if (isDead) return; // poslední nepřítel a hráč mohou padnout naráz
     _hp = (_hp + amount).clamp(0, maxHp);
   }
 
@@ -371,7 +387,8 @@ class Player extends CircleComponent with CollisionCallbacks {
     if (nearest == null) return;
 
     final fever = _fever;
-    _fireCooldown = _resolver.fireIntervalFor(Balance.primaryFireRate, fever);
+    _fireCooldown = _resolver.fireIntervalFor(
+        Balance.primaryFireRate * (upgrades?.fireRateMulti ?? 1.0), fever);
 
     final hit = _resolver.resolveHit(
       Attacker(

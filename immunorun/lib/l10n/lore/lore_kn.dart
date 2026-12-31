@@ -12,6 +12,11 @@ const LoreTable loreKn = LoreTable(
     'upgrade.mitochondrie': 'ಮೈಟೊಕಾಂಡ್ರಿಯಾ',
     'upgrade.membrana': 'ಪೊರೆಯ ದ್ರವತ್ವ',
     'upgrade.cytotoxin': 'ಕೋಶವಿಷ ಕಣಗಳು',
+    'upgrade.interferon': 'ಇಂಟರ್ಫೆರಾನ್ ಗಾಮಾ (IFN-γ)',
+    'upgrade.chemotaxe': 'ಕೀಮೋಟ್ಯಾಕ್ಸಿಸ್',
+    'upgrade.neutralizace': 'ತಟಸ್ಥೀಕರಣ (IgA)',
+    'upgrade.hojeni': 'ಗುಣಪಡಿಸುವ ಮ್ಯಾಕ್ರೋಫೇಜ್‌ಗಳು (M2)',
+    'upgrade.nadph': 'NADPH ಆಕ್ಸಿಡೇಸ್ (ROS)',
     'enemy.swarmer': 'ಹಿಂಡು (ಕಾಕೈ)',
     'enemy.tank': 'ಬಯೋಫಿಲ್ಮ್ (ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ ಗೊಂಚಲು)',
     'enemy.boss': 'ಚಿನ್ನದ ಸ್ಟ್ಯಾಫಿಲೋಕಾಕಸ್ (ಬಾಸ್)',
@@ -54,5 +59,15 @@ const LoreTable loreKn = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} ಗರಿಷ್ಠ ಡ್ಯಾಶ್ ಚಾರ್ಜ್.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ಉತ್ಕ್ಷೇಪಕಗಳ ಮೂಲ ಹಾನಿ.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} ಮೂಲ ದಾಳಿಯ ವೇಗ.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} ದೂರದಿಂದ ATP ನಿನ್ನತ್ತ ತೇಲಿ ಬರುತ್ತದೆ.',
+    'upgrade.neutralizace':
+        'ಹೊಡೆತಗಳಿಂದ ನಿನಗೆ {{balance.neutralizaceDamageMulti|pctLess}} ಕಡಿಮೆ ಹಾನಿ.',
+    'upgrade.hojeni':
+        'ಮುಗಿಸಿದ ಪ್ರತಿ ಅಲೆ {{balance.hojeniHealPerWave|int}} ಆರೋಗ್ಯ ಮರಳಿ ಕೊಡುತ್ತದೆ.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ಆಕ್ಸಿಡೇಟಿವ್ ಸ್ಫೋಟದ ಅಲೆಯ ಹಾನಿ.',
   },
 );

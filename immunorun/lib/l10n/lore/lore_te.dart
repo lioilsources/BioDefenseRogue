@@ -12,6 +12,11 @@ const LoreTable loreTe = LoreTable(
     'upgrade.mitochondrie': 'మైటోకాండ్రియా',
     'upgrade.membrana': 'పొర ద్రవత్వం',
     'upgrade.cytotoxin': 'కణ విష కణికలు',
+    'upgrade.interferon': 'ఇంటర్ఫెరాన్ గామా (IFN-γ)',
+    'upgrade.chemotaxe': 'కీమోటాక్సిస్',
+    'upgrade.neutralizace': 'నిర్వీర్యం (IgA)',
+    'upgrade.hojeni': 'నయం చేసే మాక్రోఫేజ్‌లు (M2)',
+    'upgrade.nadph': 'NADPH ఆక్సిడేస్ (ROS)',
     'enemy.swarmer': 'గుంపు (కోకై)',
     'enemy.tank': 'బయోఫిల్మ్ (స్టాఫిలోకాకస్ గుత్తి)',
     'enemy.boss': 'బంగారు స్టాఫిలోకాకస్ (బాస్)',
@@ -54,5 +59,15 @@ const LoreTable loreTe = LoreTable(
         '+{{balance.membranaExtraDashCharges|int}} గరిష్ఠ డాష్ ఛార్జ్.',
     'upgrade.cytotoxin':
         '{{balance.cytotoxinDamageMulti|pctDelta}} ప్రక్షేపకాల ప్రాథమిక నష్టం.',
+    'upgrade.interferon':
+        '{{balance.interferonFireRateMulti|pctDelta}} ప్రాథమిక దాడి వేగం.',
+    'upgrade.chemotaxe':
+        '{{balance.chemotaxeMagnetMulti|pctDelta}} దూరం నుంచి ATP నీ వైపు తేలి వస్తుంది.',
+    'upgrade.neutralizace':
+        'దెబ్బల వల్ల నీకు {{balance.neutralizaceDamageMulti|pctLess}} తక్కువ నష్టం.',
+    'upgrade.hojeni':
+        'పూర్తి చేసిన ప్రతి అల {{balance.hojeniHealPerWave|int}} ఆరోగ్యం తిరిగి ఇస్తుంది.',
+    'upgrade.nadph':
+        '{{balance.nadphPulseMulti|pctDelta}} ఆక్సీకరణ విస్ఫోటన తరంగ నష్టం.',
   },
 );

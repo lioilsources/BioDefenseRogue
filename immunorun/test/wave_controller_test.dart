@@ -92,6 +92,33 @@ void main() {
     expect(cleared, 1);
   });
 
+  test('bojová místnost: brána se otevře až po druhé vlně', () async {
+    waves.setRoom(RoomType.combat);
+    var rooms = 0;
+    waves.onRoomCleared = () => rooms++;
+
+    // Nepřátelé vlny odejdou hned; sprity roje se v testu nenačítají.
+    Future<void> clearWave() async {
+      tick(Balance.waveCountdown + 0.1);
+      expect(waves.phase, WavePhase.active);
+      waves.dropPending();
+      tick();
+    }
+
+    await clearWave();
+    expect(cleared, 1);
+    expect(rooms, 0);
+    expect(waves.phase, WavePhase.countdown);
+    expect(waves.snapshot.wave, 1);
+    expect(waves.snapshot.waves, 2);
+    expect(waves.snapshot.timeRemaining, closeTo(Balance.waveBreak, 0.1));
+
+    await clearWave();
+    expect(cleared, 2);
+    expect(rooms, 1);
+    expect(waves.phase, WavePhase.cleared);
+  });
+
   test('reset zahodí nepřipojené nepřátele z minulé místnosti', () async {
     final enemy = _SlowEnemy();
     waves.onWaveStart = (_) => waves.spawn(enemy);

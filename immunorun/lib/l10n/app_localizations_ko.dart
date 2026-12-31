@@ -110,7 +110,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String hudWave(int wave) {
+  String hudWave(String wave) {
     return '웨이브 $wave';
   }
 
