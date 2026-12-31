@@ -1,0 +1,25 @@
+# ROADMAP — BioDefenseRogue
+
+Imunio: Flutter/Flame roguelite o imunitním systému s knihou Lexikon zdraví.
+
+Rozdíl mezi plánem a skutečným stavem k **31. 12. 2026**, ověřeno proti hlavní větvi repa. Co z repa ověřit nejde, je označené „neověřeno“.
+
+## Stav
+
+- Stav: aktivní (v1.1.0 vydáno, 1.2 se staví)
+- Poslední commit 2026-12-31
+- Sdílené balíčky: Ol1n Pass, telemetrie, žádost o hodnocení
+
+## Zbývá
+
+- [ ] Vydání 1.2: nákup balíčků Neutrofil a Plíce, Ol1n Pass, těžší boss; zveřejnit nové texty privacy/support těsně před odesláním (`Prompts/10-TEXTY_1.2_NAKUPY.md`, PR #73)
+- [ ] Kniha k veřejnému vydání: garant ověří 248 položek `TODO-FACT`, čtenářský test se 3 dětmi, release checklist (`Prompts/05-kniha/garant-todo-fact.md`, `03-redakcni-standard.md`)
+- [ ] Grafika G1/G3/G4: ikony místností, FX místo kruhů, pozadí menu, obrazovky konce runu (`Prompts/04-PLAN-grafika.md`, `07-PLAN-dalsi-kroky.md` §3; stav k 11/2026, neověřeno)
+- [ ] Gameplay: 26 záznamů `planned` v `lore.dart` (patra, nepřátelé, Th polarizace) jen na zadání vlastníka (`Prompts/architecture/IMMUNE_ROGUELIKE_PLAN.md` §11)
+- [ ] Překlady knihy: zatím jen česky (`Prompts/05-kniha/02-plan.md`)
+- [ ] Sync/cloud: plán `Prompts/06-sync/02-plan.md` (stav neověřen)
+- [ ] Screenshoty 1.1/1.2 pro obchody přes MacBook (`Prompts/08-SCREENSHOTS_HANDOFF.md`, `09-SCREENSHOTS_1.1_HANDOFF.md`)
+
+## Údržba
+
+Po milníku odškrtni hotové, doplň nové a oprav datum. Podrobnosti patří do plánů, tady je jen výtah.
