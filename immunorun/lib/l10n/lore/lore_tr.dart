@@ -23,6 +23,7 @@ const LoreTable loreTr = LoreTable(
     'enemy.boss.phase2': 'Altın stafilokok — ikinci aşama',
     'status.opsonized': 'İşaretli (opsonize)',
     'status.slowed': 'Yavaşlamış',
+    'status.trapped': 'Ağa yakalandı (NET)',
     'damage.kinetic': 'Fiziksel hasar',
     'damage.inflammatory': 'İltihabi hasar',
     'mechanic.fever': 'Ateş',
@@ -41,6 +42,11 @@ const LoreTable loreTr = LoreTable(
     'ability.chargeDash': 'Yalancı ayaklar (yüklü atılma)',
     'ability.oxidativeBurst': 'Oksidatif patlama (ROS)',
     'ability.lysozymeBurst': 'Lizozim yaylımı',
+    'hero.macrophage': 'Makrofaj',
+    'hero.neutrophil': 'Nötrofil',
+    'ability.bite': 'Isırık (nötrofil)',
+    'ability.neutrophilBurst': 'Can karşılığı patlama (nötrofil)',
+    'ability.net': 'DNA ağı (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Sahte renkler (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreTr = LoreTable(
         'Temizlenen her dalga {{balance.hojeniHealPerWave|int}} can geri verir.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} oksidatif patlama dalgası hasarı.',
+    'hero.macrophage':
+        'Dayanıklı, uzaktan saldırır. Daire: ATP karşılığı yaylım ateşi. İleri geri fiske: geri itme.',
+    'hero.neutrophil':
+        'Hızlı ve kırılgan, yakından ısırır. Daire: cana mal olan patlama. İleri geri fiske: ağ.',
   },
 );

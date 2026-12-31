@@ -15,6 +15,7 @@ class ActiveStatus {
 double statusBaseDuration(StatusEffect effect) => switch (effect) {
   StatusEffect.opsonized => Balance.opsonizedDuration,
   StatusEffect.slowed    => Balance.slowedDuration,
+  StatusEffect.trapped   => Balance.trappedDuration,
   _                      => 0.0,
 };
 
@@ -36,6 +37,7 @@ double speedMultiOf(Iterable<ActiveStatus> statuses) {
     if (s.effect == StatusEffect.slowed) {
       multi *= Balance.slowedSpeedMulti;
     }
+    if (s.effect == StatusEffect.trapped) return 0.0;
   }
   return multi;
 }

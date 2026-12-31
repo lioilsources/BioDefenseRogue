@@ -1,7 +1,7 @@
 // Překlady pojmů registru (lib/domain/lore.dart) pro UI hry.
 //
 // Zdroj pravdy zůstává čeština v lore.dart; tabulky v lore/ jsou překlady
-// z ní (jen live pojmy: názvy, u karet upgradů i věta „ve hře"). Kniha,
+// z ní (jen live pojmy: názvy, u karet upgradů a postav i věta „ve hře"). Kniha,
 // validace a report dál čtou nameCz/inGameCz — kniha je zatím jen česky.
 // Chybějící překlad → česky (test/l10n_test.dart hlídá úplnost).
 

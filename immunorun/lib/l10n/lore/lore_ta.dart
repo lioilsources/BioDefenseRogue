@@ -23,6 +23,7 @@ const LoreTable loreTa = LoreTable(
     'enemy.boss.phase2': 'தங்க ஸ்டாஃபிலோகாக்கஸ் — இரண்டாம் கட்டம்',
     'status.opsonized': 'குறியிடப்பட்டது (ஆப்சோனைஸ்டு)',
     'status.slowed': 'மெதுவானது',
+    'status.trapped': 'வலையில் சிக்கியது (NET)',
     'damage.kinetic': 'உடல் சேதம்',
     'damage.inflammatory': 'அழற்சி சேதம்',
     'mechanic.fever': 'காய்ச்சல்',
@@ -41,6 +42,11 @@ const LoreTable loreTa = LoreTable(
     'ability.chargeDash': 'போலிக்கால்கள் (சார்ஜ் டாஷ்)',
     'ability.oxidativeBurst': 'ஆக்ஸிஜனேற்ற வெடிப்பு (ROS)',
     'ability.lysozymeBurst': 'லைசோசைம் சரமாரி',
+    'hero.macrophage': 'மேக்ரோஃபேஜ்',
+    'hero.neutrophil': 'நியூட்ரோஃபில்',
+    'ability.bite': 'கடி (நியூட்ரோஃபில்)',
+    'ability.neutrophilBurst': 'உயிர்ச்சக்தி செலவில் வெடிப்பு (நியூட்ரோஃபில்)',
+    'ability.net': 'DNA வலை (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'போலி நிறங்கள் (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreTa = LoreTable(
         'முடிக்கும் ஒவ்வொரு அலையும் {{balance.hojeniHealPerWave|int}} உடல்நலம் திருப்பித் தரும்.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ஆக்ஸிஜனேற்ற வெடிப்பு அலையின் சேதம்.',
+    'hero.macrophage':
+        'உறுதியானது, தொலைவிலிருந்து தாக்கும். வட்டம்: ATP செலவில் சரமாரி. முன்னும் பின்னும் சுண்டு: எதிரிகளைத் தள்ளும்.',
+    'hero.neutrophil':
+        'வேகமானது ஆனால் பலவீனமானது, அருகிலிருந்து கடிக்கும். வட்டம்: உயிர்ச்சக்தி செலவில் வெடிப்பு. முன்னும் பின்னும் சுண்டு: வலை.',
   },
 );

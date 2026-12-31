@@ -20,7 +20,7 @@ Fáze 1 je hotová, až je zaškrtnuto všechno. Stav k 2026-10-16.
 
 ## Obrázky a zvuk
 - [ ] K4: 13 hero + 6 schémat vygenerováno, vybráno, `gen.py install` (OQ-28: termín 18. 10.).
-- [ ] Licence flux-schnell ověřena (`license_verified: true` v manifestu, OQ-2).
+- [x] Licence flux-schnell ověřena 2026-12-31 (`license_verified: true` v manifestu, OQ-2).
 - [ ] Každý obrázek bez textu a anatomicky v pořádku (kontrola okem).
 - [ ] `assets/book` ≤ 12 MB (test).
 - [ ] Poslech ambientu na telefonu: smyčka bez cvaknutí (OQ-27).

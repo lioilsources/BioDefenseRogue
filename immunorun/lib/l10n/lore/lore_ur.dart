@@ -23,6 +23,7 @@ const LoreTable loreUr = LoreTable(
     'enemy.boss.phase2': 'سنہری اسٹیفیلوکوکس — دوسرا مرحلہ',
     'status.opsonized': 'نشان زدہ (اوپسونائزڈ)',
     'status.slowed': 'سست',
+    'status.trapped': 'جال میں پھنسا ہوا (NET)',
     'damage.kinetic': 'جسمانی نقصان',
     'damage.inflammatory': 'سوزشی نقصان',
     'mechanic.fever': 'بخار',
@@ -41,6 +42,11 @@ const LoreTable loreUr = LoreTable(
     'ability.chargeDash': 'کاذب پاؤں (چارج ڈیش)',
     'ability.oxidativeBurst': 'آکسیڈیٹو دھماکا (ROS)',
     'ability.lysozymeBurst': 'لائسوزائم بوچھاڑ',
+    'hero.macrophage': 'میکروفیج',
+    'hero.neutrophil': 'نیوٹروفل',
+    'ability.bite': 'کاٹ (نیوٹروفل)',
+    'ability.neutrophilBurst': 'صحت کے بدلے دھماکا (نیوٹروفل)',
+    'ability.net': 'DNA کا جال (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'مصنوعی رنگ (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreUr = LoreTable(
         'ہر مکمل لہر {{balance.hojeniHealPerWave|int}} صحت واپس دیتی ہے۔',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} آکسیڈیٹو دھماکے کی لہر کا نقصان۔',
+    'hero.macrophage':
+        'مضبوط، دور سے حملہ کرتا ہے۔ دائرہ: ATP کے بدلے بوچھاڑ۔ آگے پیچھے جھٹکا: دشمنوں کو دھکیلنا۔',
+    'hero.neutrophil':
+        'تیز مگر نازک، قریب سے کاٹتا ہے۔ دائرہ: صحت کے بدلے دھماکا۔ آگے پیچھے جھٹکا: جال۔',
   },
 );

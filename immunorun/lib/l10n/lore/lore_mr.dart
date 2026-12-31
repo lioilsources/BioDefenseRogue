@@ -23,6 +23,7 @@ const LoreTable loreMr = LoreTable(
     'enemy.boss.phase2': 'सोनेरी स्टॅफिलोकोकस — दुसरा टप्पा',
     'status.opsonized': 'चिन्हांकित (ऑप्सोनाइज्ड)',
     'status.slowed': 'मंदावलेला',
+    'status.trapped': 'जाळ्यात अडकलेला (NET)',
     'damage.kinetic': 'शारीरिक नुकसान',
     'damage.inflammatory': 'दाहजन्य नुकसान',
     'mechanic.fever': 'ताप',
@@ -41,6 +42,11 @@ const LoreTable loreMr = LoreTable(
     'ability.chargeDash': 'छद्मपाद (चार्ज डॅश)',
     'ability.oxidativeBurst': 'ऑक्सिडेटिव्ह स्फोट (ROS)',
     'ability.lysozymeBurst': 'लायसोझाइम मारा',
+    'hero.macrophage': 'मॅक्रोफेज',
+    'hero.neutrophil': 'न्यूट्रोफिल',
+    'ability.bite': 'चावा (न्यूट्रोफिल)',
+    'ability.neutrophilBurst': 'आरोग्याच्या बदल्यात स्फोट (न्यूट्रोफिल)',
+    'ability.net': 'DNA जाळे (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'कृत्रिम रंग (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreMr = LoreTable(
         'पूर्ण केलेली प्रत्येक लाट {{balance.hojeniHealPerWave|int}} आरोग्य परत देते.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ऑक्सिडेटिव्ह स्फोटाच्या लहरीचे नुकसान.',
+    'hero.macrophage':
+        'मजबूत, दुरून हल्ला करतो. वर्तुळ: ATP वापरून मारा. पुढे-मागे झटका: शत्रूंना ढकलणे.',
+    'hero.neutrophil':
+        'वेगवान पण नाजूक, जवळून चावतो. वर्तुळ: आरोग्य खर्च करणारा स्फोट. पुढे-मागे झटका: जाळे.',
   },
 );

@@ -23,6 +23,7 @@ const LoreTable loreTe = LoreTable(
     'enemy.boss.phase2': 'బంగారు స్టాఫిలోకాకస్ — రెండో దశ',
     'status.opsonized': 'గుర్తించబడింది (ఆప్సొనైజ్డ్)',
     'status.slowed': 'నెమ్మదించింది',
+    'status.trapped': 'వలలో చిక్కుకుంది (NET)',
     'damage.kinetic': 'భౌతిక నష్టం',
     'damage.inflammatory': 'వాపు నష్టం',
     'mechanic.fever': 'జ్వరం',
@@ -41,6 +42,11 @@ const LoreTable loreTe = LoreTable(
     'ability.chargeDash': 'మిథ్యాపాదాలు (ఛార్జ్ డాష్)',
     'ability.oxidativeBurst': 'ఆక్సీకరణ విస్ఫోటనం (ROS)',
     'ability.lysozymeBurst': 'లైసోజైమ్ వర్షం',
+    'hero.macrophage': 'మాక్రోఫేజ్',
+    'hero.neutrophil': 'న్యూట్రోఫిల్',
+    'ability.bite': 'కాటు (న్యూట్రోఫిల్)',
+    'ability.neutrophilBurst': 'ఆరోగ్యం ఖర్చయ్యే పేలుడు (న్యూట్రోఫిల్)',
+    'ability.net': 'DNA వల (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'కృత్రిమ రంగులు (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreTe = LoreTable(
         'పూర్తి చేసిన ప్రతి అల {{balance.hojeniHealPerWave|int}} ఆరోగ్యం తిరిగి ఇస్తుంది.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ఆక్సీకరణ విస్ఫోటన తరంగ నష్టం.',
+    'hero.macrophage':
+        'దృఢమైనది, దూరం నుంచి దాడి చేస్తుంది. వృత్తం: ATP ఖర్చుతో కాల్పులు. ముందుకు వెనక్కి ఫ్లిక్: శత్రువులను నెట్టడం.',
+    'hero.neutrophil':
+        'వేగవంతమైనది కానీ పెళుసు, దగ్గరి నుంచి కరుస్తుంది. వృత్తం: ఆరోగ్యం ఖర్చయ్యే పేలుడు. ముందుకు వెనక్కి ఫ్లిక్: వల.',
   },
 );

@@ -23,6 +23,7 @@ const LoreTable loreTh = LoreTable(
     'enemy.boss.phase2': 'สแตฟิโลค็อกคัสสีทอง — ระยะที่สอง',
     'status.opsonized': 'ถูกทำเครื่องหมาย (ออปโซไนซ์)',
     'status.slowed': 'ช้าลง',
+    'status.trapped': 'ติดตาข่าย (NET)',
     'damage.kinetic': 'ความเสียหายทางกายภาพ',
     'damage.inflammatory': 'ความเสียหายจากการอักเสบ',
     'mechanic.fever': 'ไข้',
@@ -41,6 +42,11 @@ const LoreTable loreTh = LoreTable(
     'ability.chargeDash': 'เท้าเทียม (พุ่งตัวแบบชาร์จ)',
     'ability.oxidativeBurst': 'การระเบิดออกซิเดชัน (ROS)',
     'ability.lysozymeBurst': 'การยิงไลโซไซม์ชุด',
+    'hero.macrophage': 'แมคโครฟาจ',
+    'hero.neutrophil': 'นิวโทรฟิล',
+    'ability.bite': 'กัด (นิวโทรฟิล)',
+    'ability.neutrophilBurst': 'ระเบิดแลกพลังชีวิต (นิวโทรฟิล)',
+    'ability.net': 'ตาข่าย DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'สีเทียม (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreTh = LoreTable(
         'ผ่านแต่ละคลื่นแล้วฟื้นพลังชีวิต {{balance.hojeniHealPerWave|int}}',
     'upgrade.nadph':
         'ความเสียหายของคลื่นระเบิดออกซิเดชัน {{balance.nadphPulseMulti|pctDelta}}',
+    'hero.macrophage':
+        'ทนทาน โจมตีจากระยะไกล วาดวงกลม: ยิงรอบตัวโดยใช้ ATP ปัดไปกลับ: ผลักศัตรู',
+    'hero.neutrophil':
+        'เร็วแต่เปราะบาง กัดในระยะประชิด วาดวงกลม: ระเบิดที่เสียพลังชีวิต ปัดไปกลับ: ตาข่าย',
   },
 );

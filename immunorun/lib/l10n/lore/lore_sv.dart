@@ -23,6 +23,7 @@ const LoreTable loreSv = LoreTable(
     'enemy.boss.phase2': 'Gyllene stafylokock — andra fasen',
     'status.opsonized': 'Märkt (opsoniserad)',
     'status.slowed': 'Saktad',
+    'status.trapped': 'Fångad i nätet (NET)',
     'damage.kinetic': 'Fysisk skada',
     'damage.inflammatory': 'Inflammatorisk skada',
     'mechanic.fever': 'Feber',
@@ -41,6 +42,11 @@ const LoreTable loreSv = LoreTable(
     'ability.chargeDash': 'Pseudopodier (laddad dash)',
     'ability.oxidativeBurst': 'Oxidativ burst (ROS)',
     'ability.lysozymeBurst': 'Lysozymsalva',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Bett (neutrofil)',
+    'ability.neutrophilBurst': 'Utbrott mot hälsa (neutrofil)',
+    'ability.net': 'DNA-nät (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falska färger (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreSv = LoreTable(
         'Varje besegrad våg ger dig {{balance.hojeniHealPerWave|int}} hälsa tillbaka.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} skada från den oxidativa burstens puls.',
+    'hero.macrophage':
+        'Tålig, anfaller på avstånd. Cirkel: salva för ATP. Svep fram och tillbaka: knuff.',
+    'hero.neutrophil':
+        'Snabb och skör, biter på nära håll. Cirkel: utbrott som kostar hälsa. Svep fram och tillbaka: nät.',
   },
 );

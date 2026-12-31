@@ -23,6 +23,7 @@ const LoreTable loreHr = LoreTable(
     'enemy.boss.phase2': 'Zlatni stafilokok — druga faza',
     'status.opsonized': 'Označen (opsoniziran)',
     'status.slowed': 'Usporen',
+    'status.trapped': 'Uhvaćen u mrežu (NET)',
     'damage.kinetic': 'Fizička šteta',
     'damage.inflammatory': 'Upalna šteta',
     'mechanic.fever': 'Vrućica',
@@ -41,6 +42,11 @@ const LoreTable loreHr = LoreTable(
     'ability.chargeDash': 'Pseudopodiji (nabijeni trzaj)',
     'ability.oxidativeBurst': 'Oksidativni prasak (ROS)',
     'ability.lysozymeBurst': 'Lizozimski plotun',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Ugriz (neutrofil)',
+    'ability.neutrophilBurst': 'Prasak za zdravlje (neutrofil)',
+    'ability.net': 'Mreža od DNK (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Lažne boje (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreHr = LoreTable(
         'Svaki očišćeni val vraća ti {{balance.hojeniHealPerWave|int}} zdravlja.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} štete od pulsa oksidativnog praska.',
+    'hero.macrophage':
+        'Izdržljiv, napada izdaleka. Krug: salva za ATP. Trzaj naprijed-natrag: odbijanje.',
+    'hero.neutrophil':
+        'Brz i krhak, grize izbliza. Krug: prasak koji košta zdravlja. Trzaj naprijed-natrag: mreža.',
   },
 );

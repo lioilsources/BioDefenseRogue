@@ -23,6 +23,7 @@ const LoreTable loreSk = LoreTable(
     'enemy.boss.phase2': 'Zlatý stafylokok — druhá fáza',
     'status.opsonized': 'Označený (opsonizovaný)',
     'status.slowed': 'Spomalený',
+    'status.trapped': 'Chytený v sieti (NET)',
     'damage.kinetic': 'Fyzické poškodenie',
     'damage.inflammatory': 'Zápalové poškodenie',
     'mechanic.fever': 'Horúčka',
@@ -41,6 +42,11 @@ const LoreTable loreSk = LoreTable(
     'ability.chargeDash': 'Panôžky (nabitý dash)',
     'ability.oxidativeBurst': 'Oxidačné vzplanutie (ROS)',
     'ability.lysozymeBurst': 'Lyzozýmová salva',
+    'hero.macrophage': 'Makrofág',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Uhryznutie (neutrofil)',
+    'ability.neutrophilBurst': 'Vzplanutie za zdravie (neutrofil)',
+    'ability.net': 'Sieť z DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falošné farby (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreSk = LoreTable(
         'Za každú vyčistenú vlnu ti pribudne {{balance.hojeniHealPerWave|int}} zdravia.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} poškodenia pulzu oxidačného vzplanutia.',
+    'hero.macrophage':
+        'Odolný, útočí na diaľku. Kruh: salva za ATP. Švih tam a späť: odrazenie.',
+    'hero.neutrophil':
+        'Rýchly a krehký, hryzie zblízka. Kruh: vzplanutie za zdravie. Švih tam a späť: sieť.',
   },
 );

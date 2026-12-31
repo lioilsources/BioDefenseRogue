@@ -12,9 +12,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../config/balance.dart';
 import '../domain/enemy_archetype.dart';
+import '../domain/hero.dart';
 import '../domain/lore.dart';
 import '../domain/meta_progress.dart';
 import '../domain/upgrade.dart';
+import '../ui/hero_unlocks.dart';
 import '../ui/hud/hud_overlay.dart' 
     show feverProvider, playerHpProvider, waveProvider, atpProvider, tutorialProvider;
 import 'components/enemies/enemy.dart';
@@ -286,8 +288,24 @@ class ImmunoGame extends FlameGame
 
   // ─── Menu / pauza ─────────────────────────────────────────────────────────
 
+  /// Postava, za kterou se opravdu hraje: vybraná, a když (už) není
+  /// odemčená, makrofág.
+  HeroId get activeHero =>
+      isHeroUnlocked(providerContainer.read(heroUnlocksProvider), meta.hero)
+          ? meta.hero
+          : HeroId.macrophage;
+
+  /// Volba postavy v menu; platí od příštího runu.
+  void selectHero(HeroId id) {
+    if (id == meta.hero) return;
+    meta = meta.copyWith(hero: id);
+    onMetaChanged?.call(meta);
+  }
+
   /// Start runu z hlavního menu.
   void startRun() {
+    _applyMeta(); // v menu se mohla změnit postava
+    _player.reset();
     overlays.remove('mainMenu');
     // Gesta až po inicializaci controlleru (ochrana před LateInitializationError)
     if (_usesGestures) overlays.add('gesture');
@@ -648,7 +666,8 @@ class ImmunoGame extends FlameGame
 
   /// Aplikuj meta bonusy na začátku runu (paměťové buňky, vakcinace).
   void _applyMeta() {
-    _player.maxHp        = Balance.playerMaxHp + meta.bonusStartHp;
+    _player.hero         = heroDef(activeHero);
+    _player.maxHp        = _player.hero.maxHp + meta.bonusStartHp;
     _player.vaccinatedVs = vaccinationTarget(meta.lastKilledByType);
     if (_player.vaccinatedVs != null) encounters.report('meta.vaccination');
   }

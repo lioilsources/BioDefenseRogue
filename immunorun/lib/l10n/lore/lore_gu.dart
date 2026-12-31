@@ -23,6 +23,7 @@ const LoreTable loreGu = LoreTable(
     'enemy.boss.phase2': 'સોનેરી સ્ટેફાયલોકોકસ — બીજો તબક્કો',
     'status.opsonized': 'ચિહ્નિત (ઓપ્સોનાઇઝ્ડ)',
     'status.slowed': 'ધીમું',
+    'status.trapped': 'જાળમાં ફસાયેલ (NET)',
     'damage.kinetic': 'શારીરિક નુકસાન',
     'damage.inflammatory': 'સોજાનું નુકસાન',
     'mechanic.fever': 'તાવ',
@@ -41,6 +42,11 @@ const LoreTable loreGu = LoreTable(
     'ability.chargeDash': 'ખોટા પગ (ચાર્જ ડૅશ)',
     'ability.oxidativeBurst': 'ઑક્સિડેટિવ વિસ્ફોટ (ROS)',
     'ability.lysozymeBurst': 'લાયસોઝાઇમ બૌછાર',
+    'hero.macrophage': 'મેક્રોફેજ',
+    'hero.neutrophil': 'ન્યુટ્રોફિલ',
+    'ability.bite': 'બચકું (ન્યુટ્રોફિલ)',
+    'ability.neutrophilBurst': 'આરોગ્યના બદલે વિસ્ફોટ (ન્યુટ્રોફિલ)',
+    'ability.net': 'DNA જાળ (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'કૃત્રિમ રંગો (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreGu = LoreTable(
         'દરેક પૂરી થયેલી લહેર {{balance.hojeniHealPerWave|int}} આરોગ્ય પાછું આપે છે.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ઑક્સિડેટિવ વિસ્ફોટના ધબકારાનું નુકસાન.',
+    'hero.macrophage':
+        'મજબૂત, દૂરથી હુમલો કરે છે. વર્તુળ: ATP ખર્ચીને મારો. આગળ-પાછળ ઝટકો: દુશ્મનને ધકેલે.',
+    'hero.neutrophil':
+        'ઝડપી પણ નાજુક, નજીકથી બચકું ભરે છે. વર્તુળ: આરોગ્યના બદલે વિસ્ફોટ. આગળ-પાછળ ઝટકો: જાળ.',
   },
 );

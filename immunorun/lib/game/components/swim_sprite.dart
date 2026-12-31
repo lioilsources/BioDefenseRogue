@@ -4,17 +4,26 @@ import 'package:flame/components.dart';
 import 'package:flutter/painting.dart';
 
 import '../../config/balance.dart';
+import '../../domain/hero.dart';
 
 /// Ikony herních entit v `assets/images/icons/`. Jediné místo s jejich id;
 /// [all] se přednačítá v `ImmunoGame.onLoad`, aby `onLoad` entit nečekal na dekódování.
 abstract final class GameIcons {
   static const makrofag        = 'makrofag';
+  static const neutrofil       = 'neutrofil';
   static const kok             = 'kok';
   static const biofilm         = 'biofilm';
   static const stafylokok      = 'stafylokok';
   static const stafylokokFaze2 = 'stafylokok-faze2';
 
-  static const all = [makrofag, kok, biofilm, stafylokok, stafylokokFaze2];
+  static const all = [
+    makrofag, neutrofil, kok, biofilm, stafylokok, stafylokokFaze2,
+  ];
+
+  static String hero(HeroId id) => switch (id) {
+        HeroId.macrophage => makrofag,
+        HeroId.neutrophil => neutrofil,
+      };
 
   /// Cesta relativní k `assets/images/` (konvence Flame `Images`).
   static String path(String id) => 'icons/$id.webp';

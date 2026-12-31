@@ -23,6 +23,7 @@ const LoreTable loreDa = LoreTable(
     'enemy.boss.phase2': 'Gylden stafylokok — anden fase',
     'status.opsonized': 'Mærket (opsoniseret)',
     'status.slowed': 'Bremset',
+    'status.trapped': 'Fanget i nettet (NET)',
     'damage.kinetic': 'Fysisk skade',
     'damage.inflammatory': 'Inflammatorisk skade',
     'mechanic.fever': 'Feber',
@@ -41,6 +42,11 @@ const LoreTable loreDa = LoreTable(
     'ability.chargeDash': 'Skinfødder (ladet dash)',
     'ability.oxidativeBurst': 'Oxidativt udbrud (ROS)',
     'ability.lysozymeBurst': 'Lysozymsalve',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Bid (neutrofil)',
+    'ability.neutrophilBurst': 'Udbrud for liv (neutrofil)',
+    'ability.net': 'DNA-net (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falske farver (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreDa = LoreTable(
         'Hver ryddet bølge giver dig {{balance.hojeniHealPerWave|int}} liv tilbage.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} skade fra det oxidative udbruds puls.',
+    'hero.macrophage':
+        'Hårdfør, angriber på afstand. Cirkel: salve for ATP. Svip frem og tilbage: frastødning.',
+    'hero.neutrophil':
+        'Hurtig og skrøbelig, bider tæt på. Cirkel: udbrud, der koster liv. Svip frem og tilbage: net.',
   },
 );

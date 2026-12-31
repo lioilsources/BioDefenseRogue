@@ -23,6 +23,7 @@ const LoreTable lorePa = LoreTable(
     'enemy.boss.phase2': 'ਸੁਨਹਿਰੀ ਸਟੈਫ਼ੀਲੋਕੋਕਸ — ਦੂਜਾ ਪੜਾਅ',
     'status.opsonized': 'ਨਿਸ਼ਾਨਬੱਧ (ਓਪਸੋਨਾਈਜ਼ਡ)',
     'status.slowed': 'ਹੌਲਾ',
+    'status.trapped': 'ਜਾਲ ਵਿੱਚ ਫਸਿਆ (NET)',
     'damage.kinetic': 'ਸਰੀਰਕ ਨੁਕਸਾਨ',
     'damage.inflammatory': 'ਸੋਜ ਵਾਲਾ ਨੁਕਸਾਨ',
     'mechanic.fever': 'ਬੁਖ਼ਾਰ',
@@ -41,6 +42,11 @@ const LoreTable lorePa = LoreTable(
     'ability.chargeDash': 'ਨਕਲੀ ਪੈਰ (ਚਾਰਜ ਡੈਸ਼)',
     'ability.oxidativeBurst': 'ਆਕਸੀਡੇਟਿਵ ਧਮਾਕਾ (ROS)',
     'ability.lysozymeBurst': 'ਲਾਇਸੋਜ਼ਾਈਮ ਬੁਛਾੜ',
+    'hero.macrophage': 'ਮੈਕਰੋਫੇਜ',
+    'hero.neutrophil': 'ਨਿਊਟ੍ਰੋਫਿਲ',
+    'ability.bite': 'ਦੰਦੀ (ਨਿਊਟ੍ਰੋਫਿਲ)',
+    'ability.neutrophilBurst': 'ਸਿਹਤ ਬਦਲੇ ਧਮਾਕਾ (ਨਿਊਟ੍ਰੋਫਿਲ)',
+    'ability.net': 'DNA ਜਾਲ (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ਨਕਲੀ ਰੰਗ (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable lorePa = LoreTable(
         'ਹਰ ਪੂਰੀ ਕੀਤੀ ਲਹਿਰ {{balance.hojeniHealPerWave|int}} ਸਿਹਤ ਵਾਪਸ ਦਿੰਦੀ ਹੈ।',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ਆਕਸੀਡੇਟਿਵ ਧਮਾਕੇ ਦੀ ਤਰੰਗ ਦਾ ਨੁਕਸਾਨ।',
+    'hero.macrophage':
+        'ਮਜ਼ਬੂਤ, ਦੂਰੋਂ ਹਮਲਾ ਕਰਦਾ ਹੈ। ਚੱਕਰ: ATP ਨਾਲ ਬੁਛਾੜ। ਅੱਗੇ-ਪਿੱਛੇ ਝਟਕਾ: ਦੁਸ਼ਮਣਾਂ ਨੂੰ ਧੱਕਣਾ।',
+    'hero.neutrophil':
+        'ਤੇਜ਼ ਪਰ ਨਾਜ਼ੁਕ, ਨੇੜਿਓਂ ਦੰਦੀ ਵੱਢਦਾ ਹੈ। ਚੱਕਰ: ਸਿਹਤ ਬਦਲੇ ਧਮਾਕਾ। ਅੱਗੇ-ਪਿੱਛੇ ਝਟਕਾ: ਜਾਲ।',
   },
 );

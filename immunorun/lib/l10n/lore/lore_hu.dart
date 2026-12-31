@@ -23,6 +23,7 @@ const LoreTable loreHu = LoreTable(
     'enemy.boss.phase2': 'Arany staphylococcus — második fázis',
     'status.opsonized': 'Megjelölt (opszonizált)',
     'status.slowed': 'Lelassított',
+    'status.trapped': 'Hálóba akadt (NET)',
     'damage.kinetic': 'Fizikai sebzés',
     'damage.inflammatory': 'Gyulladásos sebzés',
     'mechanic.fever': 'Láz',
@@ -41,6 +42,11 @@ const LoreTable loreHu = LoreTable(
     'ability.chargeDash': 'Álláb (töltött roham)',
     'ability.oxidativeBurst': 'Oxidatív robbanás (ROS)',
     'ability.lysozymeBurst': 'Lizozimsortűz',
+    'hero.macrophage': 'Makrofág',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Harapás (neutrofil)',
+    'ability.neutrophilBurst': 'Kitörés életerőért (neutrofil)',
+    'ability.net': 'DNS-háló (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Hamis színek (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreHu = LoreTable(
         'Minden legyőzött hullám {{balance.hojeniHealPerWave|int}} életerőt ad vissza.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} sebzés az oxidatív robbanás pulzusából.',
+    'hero.macrophage':
+        'Szívós, távolról támad. Kör: sortűz ATP-ért. Oda-vissza pöccintés: ellökés.',
+    'hero.neutrophil':
+        'Gyors és törékeny, közelről harap. Kör: életerőbe kerülő kitörés. Oda-vissza pöccintés: háló.',
   },
 );

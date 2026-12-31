@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 210 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 228 konstant.
 
 import 'balance.dart';
 
@@ -76,6 +76,24 @@ const Map<String, num> balanceLookup = {
   'projectileSpeed': Balance.projectileSpeed,
   'projectileDamage': Balance.projectileDamage,
   'projectileLifetime': Balance.projectileLifetime,
+  'neutrophilMaxHp': Balance.neutrophilMaxHp,
+  'neutrophilSpeedMulti': Balance.neutrophilSpeedMulti,
+  'neutrophilSpriteHeight': Balance.neutrophilSpriteHeight,
+  'biteRate': Balance.biteRate,
+  'biteRange': Balance.biteRange,
+  'biteDamage': Balance.biteDamage,
+  'biteFxRadius': Balance.biteFxRadius,
+  'biteFxLifetime': Balance.biteFxLifetime,
+  'burstHpCost': Balance.burstHpCost,
+  'burstDamage': Balance.burstDamage,
+  'burstRadius': Balance.burstRadius,
+  'burstCooldown': Balance.burstCooldown,
+  'burstFxLifetime': Balance.burstFxLifetime,
+  'netAtpCost': Balance.netAtpCost,
+  'netRadius': Balance.netRadius,
+  'netDuration': Balance.netDuration,
+  'trappedDuration': Balance.trappedDuration,
+  'heroCardIconSize': Balance.heroCardIconSize,
   'swarmerContactInterval': Balance.swarmerContactInterval,
   'spawnRadius': Balance.spawnRadius,
   'maxActiveEnemies': Balance.maxActiveEnemies,

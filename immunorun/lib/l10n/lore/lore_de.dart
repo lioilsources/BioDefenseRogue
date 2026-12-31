@@ -23,6 +23,7 @@ const LoreTable loreDe = LoreTable(
     'enemy.boss.phase2': 'Goldener Staphylokokkus — zweite Phase',
     'status.opsonized': 'Markiert (opsoniert)',
     'status.slowed': 'Verlangsamt',
+    'status.trapped': 'Im Netz gefangen (NET)',
     'damage.kinetic': 'Physischer Schaden',
     'damage.inflammatory': 'Entzündungsschaden',
     'mechanic.fever': 'Fieber',
@@ -41,6 +42,11 @@ const LoreTable loreDe = LoreTable(
     'ability.chargeDash': 'Scheinfüßchen (geladener Dash)',
     'ability.oxidativeBurst': 'Oxidativer Burst (ROS)',
     'ability.lysozymeBurst': 'Lysozym-Salve',
+    'hero.macrophage': 'Makrophage',
+    'hero.neutrophil': 'Neutrophiler',
+    'ability.bite': 'Biss (Neutrophiler)',
+    'ability.neutrophilBurst': 'Burst gegen Leben (Neutrophiler)',
+    'ability.net': 'DNA-Netz (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falschfarben (REM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreDe = LoreTable(
         'Jede geschaffte Welle gibt dir {{balance.hojeniHealPerWave|int}} Leben zurück.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} Schaden durch den Puls des oxidativen Bursts.',
+    'hero.macrophage':
+        'Robust, greift aus der Ferne an. Kreis: Salve für ATP. Hin und zurück wischen: Rückstoß.',
+    'hero.neutrophil':
+        'Schnell und zerbrechlich, beißt aus der Nähe. Kreis: Burst, der Leben kostet. Hin und zurück wischen: Netz.',
   },
 );

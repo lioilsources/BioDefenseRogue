@@ -23,6 +23,7 @@ const LoreTable loreAr = LoreTable(
     'enemy.boss.phase2': 'المكورة العنقودية الذهبية — المرحلة الثانية',
     'status.opsonized': 'موسوم (مُطهّى)',
     'status.slowed': 'مُبطّأ',
+    'status.trapped': 'عالق في الشبكة (NET)',
     'damage.kinetic': 'ضرر جسدي',
     'damage.inflammatory': 'ضرر التهابي',
     'mechanic.fever': 'الحمى',
@@ -41,6 +42,11 @@ const LoreTable loreAr = LoreTable(
     'ability.chargeDash': 'الأقدام الكاذبة (اندفاع مشحون)',
     'ability.oxidativeBurst': 'الانفجار التأكسدي (ROS)',
     'ability.lysozymeBurst': 'رشقة الليزوزيم',
+    'hero.macrophage': 'البلعمية',
+    'hero.neutrophil': 'العدلة',
+    'ability.bite': 'عضة (العدلة)',
+    'ability.neutrophilBurst': 'انفجار مقابل الصحة (العدلة)',
+    'ability.net': 'شبكة من الحمض النووي (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'ألوان زائفة (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreAr = LoreTable(
         'كل موجة تهزمها تعيد إليك {{balance.hojeniHealPerWave|int}} من الصحة.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} لضرر نبضة الانفجار التأكسدي.',
+    'hero.macrophage':
+        'متينة وتهاجم من بعيد. دائرة: وابل مقابل ATP. نقرة ذهابًا وإيابًا: دفع الأعداء.',
+    'hero.neutrophil':
+        'سريعة وهشة وتعض من قرب. دائرة: انفجار مقابل الصحة. نقرة ذهابًا وإيابًا: شبكة.',
   },
 );

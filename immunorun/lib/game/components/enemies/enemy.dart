@@ -77,7 +77,9 @@ abstract class Enemy extends CircleComponent with CollisionCallbacks {
   @override
   void update(double dt) {
     super.update(dt);
-    if (_knockVelocity.length2 > 1.0) {
+    if (hasStatus(StatusEffect.trapped)) {
+      _knockVelocity.setZero(); // síť zastaví i odhozeného
+    } else if (_knockVelocity.length2 > 1.0) {
       position += _knockVelocity * dt;
       _knockVelocity *= (1.0 - Balance.knockbackDecay * dt).clamp(0.0, 1.0);
     }
@@ -109,10 +111,14 @@ abstract class Enemy extends CircleComponent with CollisionCallbacks {
   /// Multiplikátor rychlosti pohybu podle statusů (slowed).
   double get statusSpeedMulti => speedMultiOf(_statuses);
 
+  /// Boss je na síť (NET) moc velký.
+  bool get canBeTrapped => true;
+
   /// Aplikuj status — reaplikace obnoví trvání.
   void applyStatus(StatusEffect effect) {
     final duration = statusBaseDuration(effect);
     if (duration <= 0) return;
+    if (effect == StatusEffect.trapped && !canBeTrapped) return;
     for (final s in _statuses) {
       if (s.effect == effect) {
         s.duration = duration;

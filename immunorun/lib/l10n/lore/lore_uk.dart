@@ -23,6 +23,7 @@ const LoreTable loreUk = LoreTable(
     'enemy.boss.phase2': 'Золотистий стафілокок — друга фаза',
     'status.opsonized': 'Позначений (опсонізований)',
     'status.slowed': 'Сповільнений',
+    'status.trapped': 'Спійманий у сітку (NET)',
     'damage.kinetic': 'Фізична шкода',
     'damage.inflammatory': 'Запальна шкода',
     'mechanic.fever': 'Гарячка',
@@ -41,6 +42,11 @@ const LoreTable loreUk = LoreTable(
     'ability.chargeDash': 'Псевдоподії (заряджений ривок)',
     'ability.oxidativeBurst': 'Оксидативний вибух (АФК)',
     'ability.lysozymeBurst': 'Залп лізоциму',
+    'hero.macrophage': 'Макрофаг',
+    'hero.neutrophil': 'Нейтрофіл',
+    'ability.bite': 'Укус (нейтрофіл)',
+    'ability.neutrophilBurst': 'Вибух ціною здоров’я (нейтрофіл)',
+    'ability.net': 'Сітка з ДНК (NET)',
     'resource.atp': 'АТФ',
     'mechanic.microscope': 'Хибні кольори (СЕМ)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreUk = LoreTable(
         'Кожна пройдена хвиля повертає {{balance.hojeniHealPerWave|int}} здоров\'я.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} до шкоди імпульсу оксидативного вибуху.',
+    'hero.macrophage':
+        'Витривалий, атакує здалеку. Коло: залп за ATP. Змах туди й назад: відштовхування.',
+    'hero.neutrophil':
+        'Швидкий і крихкий, кусає зблизька. Коло: вибух ціною здоров’я. Змах туди й назад: сітка.',
   },
 );

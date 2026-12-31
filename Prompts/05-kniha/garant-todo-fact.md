@@ -4,7 +4,7 @@ Vygenerováno ze `immunorun/assets/book/cs/` (K3, 2026-10-16). Pro odborného ga
 potvrdit nebo opravit tvrzení a doplnit místo ve zdroji. Pak se `TODO-FACT` v kapitole nahradí
 `<!-- src: KLÍČ místo -->`. Release build nesmí obsahovat žádný TODO-FACT (ADR 0003).
 
-Celkem 243 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
+Celkem 244 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 
 | soubor | kotva | co ověřit |
 |---|---|---|
@@ -37,6 +37,7 @@ Celkem 243 položek. Klíče zdrojů: `Prompts/05-kniha/sources.md`.
 | 02-bile-krvinky.md | `neutrofil` | HOREJSI – neutrofily jako nejpočetnější leukocyty v krvi, první na místě infekce |
 | 02-bile-krvinky.md | `neutrofil` | JANEWAY – krátká životnost neutrofilů, denní produkce v kostní dřeni |
 | 02-bile-krvinky.md | `neutrofil` | JANEWAY – neutrofilní extracelulární sítě (NET), rok objevu |
+| 02-bile-krvinky.md | `neutrofil` | JANEWAY – neutrofily: fagocytóza, degranulace a poškození tkáně, NETóza |
 | 02-bile-krvinky.md | `dalsi-clenove` | HOREJSI – funkce NK buněk, dendritických buněk a žírných buněk |
 | 02-bile-krvinky.md | `dalsi-clenove` | HOREJSI – funkce B a T buněk, pomocné a cytotoxické T buňky, paměť |
 | 02-bile-krvinky.md | `vrozena-a-ziskana` | HOREJSI – vrozená imunita, rychlost nástupu, rozpoznání společných znaků mikrobů |

@@ -6,6 +6,8 @@ Formát: název souboru | zdroj | licence | autor
 ## Přehled
 - Žádné externí snímky ani fotky z mikroskopu. Všechny obrázky jsou vygenerované modely
   uvedenými v sekcích níže (ikona aplikace, kniha, ikony buněk a patogenů, FX a pozadí), zvuky procedurálně.
+- Licence modelů ověřeny 2026-12-31 na kartách modelů na Hugging Face: FLUX.1-schnell i Qwen-Image
+  mají Apache-2.0.
 
 ## Ikona aplikace
 - ios/…/AppIcon.appiconset, android/…/mipmap-*/ic_launcher.png, android/…/drawable-*/ic_launcher_*.png, web/icons
@@ -28,25 +30,25 @@ Formát: název souboru | zdroj | licence | autor
 
 ## Kniha (Lexikon zdraví)
 Generováno z art/book/manifest.json (art/book/gen.py). Formát: soubor | model, seed, registr | licence | prompt
-- assets/book/images/00-mikroskop-hero.webp | flux-schnell (NIM), seed 2000, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/01-telo-jako-hrad-hero.webp | flux-schnell (NIM), seed 2011, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/02-bile-krvinky-hero.webp | flux-schnell (NIM), seed 2022, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/03-nepratele-hero.webp | flux-schnell (NIM), seed 2030, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/04-fagocytoza-hero.webp | flux-schnell (NIM), seed 2042, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/04-fagocytoza-schema-1.webp | flux-schnell (NIM), seed 2051, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/05-horecka-hero.webp | flux-schnell (NIM), seed 2060, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/05-horecka-schema-1.webp | flux-schnell (NIM), seed 2072, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/06-zanet-a-histamin-hero.webp | flux-schnell (NIM), seed 2082, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/07-cytokiny-hero.webp | flux-schnell (NIM), seed 2093, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/07-cytokiny-schema-1.webp | flux-schnell (NIM), seed 2100, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/08-protilatky-hero.webp | flux-schnell (NIM), seed 2110, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/08-protilatky-schema-1.webp | flux-schnell (NIM), seed 2121, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/09-energie-bunky-hero.webp | flux-schnell (NIM), seed 2130, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/10-zabijacke-bunky-hero.webp | flux-schnell (NIM), seed 2141, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/11-lymfaticka-uzlina-hero.webp | flux-schnell (NIM), seed 2152, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/11-lymfaticka-uzlina-schema-1.webp | flux-schnell (NIM), seed 2160, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/12-pamet-a-ockovani-hero.webp | flux-schnell (NIM), seed 2171, mikrofoto | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
-- assets/book/images/12-pamet-a-ockovani-schema-1.webp | flux-schnell (NIM), seed 2183, schema | Apache-2.0 (licence neověřena, 05-kniha OQ-2) | prompt v art/book/manifest.json
+- assets/book/images/00-mikroskop-hero.webp | flux-schnell (NIM), seed 2000, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/01-telo-jako-hrad-hero.webp | flux-schnell (NIM), seed 2011, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/02-bile-krvinky-hero.webp | flux-schnell (NIM), seed 2022, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/03-nepratele-hero.webp | flux-schnell (NIM), seed 2030, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/04-fagocytoza-hero.webp | flux-schnell (NIM), seed 2042, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/04-fagocytoza-schema-1.webp | flux-schnell (NIM), seed 2051, schema | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/05-horecka-hero.webp | flux-schnell (NIM), seed 2060, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/05-horecka-schema-1.webp | flux-schnell (NIM), seed 2072, schema | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/06-zanet-a-histamin-hero.webp | flux-schnell (NIM), seed 2082, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/07-cytokiny-hero.webp | flux-schnell (NIM), seed 2093, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/07-cytokiny-schema-1.webp | flux-schnell (NIM), seed 2100, schema | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/08-protilatky-hero.webp | flux-schnell (NIM), seed 2110, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/08-protilatky-schema-1.webp | flux-schnell (NIM), seed 2121, schema | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/09-energie-bunky-hero.webp | flux-schnell (NIM), seed 2130, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/10-zabijacke-bunky-hero.webp | flux-schnell (NIM), seed 2141, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/11-lymfaticka-uzlina-hero.webp | flux-schnell (NIM), seed 2152, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/11-lymfaticka-uzlina-schema-1.webp | flux-schnell (NIM), seed 2160, schema | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/12-pamet-a-ockovani-hero.webp | flux-schnell (NIM), seed 2171, mikrofoto | Apache-2.0 | prompt v art/book/manifest.json
+- assets/book/images/12-pamet-a-ockovani-schema-1.webp | flux-schnell (NIM), seed 2183, schema | Apache-2.0 | prompt v art/book/manifest.json
 
 ## Ikony buněk a patogenů
 Generováno podle art/icons/manifest.json (L40S, ComfyUI). Formát: soubor | model, seed | licence | prompt

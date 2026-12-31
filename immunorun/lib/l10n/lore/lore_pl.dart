@@ -23,6 +23,7 @@ const LoreTable lorePl = LoreTable(
     'enemy.boss.phase2': 'Gronkowiec złocisty — druga faza',
     'status.opsonized': 'Oznaczony (opsonizowany)',
     'status.slowed': 'Spowolniony',
+    'status.trapped': 'Schwytany w sieć (NET)',
     'damage.kinetic': 'Obrażenia fizyczne',
     'damage.inflammatory': 'Obrażenia zapalne',
     'mechanic.fever': 'Gorączka',
@@ -41,6 +42,11 @@ const LoreTable lorePl = LoreTable(
     'ability.chargeDash': 'Nibynóżki (naładowany zryw)',
     'ability.oxidativeBurst': 'Wybuch tlenowy (ROS)',
     'ability.lysozymeBurst': 'Salwa lizozymu',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Ugryzienie (neutrofil)',
+    'ability.neutrophilBurst': 'Wybuch za zdrowie (neutrofil)',
+    'ability.net': 'Sieć z DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Fałszywe kolory (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable lorePl = LoreTable(
         'Każda pokonana fala przywraca {{balance.hojeniHealPerWave|int}} zdrowia.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} obrażeń impulsu wybuchu tlenowego.',
+    'hero.macrophage':
+        'Wytrzymały, atakuje z daleka. Koło: salwa za ATP. Machnięcie tam i z powrotem: odepchnięcie.',
+    'hero.neutrophil':
+        'Szybki i kruchy, gryzie z bliska. Koło: wybuch, który kosztuje zdrowie. Machnięcie tam i z powrotem: sieć.',
   },
 );

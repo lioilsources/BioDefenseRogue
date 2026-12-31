@@ -23,6 +23,7 @@ const LoreTable loreCa = LoreTable(
     'enemy.boss.phase2': 'Estafilococ daurat — segona fase',
     'status.opsonized': 'Marcat (opsonitzat)',
     'status.slowed': 'Alentit',
+    'status.trapped': 'Atrapat a la xarxa (NET)',
     'damage.kinetic': 'Dany físic',
     'damage.inflammatory': 'Dany inflamatori',
     'mechanic.fever': 'Febre',
@@ -41,6 +42,11 @@ const LoreTable loreCa = LoreTable(
     'ability.chargeDash': 'Pseudòpodes (envestida carregada)',
     'ability.oxidativeBurst': 'Esclat oxidatiu (ROS)',
     'ability.lysozymeBurst': 'Salva de lisozim',
+    'hero.macrophage': 'Macròfag',
+    'hero.neutrophil': 'Neutròfil',
+    'ability.bite': 'Mossegada (neutròfil)',
+    'ability.neutrophilBurst': 'Esclat a canvi de salut (neutròfil)',
+    'ability.net': 'Xarxa d’ADN (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Colors falsos (MEB)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreCa = LoreTable(
         'Cada onada superada et torna {{balance.hojeniHealPerWave|int}} de vida.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} de dany del pols de l\'esclat oxidatiu.',
+    'hero.macrophage':
+        'Resistent, ataca de lluny. Cercle: salva per ATP. Lliscada d’anada i tornada: repulsió.',
+    'hero.neutrophil':
+        'Ràpid i fràgil, mossega de prop. Cercle: esclat a canvi de salut. Lliscada d’anada i tornada: xarxa.',
   },
 );

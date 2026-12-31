@@ -23,6 +23,7 @@ const LoreTable loreZhHant = LoreTable(
     'enemy.boss.phase2': '金黃色葡萄球菌 — 第二階段',
     'status.opsonized': '已標記（被調理）',
     'status.slowed': '減速',
+    'status.trapped': '被網困住（NET）',
     'damage.kinetic': '物理傷害',
     'damage.inflammatory': '發炎傷害',
     'mechanic.fever': '發燒',
@@ -41,6 +42,11 @@ const LoreTable loreZhHant = LoreTable(
     'ability.chargeDash': '偽足（蓄力衝刺）',
     'ability.oxidativeBurst': '氧化爆發（ROS）',
     'ability.lysozymeBurst': '溶菌酶齊射',
+    'hero.macrophage': '巨噬細胞',
+    'hero.neutrophil': '嗜中性球',
+    'ability.bite': '撕咬（嗜中性球）',
+    'ability.neutrophilBurst': '以生命換取的爆發（嗜中性球）',
+    'ability.net': 'DNA 之網（NET）',
     'resource.atp': 'ATP',
     'mechanic.microscope': '偽色彩（SEM）',
   },
@@ -69,5 +75,9 @@ const LoreTable loreZhHant = LoreTable(
         '每清除一波敵人恢復 {{balance.hojeniHealPerWave|int}} 點生命。',
     'upgrade.nadph':
         '氧化爆發脈衝傷害 {{balance.nadphPulseMulti|pctDelta}}。',
+    'hero.macrophage':
+        '堅韌，遠距攻擊。畫圈：消耗 ATP 齊射。來回輕掃：擊退敵人。',
+    'hero.neutrophil':
+        '迅速但脆弱，近身撕咬。畫圈：消耗生命的爆發。來回輕掃：撒網。',
   },
 );

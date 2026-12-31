@@ -23,6 +23,7 @@ const LoreTable loreMs = LoreTable(
     'enemy.boss.phase2': 'Stafilokokus emas — fasa kedua',
     'status.opsonized': 'Ditanda (diopsonisasi)',
     'status.slowed': 'Diperlahankan',
+    'status.trapped': 'Terperangkap dalam jaring (NET)',
     'damage.kinetic': 'Kerosakan fizikal',
     'damage.inflammatory': 'Kerosakan radang',
     'mechanic.fever': 'Demam',
@@ -41,6 +42,11 @@ const LoreTable loreMs = LoreTable(
     'ability.chargeDash': 'Kaki palsu (luru bercas)',
     'ability.oxidativeBurst': 'Letusan oksidatif (ROS)',
     'ability.lysozymeBurst': 'Tembakan lisozim',
+    'hero.macrophage': 'Makrofaj',
+    'hero.neutrophil': 'Neutrofil',
+    'ability.bite': 'Gigitan (neutrofil)',
+    'ability.neutrophilBurst': 'Letupan dengan bayaran nyawa (neutrofil)',
+    'ability.net': 'Jaring DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Warna palsu (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreMs = LoreTable(
         'Setiap gelombang yang selesai memulihkan {{balance.hojeniHealPerWave|int}} kesihatan.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} kerosakan daripada denyut letusan oksidatif.',
+    'hero.macrophage':
+        'Tahan lasak, menyerang dari jauh. Bulatan: tembakan serentak guna ATP. Jentik pergi balik: tolakan.',
+    'hero.neutrophil':
+        'Pantas dan rapuh, menggigit dari dekat. Bulatan: letupan yang memakan nyawa. Jentik pergi balik: jaring.',
   },
 );

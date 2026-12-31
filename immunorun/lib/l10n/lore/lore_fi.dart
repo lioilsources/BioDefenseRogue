@@ -23,6 +23,7 @@ const LoreTable loreFi = LoreTable(
     'enemy.boss.phase2': 'Kultainen stafylokokki — toinen vaihe',
     'status.opsonized': 'Merkitty (opsonoitu)',
     'status.slowed': 'Hidastettu',
+    'status.trapped': 'Verkon vanki (NET)',
     'damage.kinetic': 'Fyysinen vahinko',
     'damage.inflammatory': 'Tulehdusvahinko',
     'mechanic.fever': 'Kuume',
@@ -41,6 +42,11 @@ const LoreTable loreFi = LoreTable(
     'ability.chargeDash': 'Valejalat (ladattu syöksy)',
     'ability.oxidativeBurst': 'Oksidatiivinen purkaus (ROS)',
     'ability.lysozymeBurst': 'Lysotsyymisarja',
+    'hero.macrophage': 'Makrofagi',
+    'hero.neutrophil': 'Neutrofiili',
+    'ability.bite': 'Puraisu (neutrofiili)',
+    'ability.neutrophilBurst': 'Purkaus terveyden hinnalla (neutrofiili)',
+    'ability.net': 'DNA-verkko (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Väärät värit (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreFi = LoreTable(
         'Jokainen voitettu aalto palauttaa {{balance.hojeniHealPerWave|int}} elämää.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} vahinkoa oksidatiivisen purkauksen pulssista.',
+    'hero.macrophage':
+        'Kestävä, hyökkää kaukaa. Ympyrä: yhteislaukaus ATP:llä. Pyyhkäisy edestakaisin: työntö.',
+    'hero.neutrophil':
+        'Nopea ja hauras, puree läheltä. Ympyrä: purkaus, joka maksaa terveyttä. Pyyhkäisy edestakaisin: verkko.',
   },
 );

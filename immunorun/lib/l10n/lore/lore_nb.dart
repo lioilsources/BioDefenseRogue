@@ -23,6 +23,7 @@ const LoreTable loreNb = LoreTable(
     'enemy.boss.phase2': 'Gyllen stafylokokk — andre fase',
     'status.opsonized': 'Merket (opsonisert)',
     'status.slowed': 'Bremset',
+    'status.trapped': 'Fanget i nettet (NET)',
     'damage.kinetic': 'Fysisk skade',
     'damage.inflammatory': 'Betennelsesskade',
     'mechanic.fever': 'Feber',
@@ -41,6 +42,11 @@ const LoreTable loreNb = LoreTable(
     'ability.chargeDash': 'Pseudopoder (ladet dash)',
     'ability.oxidativeBurst': 'Oksidativt utbrudd (ROS)',
     'ability.lysozymeBurst': 'Lysozymsalve',
+    'hero.macrophage': 'Makrofag',
+    'hero.neutrophil': 'Nøytrofil',
+    'ability.bite': 'Bitt (nøytrofil)',
+    'ability.neutrophilBurst': 'Utbrudd for liv (nøytrofil)',
+    'ability.net': 'DNA-nett (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Falske farger (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreNb = LoreTable(
         'Hver ryddet bølge gir deg {{balance.hojeniHealPerWave|int}} liv tilbake.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} skade fra pulsen i det oksidative utbruddet.',
+    'hero.macrophage':
+        'Hardfør, angriper på avstand. Sirkel: salve for ATP. Sveip fram og tilbake: tilbakestøt.',
+    'hero.neutrophil':
+        'Rask og skjør, biter på nært hold. Sirkel: utbrudd som koster liv. Sveip fram og tilbake: nett.',
   },
 );

@@ -23,6 +23,7 @@ const LoreTable loreJa = LoreTable(
     'enemy.boss.phase2': '黄色ブドウ球菌 — 第2形態',
     'status.opsonized': 'マーク済み（オプソニン化）',
     'status.slowed': '減速',
+    'status.trapped': '網に捕まった（NET）',
     'damage.kinetic': '物理ダメージ',
     'damage.inflammatory': '炎症ダメージ',
     'mechanic.fever': '発熱',
@@ -41,6 +42,11 @@ const LoreTable loreJa = LoreTable(
     'ability.chargeDash': '仮足（チャージダッシュ）',
     'ability.oxidativeBurst': '酸化的バースト（ROS）',
     'ability.lysozymeBurst': 'リゾチーム一斉射撃',
+    'hero.macrophage': 'マクロファージ',
+    'hero.neutrophil': '好中球',
+    'ability.bite': 'かみつき（好中球）',
+    'ability.neutrophilBurst': '体力と引き換えのバースト（好中球）',
+    'ability.net': 'DNAの網（NET）',
     'resource.atp': 'ATP',
     'mechanic.microscope': '疑似カラー（SEM）',
   },
@@ -69,5 +75,9 @@ const LoreTable loreJa = LoreTable(
         'ウェーブをクリアするたびに体力が{{balance.hojeniHealPerWave|int}}回復する。',
     'upgrade.nadph':
         '酸化的バーストのパルスダメージ{{balance.nadphPulseMulti|pctDelta}}。',
+    'hero.macrophage':
+        '頑丈で、遠くから攻撃。円を描く：ATPを使う一斉射撃。往復フリック：押し返し。',
+    'hero.neutrophil':
+        '速いがもろく、近くでかみつく。円を描く：体力を使うバースト。往復フリック：網。',
   },
 );

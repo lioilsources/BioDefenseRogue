@@ -23,6 +23,7 @@ const LoreTable loreEl = LoreTable(
     'enemy.boss.phase2': 'Χρυσίζων σταφυλόκοκκος — δεύτερη φάση',
     'status.opsonized': 'Σημαδεμένος (οψωνοποιημένος)',
     'status.slowed': 'Επιβραδυμένος',
+    'status.trapped': 'Παγιδευμένος στο δίχτυ (NET)',
     'damage.kinetic': 'Σωματική ζημιά',
     'damage.inflammatory': 'Φλεγμονώδης ζημιά',
     'mechanic.fever': 'Πυρετός',
@@ -41,6 +42,11 @@ const LoreTable loreEl = LoreTable(
     'ability.chargeDash': 'Ψευδοπόδια (φορτισμένη εφόρμηση)',
     'ability.oxidativeBurst': 'Οξειδωτική έκρηξη (ROS)',
     'ability.lysozymeBurst': 'Ριπή λυσοζύμης',
+    'hero.macrophage': 'Μακροφάγο',
+    'hero.neutrophil': 'Ουδετερόφιλο',
+    'ability.bite': 'Δάγκωμα (ουδετερόφιλο)',
+    'ability.neutrophilBurst': 'Έκρηξη με κόστος ζωής (ουδετερόφιλο)',
+    'ability.net': 'Δίχτυ DNA (NET)',
     'resource.atp': 'ATP',
     'mechanic.microscope': 'Ψευδοχρώματα (SEM)',
   },
@@ -69,5 +75,9 @@ const LoreTable loreEl = LoreTable(
         'Κάθε κύμα που καθαρίζεις σου δίνει {{balance.hojeniHealPerWave|int}} ζωή.',
     'upgrade.nadph':
         '{{balance.nadphPulseMulti|pctDelta}} ζημιά από τον παλμό της οξειδωτικής έκρηξης.',
+    'hero.macrophage':
+        'Ανθεκτικό, επιτίθεται από μακριά. Κύκλος: ομοβροντία με ATP. Τίναγμα μπρος πίσω: απώθηση.',
+    'hero.neutrophil':
+        'Γρήγορο και εύθραυστο, δαγκώνει από κοντά. Κύκλος: έκρηξη με κόστος ζωής. Τίναγμα μπρος πίσω: δίχτυ.',
   },
 );
