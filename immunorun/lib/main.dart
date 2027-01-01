@@ -129,7 +129,9 @@ class _GameScreenState extends State<_GameScreen> {
     _container  = ProviderContainer();
     _metaFuture = _loadMeta();
     // Nákupy a Ol1n Pass; hra na ně nečeká.
-    unawaited(_container.read(shopProvider.notifier).start());
+    final shop = _container.read(shopProvider.notifier)
+      ..observer = widget.telemetry;
+    unawaited(shop.start());
   }
 
   Future<MetaProgress> _loadMeta() async {

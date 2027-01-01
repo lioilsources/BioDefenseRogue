@@ -18,8 +18,11 @@ class OpenPack extends Notifier<Pack?> {
   @override
   Pack? build() => null;
 
+  /// Klepnutí na zamčenou kartu; jinudy se okno neotevírá.
   void open(Pack pack) {
-    ref.read(shopProvider.notifier).clearMessage();
+    ref.read(shopProvider.notifier)
+      ..lockedTapped(pack)
+      ..clearMessage();
     state = pack;
   }
 

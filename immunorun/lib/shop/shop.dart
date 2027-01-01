@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../ui/unlocks.dart';
 import 'packs.dart';
 import 'pass.dart';
+import 'shop_observer.dart';
 import 'store_backend.dart';
 
 /// Co se s nákupem děje. [pending] = platba čeká na schválení (rodič, banka).
@@ -89,6 +90,46 @@ class Shop extends Notifier<ShopState> {
   bool _started = false;
   bool _asking  = false;
 
+  /// Háčky pro měření. Obchod z nich nic nečte.
+  ShopObserver? observer;
+  ShopItem?     _buying; // rozdělaný nákup, jehož výsledek se má nahlásit
+
+  /// Chyba v měření nesmí shodit nákup.
+  void _report(void Function(ShopObserver o) hook) {
+    final o = observer;
+    if (o == null) return;
+    try {
+      hook(o);
+    } catch (e) {
+      debugPrint('Shop: měření: $e');
+    }
+  }
+
+  void _begin(ShopItem item) {
+    _buying = item;
+    _report((o) => o.purchaseStarted(item));
+  }
+
+  /// Nahlásí výsledek rozdělaného nákupu, jednou.
+  void _ended(PurchaseEnd end) {
+    final item = _buying;
+    if (item == null) return;
+    _buying = null;
+    _report((o) => o.purchaseEnded(item, end));
+  }
+
+  /// Týká se zpráva obchodu rozdělaného nákupu? Zrušení a chyba na Google
+  /// Play ID produktu nemají. Ol1n Pass má výsledek z [buyPass].
+  bool _isBuying(Pack? pack) {
+    final item = _buying;
+    return item != null &&
+        item != ShopItem.pass &&
+        (pack == null || ShopItem.of(pack) == item);
+  }
+
+  /// Klepnutí na zamčený obsah v menu.
+  void lockedTapped(Pack pack) => _report((o) => o.lockedTapped(pack));
+
   @override
   ShopState build() {
     ref.onDispose(() {
@@ -123,6 +164,7 @@ class Shop extends Notifier<ShopState> {
     _store = ref.read(storeBackendProvider);
     _sub = _store?.events.listen(_onEvent, onError: (Object e) {
       debugPrint('Shop: $e');
+      if (_isBuying(null)) _ended(PurchaseEnd.error);
       _failed();
     });
     await refresh();
@@ -151,10 +193,12 @@ class Shop extends Notifier<ShopState> {
       return;
     }
     _phase(ShopPhase.busy);
+    _begin(ShopItem.of(pack));
     try {
       await store.buy(pack);
     } catch (e) {
       debugPrint('Shop: $e');
+      _ended(PurchaseEnd.error);
       _failed();
     }
   }
@@ -163,12 +207,19 @@ class Shop extends Notifier<ShopState> {
     final pass = _pass;
     if (pass == null || state.phase == ShopPhase.busy || state.hasPass) return;
     _phase(ShopPhase.busy);
+    _begin(ShopItem.pass);
     try {
       final r = await pass.buyLifetime();
+      _ended(switch (r.status) {
+        PassPurchaseStatus.success   => PurchaseEnd.ok,
+        PassPurchaseStatus.cancelled => PurchaseEnd.cancel,
+        PassPurchaseStatus.error     => PurchaseEnd.error,
+      });
       if (!ref.mounted) return;
       _phase(r.isError ? ShopPhase.failed : ShopPhase.idle);
     } catch (e) {
       debugPrint('Shop: $e');
+      _ended(PurchaseEnd.error);
       if (ref.mounted) _phase(ShopPhase.failed);
     }
   }
@@ -214,6 +265,7 @@ class Shop extends Notifier<ShopState> {
         if (pack == null) return;
         _set(state.copyWith(
             bought: {...state.bought, pack}, phase: ShopPhase.idle));
+        if (_isBuying(pack)) _ended(PurchaseEnd.ok);
         // Teprve uložený nákup se obchodu potvrdí; jinak ho pošle znovu.
         try {
           await _save();
@@ -223,9 +275,12 @@ class Shop extends Notifier<ShopState> {
         }
       case StoreStatus.pending:
         _phase(ShopPhase.pending);
+        if (_isBuying(e.pack)) _ended(PurchaseEnd.pending);
       case StoreStatus.canceled:
         if (state.phase == ShopPhase.busy) _phase(ShopPhase.idle);
+        if (_isBuying(e.pack)) _ended(PurchaseEnd.cancel);
       case StoreStatus.failed:
+        if (_isBuying(e.pack)) _ended(PurchaseEnd.error);
         _failed();
     }
   }
