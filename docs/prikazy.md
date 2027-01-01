@@ -16,6 +16,22 @@ flutter analyze
 flutter test
 ```
 
+## Roboti, kteří hrají hru
+
+Hrají skutečnou hru bez obrazu, společný základ je `tool/sim_bot.dart`.
+
+```bash
+flutter test test/chaos_bot_test.dart                      # chaotik, jede i v běžném `flutter test`
+GAME_BOT_RUNS=2000 flutter test test/chaos_bot_test.dart   # dlouhý běh
+GAME_BOT_SEED=17 flutter test test/chaos_bot_test.dart     # zopakování jednoho semínka
+flutter test tool/balance_sim.dart                         # obtížnost, není v bráně
+```
+
+Chaotik hledá chyby: hraje celé runy a v nejhorší chvíli (přechod, smrt nepřítele, začátek
+vlny, boss, konec runu) dává pauzu, restart a návrat do menu. Hlídá nejvýš jeden výsledek na run,
+východ z každé místnosti, čistý stav po restartu a konečná čísla. Nález i pokrytí vypíše
+na řádcích `GAME_BOT {json}`.
+
 ## Screenshoty do obchodů
 
 Cs + en, iPhone 6,9", iPad 13", Android telefon a 10" tablet:

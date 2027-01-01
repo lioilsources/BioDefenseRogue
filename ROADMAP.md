@@ -13,6 +13,7 @@ Rozdíl mezi plánem a skutečným stavem k **1. 1. 2027**, ověřeno proti hlav
 ## Zbývá
 
 - [x] 1.2, kód a grafika: hrdina Neutrofil, prostředí Plíce s vlastní grafikou, obchod a Ol1n Pass v appce, statistika (PR #70–#73, #76, #77)
+- [x] Robot „chaotik“ při každém PR (`immunorun/test/chaos_bot_test.dart`): pauza, restart a menu v nejhorší chvíli; opravená výhra po smrti a starý přechod v novém runu
 - [ ] iOS 1.1.0 do App Store: Apple chce video z iPhonu a odpověď na dotazy (`fastlane/review-notes.md`)
 - [ ] Vydání 1.2: založit produkty v obchodech a RevenueCat, vyzkoušet nákup a hru na telefonu, zveřejnit nové texty privacy/support těsně před odesláním (`Prompts/10-TEXTY_1.2_NAKUPY.md`)
 - [ ] Kniha k veřejnému vydání: garant ověří 248 položek `TODO-FACT`, čtenářský test se 3 dětmi, release checklist (`Prompts/05-kniha/garant-todo-fact.md`, `03-redakcni-standard.md`)
