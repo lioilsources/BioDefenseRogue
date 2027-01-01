@@ -1,6 +1,8 @@
 // Háčky hry pro vrstvu appky (anonymní statistiky, docs/telemetry.md).
 // Hra sem jen hlásí, nikdy z nich nic nečte: měření neřídí hru.
 
+import '../domain/biome.dart';
+import '../domain/hero.dart';
 import '../domain/room_type.dart';
 import '../domain/upgrade.dart';
 
@@ -50,6 +52,8 @@ enum RunEnd {
 /// Stav runu v okamžiku hlášení (jen čísla a výčty).
 class RunStats {
   const RunStats({
+    required this.hero,
+    required this.biome,
     required this.level,
     required this.room,
     required this.roomsCleared,
@@ -57,6 +61,10 @@ class RunStats {
     required this.cellsEarned,
     this.killedBy,
   });
+
+  /// Za koho a kde se run opravdu hraje (ne co je zrovna vybrané v menu).
+  final HeroId hero;
+  final BiomeId biome;
 
   /// Pořadí místnosti, ve které run je (1 = první).
   final int level;
@@ -80,7 +88,8 @@ class RunStats {
 abstract interface class GameObserver {
   void screenChanged(GameScreen screen);
 
-  /// Run začal. [live] vrátí aktuální stav (pro run, který skončí v pozadí).
+  /// Run začal. [live] vrátí aktuální stav: na začátku postavu a biom, později
+  /// konec runu, který skončí v pozadí.
   void runStarted(RunFrom from,
       {required bool vaccinated, required RunStats Function() live});
 

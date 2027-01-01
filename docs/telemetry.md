@@ -99,8 +99,26 @@ the game experienced players actually touch:
 | `elite_room` | an elite room chosen at a fork |
 | `treasure_room` | a treasure room chosen at a fork |
 
-There are no error states the player sees and nothing locked in this
-version, so `error_shown` and `locked_tap` are not in the dictionary.
+There are no error states the player sees outside a purchase, so
+`error_shown` is not in the dictionary.
+
+## Purchases
+
+Added for 1.2 (approved by the owner 2027-01-01). A purchase is the flow
+`purchase_start` / `purchase_end`. The shop (`immunorun/lib/shop/shop.dart`)
+only reports to `ShopObserver`; an error in measuring cannot stop a purchase.
+No price, currency, transaction id, receipt or Ol1n Pass id is ever sent.
+
+- `purchase_start` when the player taps Buy in the pack window.
+- `purchase_end` once per `purchase_start`, with what the store answered:
+  `ok`, `cancel`, `pending` (waits for a parent or bank), `error`;
+  `background` as for a run (parked by the package). A pending payment that
+  completes later is not reported again.
+- Google Play names no product for a cancelled or failed purchase; it is
+  counted for the purchase in progress.
+- RevenueCat reports an Ol1n Pass payment waiting for approval as an error,
+  so `pass` has no `pending`.
+- Restoring purchases and content unlocked by the Pass send nothing.
 
 ## Common properties
 
@@ -205,6 +223,15 @@ install has ever used. *Experienced player: what they never use.*
 | `f_treasure_room` | bool | treasure room chosen |
 | `features_used` | int | how many of them |
 
+### `locked_tap`
+
+A tap on a locked hero or environment in the main menu; it opens the window
+of its pack. *Experienced player: what they would like to have.*
+
+| Property | Type | Values |
+|---|---|---|
+| `target` | enum | the pack: `neutrofil`, `plice` |
+
 ### `menu_ready`
 
 The main menu is usable (game, shaders, images and audio loaded). Once per
@@ -222,6 +249,8 @@ A run begins. *Funnel from menu to play; how often runs are restarted.*
 |---|---|---|
 | `from` | enum | `menu` (START RUN), `result` (TRY AGAIN / NEW RUN), `pause` (RESTART RUN) |
 | `vaccinated` | bool | the run starts with a vaccination from the last death |
+| `hero` | enum | the hero played: `macrophage`, `neutrophil` |
+| `biome` | enum | the environment played: `epithelium` (skin), `lung` |
 
 ### `run_end`
 
@@ -238,6 +267,27 @@ what kills them, how often they give up.*
 | `rooms` | int | rooms cleared |
 | `upgrades` | int | upgrades taken |
 | `cells` | int | memory cells earned (0 unless played to the end) |
+| `hero` | enum | as in `run_start` |
+| `biome` | enum | as in `run_start` |
+
+### `purchase_start`
+
+The player tapped Buy. *Which pack sells; with `locked_tap`, how many get
+from interest to a purchase.*
+
+| Property | Type | Values |
+|---|---|---|
+| `pack` | enum | `neutrofil`, `plice`, `pass` (Ol1n Pass) |
+
+### `purchase_end`
+
+The purchase ended (see Purchases). *Where purchases get lost.*
+
+| Property | Type | Values |
+|---|---|---|
+| `result` | enum | `ok`, `cancel`, `pending`, `error`, `background` |
+| `secs` | int | foreground seconds of the purchase |
+| `pack` | enum | as in `purchase_start` |
 
 ### `room_choose`
 
@@ -271,8 +321,8 @@ they finish.*
 
 ### `paywall_view`
 
-Part of the shared LiveOps dictionary. Imunio has no purchases and never
-sends it. *Not used.*
+Part of the shared LiveOps dictionary. Imunio never sends it: the pack
+window opens only by a `locked_tap`. *Not used.*
 
 | Property | Type | Values |
 |---|---|---|
@@ -310,6 +360,10 @@ cuts:
    `session_band`.
 5. Book: time on `book` from `screen_leave`, `book` vs `book_hint`.
 6. Load time: `menu_ready.ms` p50/p90 by `platform`.
+7. Heroes and environments: `run_start` by `hero` and `biome`; `run_end`
+   `result` and `level` split the same way.
+8. Purchases: `locked_tap` → `purchase_start` → `purchase_end` by pack and
+   `result`.
 
 ## Build and checking by hand
 
