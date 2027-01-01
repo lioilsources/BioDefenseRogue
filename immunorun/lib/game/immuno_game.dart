@@ -76,6 +76,7 @@ class ImmunoGame extends FlameGame
   /// Nově potkané pojmy pro toast (text skládá overlay podle jazyka UI).
   List<String> bookToastFresh = const [];
   async.Timer? _bookToastTimer;
+  async.Timer? _transitionTimer;
 
   /// Buňky získané v posledním dohraném runu (pro game-over/run-won UI).
   int lastRunCellsEarned = 0;
@@ -120,7 +121,7 @@ class ImmunoGame extends FlameGame
 
   // Upgrady (receptory/cytokiny)
   final UpgradeController upgrades = UpgradeController();
-  final Random _rng; // semínko dává jen tool/balance_sim.dart
+  final Random _rng; // semínko dávají jen roboti (tool/sim_bot.dart)
   List<UpgradeDef> _pendingUpgrades = [];
   bool             _upgradePending  = false;
 
@@ -505,6 +506,9 @@ class ImmunoGame extends FlameGame
   }
 
   void _onRoomCleared() {
+    // Po smrti hra pod obrazovkou konce běží dál a hráč místnost ještě může
+    // dočistit; výsledek runu už se tím nemění.
+    if (_gameOver) return;
     _roomsCleared++;
     _fever.setRoomClear(true);
     _flushEncounters(toast: true);
@@ -601,19 +605,17 @@ class ImmunoGame extends FlameGame
     _transitioning = true;
     overlays.add('transition');
 
-    async.Future.delayed(
-      Duration(milliseconds: (Balance.transitionFadeDuration * 1000).round()),
-      () {
-        _doRoomReset(next);
-        async.Future.delayed(
-          Duration(milliseconds: (Balance.transitionFadeDuration * 1000).round()),
-          () {
-            overlays.remove('transition');
-            _transitioning = false;
-          },
-        );
-      },
-    );
+    // Timer běží i v pauze; restart a návrat do menu ho ruší (resetGame).
+    final fade = Duration(
+        milliseconds: (Balance.transitionFadeDuration * 1000).round());
+    _transitionTimer?.cancel();
+    _transitionTimer = async.Timer(fade, () {
+      _doRoomReset(next);
+      _transitionTimer = async.Timer(fade, () {
+        overlays.remove('transition');
+        _transitioning = false;
+      });
+    });
   }
 
   /// Vrať poolované komponenty a odstraň zbytek (boss, projektily, částice).
@@ -772,7 +774,7 @@ class ImmunoGame extends FlameGame
   }
 
   void _triggerRunWon() {
-    if (_runWon) return;
+    if (_runWon || _gameOver) return;
     _runWon = true;
     _haptics.runEnd();
     _finishRun(won: true, killedBy: null);
@@ -904,7 +906,7 @@ class ImmunoGame extends FlameGame
     _player.debugImmortal = value;
   }
 
-  /// Pro tool/balance_sim.dart: stav místnosti a run bez karet.
+  /// Pro roboty (tool/sim_bot.dart): stav místnosti a run bez karet.
   @visibleForTesting
   bool get debugGateOpen => _gateOpen;
   @visibleForTesting
@@ -951,6 +953,7 @@ class ImmunoGame extends FlameGame
   // ─── Reset ────────────────────────────────────────────────────────────────
 
   void resetGame() {
+    _transitionTimer?.cancel(); // starý přechod nesmí posunout nový run
     _gameOver      = false;
     _runWon        = false;
     _transitioning = false;
@@ -974,6 +977,8 @@ class ImmunoGame extends FlameGame
     _bookToastTimer?.cancel();
     resumeEngine(); // game over mohl přijít během pauzy
 
+    // Co se přidalo posledním snímkem, čeká ve frontě a přešlo by do nového runu.
+    processLifecycleEvents();
     _clearRoomEntities();
 
     _player.position = Vector2(Balance.arenaWidth / 2, Balance.arenaHeight / 2);
