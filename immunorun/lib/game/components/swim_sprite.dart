@@ -18,9 +18,14 @@ abstract final class GameIcons {
   static const stafylokokFaze2 = 'stafylokok-faze2';
 
   static const virus           = 'virus-chripka';
+  static const fluBoss         = 'virus-chripka-boss';
+  static const fluBossFaze2    = 'virus-chripka-boss-faze2';
+  static const hostCell        = 'plicni-bunka';
+  static const infectedCell    = 'plicni-bunka-nakazena';
 
   static const all = [
     makrofag, neutrofil, kok, biofilm, stafylokok, stafylokokFaze2, virus,
+    fluBoss, fluBossFaze2, hostCell, infectedCell,
   ];
 
   static String hero(HeroId id) => switch (id) {

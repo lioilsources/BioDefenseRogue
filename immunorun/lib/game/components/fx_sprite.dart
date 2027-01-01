@@ -5,6 +5,7 @@ import 'package:flame/components.dart';
 import 'package:flutter/painting.dart';
 
 import '../../config/balance.dart';
+import '../../domain/biome.dart';
 
 /// Obrázky FX (střely, ATP, textura arény) z `assets/images/fx|bg/`.
 ///
@@ -17,7 +18,14 @@ class FxImages {
   static const toxin   = 'fx/fx-toxin.webp';
   static const atp     = 'fx/fx-atp.webp';
   static const arena   = 'bg/bg-arena.webp';
-  static const all     = [granula, toxin, atp, arena];
+  static const lung    = 'bg/bg-arena-plice.webp';
+  static const all     = [granula, toxin, atp, arena, lung];
+
+  /// Textura arény podle prostředí.
+  static String arenaOf(BiomeId id) => switch (id) {
+        BiomeId.epithelium => arena,
+        BiomeId.lung       => lung,
+      };
 
   static final Map<String, ui.Image> _cache = {};
 

@@ -32,6 +32,7 @@ class FluBoss extends Enemy {
   void Function()? onPhaseShift;
 
   late final SwimSprite _body;
+  late final Sprite     _phase2Sprite;
   int    _phase        = 1;
   int    _coat         = 0;
   double _driftTimer   = Balance.fluFirstDrift;
@@ -48,7 +49,8 @@ class FluBoss extends Enemy {
   @override
   Future<void> onLoad() async {
     await super.onLoad();
-    _body = await addIcon(GameIcons.virus, Balance.fluBossSpriteHeight);
+    _body         = await addIcon(GameIcons.fluBoss, Balance.fluBossSpriteHeight);
+    _phase2Sprite = await Sprite.load(GameIcons.path(GameIcons.fluBossFaze2));
   }
 
   @override
@@ -65,6 +67,7 @@ class FluBoss extends Enemy {
     if (_phase == 1 && hp <= archetype.maxHp * Balance.bossPhase2HpFraction) {
       _phase      = 2;
       _driftTimer = 0;
+      _body.sprite = _phase2Sprite;
       onPhaseShift?.call();
     }
 
