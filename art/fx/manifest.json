@@ -7,7 +7,8 @@
     "license": "Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4",
     "license_verified": true,
     "_note": "Stejný backend jako art/icons (licence ověřeny 7. 11. 2026). Výřez jako u ikon (tmobile-sandbox/uc28/icons.py cut). bg-arena: posun o půl dlaždice, vyrovnání jasu (gauss σ = 1/6 strany) a zacelení křížového švu maskovaným img2img stejným modelem a promptem, denoise 0,6, pás 192 px (tmobile-sandbox/uc31/seam.py). F0 13. 11.: fx-granula a bg-menu přegenerovány s upraveným promptem (styles.fx, styles.tile, negative, subject), F0 varianty jsou v sheets/<id>_f0.jpg.",
-    "timing": "20,7 s/obr. warm 1024², 32,5 s/obr. 1664×928 na L40S"
+    "timing": "20,7 s/obr. warm 1024², 32,5 s/obr. 1664×928 na L40S",
+    "_note_2027": "bg-arena-plice: stejný model i nastavení na SPARKu přes art/generate.py."
   },
   "styles": {
     "fx": "photorealistic scientific 3D render of a single small isolated object centered in frame, no ground plane, no surface, no reflection, no shadow, whole object fully visible with wide margin around it, simple bold rounded silhouette that stays readable when shrunk to 16 pixels, soft inner glow, physically based materials, sharp focus, plain pure black background, floating in empty space, no floor, no reflection",
@@ -23,7 +24,8 @@
     "calm": "in deep teal and dark navy tones with a few soft red accents",
     "healthy": "in warm soft pink and calm cyan tones, bright and hopeful",
     "infected": "in dim amber and muted purple tones, murky but not scary",
-    "arena": "in dark muted green and teal tones"
+    "arena": "in dark muted green and teal tones",
+    "arena_lung": "in dark muted indigo and slate blue tones"
   },
   "seeds": "5000 + 10 × (pořadí v items[], od 0) + k, k = 0…3 (další varianty k = 4…)",
   "items": [
@@ -230,6 +232,36 @@
       ],
       "notes": "Vybraná 5071 (BioDefense): na 2×2 prakticky bez švu. 5070, 5072 a 5073 mají hloubku ostrosti (půlka neostrá), na 2×2 je vidět mřížka; nová věta o ostrosti ve styles.tile se k nim už nedostala.",
       "selected": 5071
+    },
+    {
+      "id": "bg-arena-plice",
+      "cz": "Textura arény v plicích",
+      "kind": "tile",
+      "style": "tile",
+      "tone": "arena_lung",
+      "size": [
+        1024,
+        1024
+      ],
+      "cutout": false,
+      "use": [
+        "game:arena-lung"
+      ],
+      "code": "immunorun/lib/game/world/arena.dart; musí jít dlaždicovat",
+      "subject": "soft spongy pale membrane surface made of a dense irregular honeycomb of shallow rounded hollow pockets of many sizes separated by thin soft walls with faint fibers, seen from above",
+      "seeds": [
+        5084,
+        5085,
+        5086,
+        5087
+      ],
+      "notes": "Seed 5080 s popisem „inner lining of the lungs“ nakreslil celé plíce jako orgán, proto popis slovo lungs nemá a seedy začínají na 5084. Výřez crop bez rozostřeného kraje, pak dva průchody zacelení šva (art/generate.py, denoise 0,95). Vybraná 5085: na 2×2 bez viditelného šva a nejmenší rozdíl velikosti jamek. 5084, 5086 a 5087 mají na archu starší zacelení, kde je šev vidět.",
+      "crop": [
+        112,
+        224,
+        800
+      ],
+      "selected": 5085
     }
   ],
   "review": {

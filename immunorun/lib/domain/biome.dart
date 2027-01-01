@@ -18,7 +18,6 @@ class BiomeDef {
     required this.hostCells,
     required this.ground,
     required this.border,
-    this.tint,
   });
 
   final BiomeId   id;
@@ -29,7 +28,6 @@ class BiomeDef {
   final int       hostCells; // buněk k nakažení na začátku vlny
   final Color     ground;
   final Color     border;
-  final Color?    tint;      // odstín textury arény; null = původní zelená
 
   double virusShareAt(int difficulty) =>
       virusShare[difficulty.clamp(0, virusShare.length - 1)];
@@ -53,7 +51,6 @@ const lungBiome = BiomeDef(
   hostCells:  Balance.lungHostCells,
   ground:     Balance.lungGround,
   border:     Balance.lungBorder,
-  tint:       Balance.lungTint,
 );
 
 BiomeDef biomeDef(BiomeId id) => switch (id) {

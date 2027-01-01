@@ -51,6 +51,8 @@ class _ParallaxLayer extends PositionComponent {
 }
 
 class BackgroundLayer extends Component {
+  BackgroundLayer() : super(priority: -20); // úplně vespod, pod arénou
+
   final List<_ParallaxLayer> _layers = [];
 
   void applyShader(ui.FragmentProgram program) {

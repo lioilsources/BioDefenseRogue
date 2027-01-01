@@ -7,7 +7,8 @@
     "license": "Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4",
     "license_verified": true,
     "_note": "Licence ověřeny z HF API 7. 11. 2026. Výřez: maska BiRefNet, díry v nečerných oblastech zaplněné (tmavý střed buňky jinak zůstal poloprůhledný), barva na hranách dělená alfou kvůli černému pozadí (bez halo). Skript tmobile-sandbox/uc28/icons.py.",
-    "timing": "20,4–20,7 s/obr. warm na L40S (I0 i I1)"
+    "timing": "20,4–20,7 s/obr. warm na L40S (I0 i I1)",
+    "_note_2027": "Ikony se seedem 3310 a výš: stejný model i nastavení na SPARKu přes art/generate.py (BiRefNet-general, uzel ComfyUI-RMBG)."
   },
   "size": [
     1024,
@@ -33,7 +34,12 @@
     "molecule": "colorized in cool cyan and white tones",
     "bacteria_coated": "colorized in golden ochre and amber tones",
     "host_fever": "colorized in cool cyan tones with glowing warm orange droplets",
-    "heal": "colorized in soft fresh green and warm pale gold tones, gentle inner glow"
+    "heal": "colorized in soft fresh green and warm pale gold tones, gentle inner glow",
+    "host_lung": "colorized in soft pale lavender blue tones",
+    "host_infected": "colorized in feverish crimson red and dull violet tones",
+    "virus_boss": "colorized in deep magenta and violet tones with pale gold spike tips",
+    "virus_boss_rage": "colorized in burning magenta and fiery orange tones with bright gold spike tips",
+    "oxidative": "colorized in cool cyan and teal tones with electric white-blue glow inside"
   },
   "seeds_per_subject": 4,
   "post": {
@@ -650,6 +656,106 @@
       ],
       "notes": "Zadání 2026-12-21: vlastní ikona karty Léčení místo červené krvinky. Klidný, přátelský motiv (oprava tkáně), čitelný na kartě 48–64 pt, zelený tón ladí s barvou karty. Když krevní destička nedrží (vypadá jako hvězdice nebo pavouk), navrhni jiný subject a zeptej se. L40S 2026-12-21: seedy 3300–3303 (20 kroků, cfg 2,5, 1024², výřez BiRefNet). Všechny 4 varianty mají tvar hvězdice nebo viru: kulaté tělo a 5–7 výrazných výběžků, v 48 px působí spíš jako patogen. Nejklidnější je 3303 (6 krátkých oblých výběžků, rovnoměrně zelená), 3302 má rudohnědý střed. Návrh jiného subjectu je ve zprávě BioDefense, čeká na rozhodnutí. 2026-12-21 v2 (volba a od BioDefense): subject klidová destička, seedy 3300–3303. Zadání drží jen 3303: hladký vypouklý čočkovitý disk se zlatými granulemi, nahoře jen mělká stopa. 3300 a 3302 mají uprostřed rudohnědý ovál (působí jako krvinka nebo vajíčko), 3300 a 3301 mají po obvodu drobné ostny. Starý arch (hvězdice) je v gitu v 68a5e6c.",
       "selected": 3303
+    },
+    {
+      "id": "plicni-bunka",
+      "cz": "Plicní buňka (zdravá)",
+      "group": "host",
+      "lore": "biome.lung",
+      "style": "render",
+      "tone": "host_lung",
+      "use": [
+        "game:host-cell"
+      ],
+      "subject": "a single plump round lung epithelial cell like a soft smooth cushion, thin translucent membrane with one large rounded nucleus softly visible in the center, calm and healthy",
+      "seeds": [
+        3310,
+        3311,
+        3312,
+        3313
+      ],
+      "selected": 3312,
+      "notes": "3311 má uvnitř jádro připomínající plod, nevhodné. 3310 a 3313 také dobré."
+    },
+    {
+      "id": "plicni-bunka-nakazena",
+      "cz": "Plicní buňka (nakažená)",
+      "group": "host",
+      "lore": "mechanic.infection",
+      "style": "render",
+      "tone": "host_infected",
+      "use": [
+        "game:infected-cell"
+      ],
+      "subject": "a single round swollen infected epithelial cell, stretched translucent membrane, many small round spiky virus particles crowded inside and bulging under the surface, about to burst",
+      "seeds": [
+        3320,
+        3321,
+        3322,
+        3323
+      ],
+      "selected": 3321,
+      "notes": "Vybraná 3321: uvnitř stejné membrány jako zdravá buňka, prolnutí ve hře proto sedí. 3320, 3322 a 3323 vypadají z malé velikosti jako velký virus."
+    },
+    {
+      "id": "virus-chripka-boss",
+      "cz": "Obří chřipkový virus (boss)",
+      "group": "virus",
+      "lore": "enemy.boss.flu",
+      "style": "render",
+      "tone": "virus_boss",
+      "use": [
+        "game:boss"
+      ],
+      "subject": "a single huge menacing spherical influenza virus particle covered with sparse large thick mushroom-shaped and club-shaped surface proteins of two different kinds, with a dark textured envelope clearly visible between them",
+      "seeds": [
+        3330,
+        3331,
+        3332,
+        3333
+      ],
+      "selected": 3330,
+      "notes": "3331 a 3332 mají kovové hroty jako zbraně, 3333 splývá tvarem s malým virem."
+    },
+    {
+      "id": "virus-chripka-boss-faze2",
+      "cz": "Obří chřipkový virus, fáze 2",
+      "group": "virus",
+      "lore": "enemy.boss.flu",
+      "style": "render",
+      "tone": "virus_boss_rage",
+      "use": [
+        "game:boss-phase2"
+      ],
+      "subject": "a single huge menacing spherical influenza virus particle covered with sparse large thick mushroom-shaped and club-shaped surface proteins, its envelope cracked and glowing from inside, several small new round virus buds bulging out of its surface",
+      "seeds": [
+        3340,
+        3341,
+        3342,
+        3343
+      ],
+      "selected": 3342,
+      "notes": "Jediná bez kovových hrotů."
+    },
+    {
+      "id": "nadph",
+      "cz": "NADPH oxidáza (karta)",
+      "group": "molecule",
+      "lore": "upgrade.nadph",
+      "style": "render",
+      "tone": "oxidative",
+      "use": [
+        "card"
+      ],
+      "subject": "a single round immune cell with a translucent body, inside it one large round bubble holding a small golden round bacterium surrounded by many tiny bright electric sparks",
+      "seeds": [
+        3350,
+        3351,
+        3352,
+        3353
+      ],
+      "selected": 3352,
+      "notes": "3350 a 3351: výřez ztratí obal buňky."
     }
   ],
   "review_I0": {

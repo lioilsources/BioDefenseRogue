@@ -22,6 +22,8 @@ import 'package:immunorun/game/immuno_game.dart';
 import 'package:immunorun/game/systems/swarmer_pool.dart';
 import 'package:immunorun/game/systems/wave_composition.dart';
 import 'package:immunorun/game/systems/wave_controller.dart';
+import 'package:immunorun/game/world/arena.dart';
+import 'package:immunorun/game/world/background.dart';
 import 'package:immunorun/ui/unlocks.dart';
 
 void main() {
@@ -81,6 +83,13 @@ void main() {
     c.read(biomeUnlocksProvider.notifier).set({BiomeId.lung});
     expect(c.read(biomeUnlocksProvider), BiomeId.values.toSet());
     expect(game.activeBiome, BiomeId.lung);
+  });
+
+  test('zdravé buňky leží nad arénou a pod hráčem', () {
+    final cell = HostCell(center: Vector2.zero()).priority;
+    expect(BackgroundLayer().priority, lessThan(ArenaComponent().priority));
+    expect(cell, greaterThan(ArenaComponent().priority));
+    expect(cell, lessThan(Player(controller: PlayerController()).priority));
   });
 
   group('mechaniky', () {

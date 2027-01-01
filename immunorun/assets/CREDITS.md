@@ -77,6 +77,11 @@ Generováno podle art/icons/manifest.json (L40S, ComfyUI). Formát: soubor | mod
 - assets/images/icons/membrana.webp | Qwen-Image fp8, seed 3238; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
 - assets/images/icons/cytotoxin.webp | Qwen-Image fp8, seed 3249; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
 - assets/images/icons/leceni.webp | Qwen-Image fp8, seed 3303; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
+- assets/images/icons/plicni-bunka.webp | Qwen-Image fp8, seed 3312; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
+- assets/images/icons/plicni-bunka-nakazena.webp | Qwen-Image fp8, seed 3321; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
+- assets/images/icons/virus-chripka-boss.webp | Qwen-Image fp8, seed 3330; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
+- assets/images/icons/virus-chripka-boss-faze2.webp | Qwen-Image fp8, seed 3342; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
+- assets/images/icons/nadph.webp | Qwen-Image fp8, seed 3352; výřez BiRefNet | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/icons/manifest.json
 
 ## FX, pozadí a menu
 Generováno podle art/fx/manifest.json (L40S, ComfyUI). Formát: soubor | model, seed | licence | prompt
@@ -88,3 +93,4 @@ Generováno podle art/fx/manifest.json (L40S, ComfyUI). Formát: soubor | model,
 - assets/images/bg/bg-vyhra.webp | Qwen-Image fp8, seed 5051 | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/fx/manifest.json
 - assets/images/bg/bg-prohra.webp | Qwen-Image fp8, seed 5060 | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/fx/manifest.json
 - assets/images/bg/bg-arena.webp | Qwen-Image fp8, seed 5071 | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/fx/manifest.json
+- assets/images/bg/bg-arena-plice.webp | Qwen-Image fp8, seed 5085 | Apache-2.0 (Qwen/Qwen-Image, Qwen2.5-VL); výřez BiRefNet ZhengPeng7/BiRefNet MIT, revize e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4 | prompt v art/fx/manifest.json

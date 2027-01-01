@@ -269,7 +269,6 @@ abstract final class Balance {
   static const Color  epitheliumBorder = Color(0xFF2ECC71);
   static const Color  lungGround       = Color(0xFF12142B);
   static const Color  lungBorder       = Color(0xFF8E9BFF);
-  static const Color  lungTint         = Color(0xFF8088F0); // odstín textury arény
   // Podíl virů mezi malými nepřáteli: v první místnosti jen viry, pak se
   // k chřipce přidají bakterie.
   static const List<double> lungVirusShare = [1.0, 0.6];
@@ -277,11 +276,9 @@ abstract final class Balance {
   static const double hostCellRadius         = 30.0;  // px
   static const double hostCellSpawnMin       = 220.0; // px od hráče
   static const double hostCellSpawnMax       = 380.0; // px, na dostřel makrofága
-  static const Color  hostCellColor          = Color(0xFFA9B8FF);
-  static const Color  infectedCellColor      = Color(0xFFFF5A5A);
+  static const double hostCellSpriteHeight   = 68.0;  // px, tělo buňky ≈ hitbox
   static const double infectedCellBurstTime  = 5.0;   // s do prasknutí
   static const int    infectedCellBurstCount = 2;     // virů z jedné buňky
-  static const double infectedCellVirusHeight = 26.0; // px
   static const double virusSpriteHeight      = 34.0;  // px
   static const double biomeCardIconSize      = 32.0;  // pt, volba biomu v menu
 

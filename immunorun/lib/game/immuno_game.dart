@@ -231,7 +231,9 @@ class ImmunoGame extends FlameGame
     await audio.preload();
     await images.loadAll(GameIcons.all.map(GameIcons.path).toList());
     await FxImages.load(images);
-    _arena.applyTexture(FxImages.of(FxImages.arena)!);
+    for (final id in BiomeId.values) {
+      _arena.applyTexture(id, FxImages.of(FxImages.arenaOf(id))!);
+    }
 
     // Boot do hlavního menu — run startuje až startRun()
     overlays.add('mainMenu');

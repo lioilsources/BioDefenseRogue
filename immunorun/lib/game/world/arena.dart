@@ -13,11 +13,12 @@ class ArenaComponent extends PositionComponent {
       : super(
           size:     Vector2(Balance.arenaWidth, Balance.arenaHeight),
           position: Vector2.zero(),
+          priority: -10, // pod buňkami tkáně (HostCell má -1)
         );
 
   WavePhase phase = WavePhase.countdown;
 
-  /// Prostředí runu: barva podkladu, okraje a odstín textury.
+  /// Prostředí runu: barva podkladu, okraje a textura.
   BiomeDef get biome => _biome;
   BiomeDef _biome = epitheliumBiome;
 
@@ -25,23 +26,7 @@ class ArenaComponent extends PositionComponent {
     _biome = value;
     _bgPaint.color     = value.ground;
     _borderPaint.color = value.border;
-    _tintTexture();
   }
-
-  void _tintTexture() {
-    final tint = _biome.tint;
-    _texturePaint?.colorFilter =
-        tint == null ? null : ColorFilter.matrix(_recolor(tint));
-  }
-
-  /// Textura je zelená, jas nese hlavně zelený kanál: z něj se vybarví odstín,
-  /// tmavá místa i průhlednost zůstanou.
-  static List<double> _recolor(Color t) => [
-        0, t.r, 0, 0, 0,
-        0, t.g, 0, 0, 0,
-        0, t.b, 0, 0, 0,
-        0, 0,   0, 1, 0,
-      ];
 
   final _borderPaint = Paint()
     ..color = epitheliumBiome.border
@@ -57,12 +42,12 @@ class ArenaComponent extends PositionComponent {
 
   static const double _gridStep = 200.0;
 
-  /// EM textura (art/fx, bg-arena) jako dlaždice; bez ní zůstane mřížka.
-  Paint? _texturePaint;
+  /// EM textury (art/fx, bg-arena*) jako dlaždice; bez nich zůstane mřížka.
+  final Map<BiomeId, Paint> _texturePaints = {};
 
-  void applyTexture(ui.Image img) {
+  void applyTexture(BiomeId id, ui.Image img) {
     final s = Balance.arenaTileSize / img.width;
-    _texturePaint = Paint()
+    _texturePaints[id] = Paint()
       ..filterQuality = FilterQuality.medium
       ..color = Color.fromRGBO(255, 255, 255, Balance.arenaTextureAlpha)
       ..shader = ui.ImageShader(
@@ -71,7 +56,6 @@ class ArenaComponent extends PositionComponent {
         ui.TileMode.repeated,
         Float64List.fromList([s, 0, 0, 0, 0, s, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]),
       );
-    _tintTexture();
   }
 
   @override
@@ -82,7 +66,7 @@ class ArenaComponent extends PositionComponent {
 
     canvas.drawRect(rect, _bgPaint);
 
-    final texture = _texturePaint;
+    final texture = _texturePaints[_biome.id];
     if (texture != null) {
       canvas.drawRect(rect, texture);
     } else {

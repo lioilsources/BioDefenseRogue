@@ -65,7 +65,7 @@ String upgradeIconAsset(UpgradeId id) => 'assets/images/icons/${switch (id) {
       UpgradeId.chemotaxe    => 'dendriticka-bunka',
       UpgradeId.neutralizace => 'b-bunka',
       UpgradeId.hojeni       => 'leceni',
-      UpgradeId.nadph        => 'cervena-krvinka',
+      UpgradeId.nadph        => 'nadph',
     }}.webp';
 
 class _UpgradeCard extends StatelessWidget {
