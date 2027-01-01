@@ -6,11 +6,15 @@ import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../domain/biome.dart';
+import '../domain/hero.dart';
 import '../domain/room_type.dart';
 import '../domain/upgrade.dart';
 import '../game/game_observer.dart';
 import '../l10n/app_localizations.dart';
 import '../liveops/review_prompt.dart';
+import '../shop/packs.dart';
+import '../shop/shop_observer.dart';
 
 /// Verze appky, jak ji hlásí měření; test ji hlídá proti `pubspec.yaml`.
 const kAppVersion = '1.1.0';
@@ -23,6 +27,12 @@ const kTesterBuild = bool.fromEnvironment('TESTER');
 
 /// Kdo zabil (`MetaProgress.lastKilledByType`), jak ho hlásí `run_end.cause`.
 const kCauses = {'fever', 'swarmer', 'tank', 'boss'};
+
+/// Za koho a kde se hraje; stejné na začátku i na konci runu.
+final _heroAndBiome = {
+  'hero': EnumProp({for (final h in HeroId.values) h.name}),
+  'biome': EnumProp({for (final b in BiomeId.values) b.name}),
+};
 
 /// Jediný slovník měření Imuniou, zrcadlený v `docs/telemetry.md`.
 final immunoDictionary = TelemetryDictionary(
@@ -41,6 +51,7 @@ final immunoDictionary = TelemetryDictionary(
     'elite_room',
     'treasure_room',
   },
+  lockedTargets: {for (final p in Pack.values) p.name},
   sessionPause: {'runs': const IntProp(100000)},
   events: {
     'menu_ready': {'ms': const IntProp(600000)},
@@ -50,6 +61,7 @@ final immunoDictionary = TelemetryDictionary(
       start: {
         'from': EnumProp({for (final f in RunFrom.values) f.name}),
         'vaccinated': const BoolProp(),
+        ..._heroAndBiome,
       },
       end: {
         'level': const IntProp(100),
@@ -58,7 +70,14 @@ final immunoDictionary = TelemetryDictionary(
         'rooms': const IntProp(100),
         'upgrades': const IntProp(100),
         'cells': const IntProp(100000),
+        ..._heroAndBiome,
       },
+    ),
+    ...TelemetryDictionary.flow(
+      'purchase',
+      results: {for (final r in PurchaseEnd.values) r.name},
+      start: _purchaseItem,
+      end:   _purchaseItem,
     ),
     'room_choose': {
       'room': EnumProp({for (final r in RoomType.values) r.name}),
@@ -75,6 +94,10 @@ final immunoDictionary = TelemetryDictionary(
     ),
   },
 );
+
+final _purchaseItem = {
+  'pack': EnumProp({for (final i in ShopItem.values) i.name}),
+};
 
 /// [TelemetryStore] a [LiveOpsStore] nad SharedPreferences, které appka
 /// už používá. Klíče `telemetry_*` a `liveops_*` se nepotkají.
@@ -108,9 +131,10 @@ void setTelemetryLocale(Locale locale) {
       : telemetryLocaleId(Locale(locale.languageCode));
 }
 
-/// Převádí háčky hry na události. Měření neřídí hru: hra odsud nic nečte.
-class ImmunoTelemetry implements GameObserver {
+/// Převádí háčky hry a obchodu na události. Měření je neřídí: nic odsud nečtou.
+class ImmunoTelemetry implements GameObserver, ShopObserver {
   TelemetryFlow? _run;
+  TelemetryFlow? _purchase;
 
   /// Runy začaté v této relaci (`session_pause.runs`).
   int runs = 0;
@@ -122,9 +146,15 @@ class ImmunoTelemetry implements GameObserver {
   void runStarted(RunFrom from,
       {required bool vaccinated, required RunStats Function() live}) {
     runs++;
+    final now = live();
     _run = Telemetry.flow(
       'run',
-      {'from': from.name, 'vaccinated': vaccinated},
+      {
+        'from': from.name,
+        'vaccinated': vaccinated,
+        'hero': now.hero.name,
+        'biome': now.biome.name,
+      },
       // Run nechaný v pozadí skončí s těmito hodnotami, když se appka nevrátí.
       () => endProps(live()),
     );
@@ -155,6 +185,8 @@ class ImmunoTelemetry implements GameObserver {
         'rooms': s.roomsCleared.clamp(0, 100),
         'upgrades': s.upgrades.clamp(0, 100),
         'cells': s.cellsEarned.clamp(0, 100000),
+        'hero': s.hero.name,
+        'biome': s.biome.name,
       };
 
   @override
@@ -178,4 +210,20 @@ class ImmunoTelemetry implements GameObserver {
 
   @override
   void bookFontChanged() => Telemetry.feature('font_size');
+
+  @override
+  void lockedTapped(Pack pack) => Telemetry.lockedTap(pack.name);
+
+  @override
+  void purchaseStarted(ShopItem item) {
+    final props = {'pack': item.name};
+    _purchase = Telemetry.flow('purchase', props, () => props);
+  }
+
+  @override
+  void purchaseEnded(ShopItem item, PurchaseEnd end) {
+    final purchase = _purchase;
+    _purchase = null;
+    purchase?.end(end.name, {'pack': item.name});
+  }
 }

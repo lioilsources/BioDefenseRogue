@@ -6,16 +6,22 @@ import 'dart:io';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:immunorun/domain/biome.dart';
+import 'package:immunorun/domain/hero.dart';
 import 'package:immunorun/domain/room_type.dart';
 import 'package:immunorun/domain/upgrade.dart';
 import 'package:immunorun/game/game_observer.dart';
 import 'package:immunorun/game/immuno_game.dart';
 import 'package:immunorun/liveops/review_prompt.dart';
+import 'package:immunorun/shop/packs.dart';
+import 'package:immunorun/shop/shop_observer.dart';
 import 'package:immunorun/telemetry/telemetry.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:ol1n_telemetry/testing.dart';
 
 const _stats = RunStats(
+  hero:         HeroId.neutrophil,
+  biome:        BiomeId.lung,
   level:        3,
   room:         RoomType.elite,
   roomsCleared: 2,
@@ -142,6 +148,10 @@ void main() {
       expect(end.props, containsPair('level', 3));
       expect(end.props, containsPair('room', 'elite'));
       expect(end.props, containsPair('cells', 40));
+      for (final e in [start, end]) {
+        expect(e.props, containsPair('hero', 'neutrophil'));
+        expect(e.props, containsPair('biome', 'lung'));
+      }
       expect(last('run_start').props['from'], 'result');
       expect(hooks.runs, 2);
     });
@@ -157,11 +167,13 @@ void main() {
 
     test('an unknown cause reports other, no cause reports none', () {
       const fresh = RunStats(
+          hero: HeroId.macrophage, biome: BiomeId.epithelium,
           level: 1, room: RoomType.combat, roomsCleared: 0, upgrades: 0,
           cellsEarned: 0, killedBy: 'virus');
       expect(ImmunoTelemetry.endProps(fresh)['cause'], 'other');
       expect(
           ImmunoTelemetry.endProps(const RunStats(
+              hero: HeroId.macrophage, biome: BiomeId.epithelium,
               level: 1, room: RoomType.combat, roomsCleared: 0, upgrades: 0,
               cellsEarned: 0))['cause'],
           'none');
@@ -185,6 +197,40 @@ void main() {
       ];
       expect(features, ['elite_room', 'book_hint', 'quiz']);
     });
+  });
+
+  test('purchases say only what and how it ended', () async {
+    Telemetry.resetForTest();
+    addTearDown(Telemetry.resetForTest);
+    await Telemetry.init(
+      app:              kTelemetryApp,
+      appVersion:       kAppVersion,
+      dictionary:       immunoDictionary,
+      store:            MemoryTelemetryStore(),
+      lang:             () => 'cs',
+      pauseProps:       () => {'runs': 0},
+      sink:             FakeSink(),
+      startTimer:       false,
+      observeLifecycle: false,
+    );
+    final hooks = ImmunoTelemetry()..lockedTapped(Pack.plice);
+    for (final item in ShopItem.values) {
+      for (final end in PurchaseEnd.values) {
+        hooks
+          ..purchaseStarted(item)
+          ..purchaseEnded(item, end);
+      }
+    }
+    List<TelemetryEvent> all(String n) =>
+        [for (final e in Telemetry.debugQueue) if (e.name == n) e];
+    expect(all('locked_tap').single.props['target'], 'plice');
+    final starts = all('purchase_start'), ends = all('purchase_end');
+    expect(starts, hasLength(12));
+    expect({for (final e in ends) (e.props['pack'], e.props['result'])},
+        hasLength(12));
+    expect(immunoDictionary.events['purchase_start']!.keys, {'pack'});
+    expect(immunoDictionary.events['purchase_end']!.keys,
+        {'result', 'secs', 'pack'});
   });
 
   group('game reports to its observer', () {

@@ -14,6 +14,16 @@ Datum „Last updated“ změnit na den zveřejnění.
 > which you can turn off at any time, and on iPhone, iPad and Android (the Google Play version) it
 > uses a random ID to check whether you own Ol1n Pass. Both are described below.
 
+**Anonymous Gameplay Statistics → What is sent** – za „which upgrade card or door was picked,“ doplnit:
+
+> which hero and environment a run was played with, which locked hero or environment was tapped, which
+> pack or Ol1n Pass a purchase was started for and how it ended (completed, cancelled, waiting for
+> approval or failed) and how many seconds it took,
+
+a za větu „Nothing from inside the book is sent: …“:
+
+> About purchases, no price, payment detail, transaction number or receipt is sent.
+
 **No Identifiers** (oddíl o statistikách) zůstává beze změny. Statistiky ID Passu nenesou.
 
 **Nový oddíl před „Data We Do Not Collect“: Purchases and Ol1n Pass**
@@ -70,6 +80,19 @@ Financial info → **Purchase history**, Personal info → **User IDs**; účel 
 „Users can request deletion“ → **Yes** (business@olin.now). Věta „appka nemá nákupy“ a seznam
 „Nesbírá se“ se podle toho zkrátí. Před vyplněním porovnat s odpověďmi, které už mají
 sourozenci s Passem (Kirian, Mirror Booth), ať jsou stejné.
+
+**Statistiky o nákupech (schváleno 1. 1. 2027).** Začátek a výsledek nákupu a klepnutí na zamčený
+obsah jdou na vlastní server vývojáře, bez ceny a bez ID. Typy navíc pokrývají nejpřísnější výklad
+formulářů:
+
+- App Privacy: u **Purchase History** zaškrtnout vedle App Functionality i **Analytics**. Not linked
+  a No tracking platí dál. Hrdina, prostředí a klepnutí na zamčené patří pod dnešní Product Interaction.
+- Data safety: u **Purchase history** zaškrtnout vedle App functionality i **Analytics**. Celý typ
+  zůstává *Required*, protože ověření Passu vypnout nejde; vypnout jde jen statistika.
+- K řádku *Product Interaction* v `privacy-answers.md` doplnit: hrdina, prostředí, klepnutí na zamčený
+  obsah, začátek a výsledek nákupu.
+- `PrivacyInfo.xcprivacy` (iOS i macOS) před vydáním 1.2 srovnat s formulářem: doplnit Purchase History
+  (Analytics, App Functionality). Zatím tam není.
 
 ## fastlane/review-notes.md
 

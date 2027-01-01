@@ -16,6 +16,7 @@ import 'package:immunorun/l10n/lore_l10n.dart';
 import 'package:immunorun/shop/packs.dart';
 import 'package:immunorun/shop/pass.dart';
 import 'package:immunorun/shop/shop.dart';
+import 'package:immunorun/shop/shop_observer.dart';
 import 'package:immunorun/shop/store_backend.dart';
 import 'package:immunorun/ui/overlays/main_menu_overlay.dart';
 import 'package:immunorun/ui/overlays/pack_sheet.dart';
@@ -68,6 +69,24 @@ class FakeStore implements StoreBackend {
 
   @override
   Future<void> sync() async => calls.add('sync');
+}
+
+class _Recorder implements ShopObserver {
+  final calls = <String>[];
+  bool broken = false;
+
+  void _add(String call) {
+    calls.add(call);
+    if (broken) throw StateError('měření');
+  }
+
+  @override
+  void lockedTapped(Pack pack) => _add('locked:${pack.name}');
+  @override
+  void purchaseStarted(ShopItem item) => _add('start:${item.name}');
+  @override
+  void purchaseEnded(ShopItem item, PurchaseEnd end) =>
+      _add('end:${item.name}:${end.name}');
 }
 
 Future<(PassService, FakePassStore)> _pass() async {
@@ -262,6 +281,78 @@ void main() {
     expect(c.read(shopProvider).hasPass, isFalse);
   });
 
+  test('měření: každý nákup má jeden konec, obnovení a cizí zprávy nic', () async {
+    final (pass, passStore) = await _pass();
+    final store = FakeStore();
+    final c = _container(store: store, pass: pass);
+    final rec  = _Recorder();
+    final shop = c.read(shopProvider.notifier)..observer = rec;
+    await shop.start();
+
+    Future<void> buy(StoreStatus s, [Pack? answer]) async {
+      await shop.buy(Pack.plice);
+      store.send(s, answer);
+      await pumpEventQueue();
+      shop.clearMessage();
+    }
+
+    await buy(StoreStatus.canceled);
+    await buy(StoreStatus.failed);
+    await buy(StoreStatus.pending, Pack.plice);
+    store.broken = true;
+    await shop.buy(Pack.plice);
+    store.broken = false;
+    shop.clearMessage();
+    expect(rec.calls, [
+      'start:plice', 'end:plice:cancel',
+      'start:plice', 'end:plice:error',
+      'start:plice', 'end:plice:pending',
+      'start:plice', 'end:plice:error',
+    ]);
+
+    rec.calls.clear();
+    store.restorable = {Pack.neutrofil};
+    await shop.restore();
+    await pumpEventQueue();
+    expect(rec.calls, isEmpty);
+
+    await shop.buy(Pack.plice);
+    store.send(StoreStatus.owned, Pack.neutrofil); // opožděná zpráva
+    await pumpEventQueue();
+    expect(rec.calls, ['start:plice']);
+    store
+      ..send(StoreStatus.owned, Pack.plice)
+      ..send(StoreStatus.owned, Pack.plice);
+    await pumpEventQueue();
+    expect(rec.calls, ['start:plice', 'end:plice:ok']);
+
+    rec.calls.clear();
+    passStore.nextPurchase = const PassPurchaseResult.cancelled();
+    await shop.buyPass();
+    passStore.nextPurchase = const PassPurchaseResult.error('x');
+    await shop.buyPass();
+    passStore.nextPurchase = const PassPurchaseResult.success();
+    await shop.buyPass();
+    expect(rec.calls, [
+      'start:pass', 'end:pass:cancel',
+      'start:pass', 'end:pass:error',
+      'start:pass', 'end:pass:ok',
+    ]);
+  });
+
+  test('rozbité měření nákup nezastaví', () async {
+    final store = FakeStore();
+    final c = _container(store: store);
+    final shop = c.read(shopProvider.notifier)
+      ..observer = (_Recorder()..broken = true);
+    await shop.start();
+    await shop.buy(Pack.neutrofil);
+    store.send(StoreStatus.owned, Pack.neutrofil);
+    await pumpEventQueue();
+    expect(c.read(heroUnlocksProvider), contains(HeroId.neutrophil));
+    expect(store.calls.last, 'complete:neutrofil');
+  });
+
   test('Android: „restored“ u neproběhlé platby je pořád čekající', () {
     PurchaseDetails details(PurchaseStateWrapper state) =>
         GooglePlayPurchaseDetails.fromPurchase(PurchaseWrapper(
@@ -335,14 +426,17 @@ void main() {
           '${size.width.toInt()}×${size.height.toInt()})', (tester) async {
         final (pass, _) = (await tester.runAsync(_pass))!;
         final store = FakeStore();
-        final (_, game) = await pumpMenu(tester,
+        final (c, game) = await pumpMenu(tester,
             size: size, lang: lang, store: store, pass: pass);
         expect(find.byType(LockBadge), findsNWidgets(2));
         expect(tester.takeException(), isNull);
 
+        final rec = _Recorder();
+        c.read(shopProvider.notifier).observer = rec;
         final name = lore.byRef(HeroId.neutrophil).name;
         await tester.tap(find.text(name));
         await tester.pumpAndSettle();
+        expect(rec.calls, ['locked:neutrofil']);
         expect(tester.takeException(), isNull);
         expect(game.meta.hero, HeroId.macrophage, reason: 'zamčené nejde vybrat');
 

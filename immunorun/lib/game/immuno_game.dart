@@ -264,6 +264,8 @@ class ImmunoGame extends FlameGame
   }
 
   RunStats _runStats({int cellsEarned = 0, String? killedBy}) => RunStats(
+        hero:         _player.hero.id,
+        biome:        _waves.biome.id,
         level:        _roomNumber + 1,
         room:         _currentNode?.type ?? RoomType.combat,
         roomsCleared: _roomsCleared,
