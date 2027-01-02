@@ -117,5 +117,19 @@
   "shopNothing": "Žádný nákup k obnovení.",
   "@shopNothing": {"description": "Obnovení nákupů nic nenašlo."},
   "shopLocked": "Zamčeno",
-  "@shopLocked": {"description": "Popis ikony zámku pro čtečku obrazovky: postava nebo biom není koupený."}
+  "@shopLocked": {"description": "Popis ikony zámku pro čtečku obrazovky: postava nebo biom není koupený."},
+  "menuControls": "OVLÁDÁNÍ",
+  "@menuControls": {"description": "Tlačítko v menu a v pauze i nadpis: přehled pohybů prstem. Verzálky, krátce."},
+  "tutorialCharge": "Švihni dvakrát stejným směrem: prorazíš nepřáteli",
+  "@tutorialCharge": {"description": "Návod: dva rychlé švihy stejným směrem = průraz, který zraní nepřátele. Krátce."},
+  "tutorialReturn": "Švihni tam a zpět: odhodíš nepřátele",
+  "@tutorialReturn": {"description": "Návod: švih prstem tam a zpět = vlna, která odhodí nepřátele kolem. Krátce."},
+  "tutorialBurst": "Nakresli kruh: výbuch kolem tebe za kousek zdraví",
+  "@tutorialBurst": {"description": "Návod pro neutrofila: kruh prstem = výbuch kolem postavy, stojí trochu zdraví."},
+  "tutorialNet": "Švihni tam a zpět: síť chytí nepřátele",
+  "@tutorialNet": {"description": "Návod pro neutrofila: švih tam a zpět = síť, která nepřátele zachytí."},
+  "controlsAuto": "Útočíš automaticky, stačí být nepříteli blízko.",
+  "@controlsAuto": {"description": "Přehled ovládání: základní útok jde sám."},
+  "controlsSupplies": "Tečky dole jsou zásoba švihů. Modrý pruh je energie na zvláštní útoky.",
+  "@controlsSupplies": {"description": "Přehled ovládání: tečky dole na obrazovce = zásoba švihů, modrý pruh nahoře = energie na zvláštní útoky."}
 }

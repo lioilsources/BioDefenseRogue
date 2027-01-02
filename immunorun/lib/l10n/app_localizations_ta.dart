@@ -169,4 +169,31 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get shopLocked => 'பூட்டப்பட்டது';
+
+  @override
+  String get menuControls => 'கட்டுப்பாடுகள்';
+
+  @override
+  String get tutorialCharge =>
+      'எதிரிகளைத் துளைக்க ஒரே திசையில் இருமுறை வேகமாக ஸ்வைப் செய்யவும்';
+
+  @override
+  String get tutorialReturn =>
+      'எதிரிகளைத் தள்ள முன்னும் பின்னும் ஸ்வைப் செய்யவும்';
+
+  @override
+  String get tutorialBurst =>
+      'சிறிது ஆரோக்கியத்திற்குச் சுற்றிலும் வெடிக்க வட்டம் வரையவும்';
+
+  @override
+  String get tutorialNet =>
+      'எதிரிகளை வலையில் பிடிக்க முன்னும் பின்னும் ஸ்வைப் செய்யவும்';
+
+  @override
+  String get controlsAuto =>
+      'எதிரி அருகில் இருந்தால் தாக்குதல் தானாக நடக்கும்.';
+
+  @override
+  String get controlsSupplies =>
+      'கீழே உள்ள புள்ளிகள் உங்கள் தப்பித்தல்கள். நீலப் பட்டை சிறப்புத் தாக்குதல்களுக்கான ஆற்றல்.';
 }

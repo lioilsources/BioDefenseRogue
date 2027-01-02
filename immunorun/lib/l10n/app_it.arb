@@ -43,5 +43,12 @@
   "shopPending": "Il pagamento è in attesa di approvazione. Il contenuto si sbloccherà al termine.",
   "shopFailed": "L'acquisto non è riuscito. Riprova.",
   "shopNothing": "Nessun acquisto da ripristinare.",
-  "shopLocked": "Bloccato"
+  "shopLocked": "Bloccato",
+  "menuControls": "COMANDI",
+  "tutorialCharge": "Scorri veloce due volte nella stessa direzione per sfondare i nemici",
+  "tutorialReturn": "Scorri avanti e indietro per respingere i nemici",
+  "tutorialBurst": "Disegna un cerchio per esplodere intorno a te in cambio di un po’ di salute",
+  "tutorialNet": "Scorri avanti e indietro per intrappolare i nemici in una rete",
+  "controlsAuto": "Attacchi in automatico quando un nemico è vicino.",
+  "controlsSupplies": "I punti in basso sono le tue schivate. La barra blu è energia per gli attacchi speciali."
 }

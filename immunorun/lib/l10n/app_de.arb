@@ -43,5 +43,12 @@
   "shopPending": "Die Zahlung wartet auf Bestätigung. Danach wird der Inhalt freigeschaltet.",
   "shopFailed": "Der Kauf hat nicht geklappt. Versuch es noch einmal.",
   "shopNothing": "Keine Käufe zum Wiederherstellen.",
-  "shopLocked": "Gesperrt"
+  "shopLocked": "Gesperrt",
+  "menuControls": "STEUERUNG",
+  "tutorialCharge": "Zweimal schnell in dieselbe Richtung wischen: durch Gegner brechen",
+  "tutorialReturn": "Hin und zurück wischen: Gegner wegstoßen",
+  "tutorialBurst": "Kreis zeichnen: Explosion um dich herum für etwas Gesundheit",
+  "tutorialNet": "Hin und zurück wischen: Gegner im Netz fangen",
+  "controlsAuto": "Du greifst automatisch an, wenn ein Gegner nah ist.",
+  "controlsSupplies": "Die Punkte unten sind deine Ausweichsprünge. Der blaue Balken ist Energie für Spezialangriffe."
 }

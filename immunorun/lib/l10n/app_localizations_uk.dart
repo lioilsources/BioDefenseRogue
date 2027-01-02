@@ -171,4 +171,27 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get shopLocked => 'Заблоковано';
+
+  @override
+  String get menuControls => 'КЕРУВАННЯ';
+
+  @override
+  String get tutorialCharge => 'Двічі змахни в один бік, щоб пробити ворогів';
+
+  @override
+  String get tutorialReturn => 'Змахни туди й назад, щоб відштовхнути ворогів';
+
+  @override
+  String get tutorialBurst =>
+      'Намалюй коло: вибух навколо тебе ціною дрібки здоров’я';
+
+  @override
+  String get tutorialNet => 'Змахни туди й назад, щоб упіймати ворогів у сітку';
+
+  @override
+  String get controlsAuto => 'Ти атакуєш автоматично, коли ворог поруч.';
+
+  @override
+  String get controlsSupplies =>
+      'Крапки внизу — запас ривків. Синя смуга — енергія для особливих атак.';
 }

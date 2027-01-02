@@ -43,5 +43,12 @@
   "shopPending": "Betalningen väntar på godkännande. Innehållet låses upp när den gått igenom.",
   "shopFailed": "Köpet gick inte igenom. Försök igen.",
   "shopNothing": "Inga köp att återställa.",
-  "shopLocked": "Låst"
+  "shopLocked": "Låst",
+  "menuControls": "KONTROLLER",
+  "tutorialCharge": "Svep snabbt två gånger åt samma håll för att slå igenom fiender",
+  "tutorialReturn": "Svep fram och tillbaka för att knuffa bort fiender",
+  "tutorialBurst": "Rita en cirkel för att explodera runt dig mot lite hälsa",
+  "tutorialNet": "Svep fram och tillbaka för att fånga fiender i ett nät",
+  "controlsAuto": "Du anfaller automatiskt när en fiende är nära.",
+  "controlsSupplies": "Prickarna längst ner är dina undanmanövrer. Den blå mätaren är energi till specialattacker."
 }

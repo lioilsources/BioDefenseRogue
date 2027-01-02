@@ -169,4 +169,31 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get shopLocked => 'Bloccato';
+
+  @override
+  String get menuControls => 'COMANDI';
+
+  @override
+  String get tutorialCharge =>
+      'Scorri veloce due volte nella stessa direzione per sfondare i nemici';
+
+  @override
+  String get tutorialReturn =>
+      'Scorri avanti e indietro per respingere i nemici';
+
+  @override
+  String get tutorialBurst =>
+      'Disegna un cerchio per esplodere intorno a te in cambio di un po’ di salute';
+
+  @override
+  String get tutorialNet =>
+      'Scorri avanti e indietro per intrappolare i nemici in una rete';
+
+  @override
+  String get controlsAuto =>
+      'Attacchi in automatico quando un nemico è vicino.';
+
+  @override
+  String get controlsSupplies =>
+      'I punti in basso sono le tue schivate. La barra blu è energia per gli attacchi speciali.';
 }

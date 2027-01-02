@@ -170,6 +170,33 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get shopLocked => 'Bloqueado';
+
+  @override
+  String get menuControls => 'CONTROLOS';
+
+  @override
+  String get tutorialCharge =>
+      'Desliza depressa duas vezes na mesma direção para atravessar inimigos';
+
+  @override
+  String get tutorialReturn =>
+      'Desliza para lá e para cá para afastar inimigos';
+
+  @override
+  String get tutorialBurst =>
+      'Desenha um círculo para explodir em redor em troca de alguma vida';
+
+  @override
+  String get tutorialNet =>
+      'Desliza para lá e para cá para prender inimigos numa rede';
+
+  @override
+  String get controlsAuto =>
+      'Atacas automaticamente quando há um inimigo perto.';
+
+  @override
+  String get controlsSupplies =>
+      'Os pontos em baixo são as tuas esquivas. A barra azul é energia para ataques especiais.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -337,4 +364,31 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get shopLocked => 'Bloqueado';
+
+  @override
+  String get menuControls => 'CONTROLES';
+
+  @override
+  String get tutorialCharge =>
+      'Deslize rápido duas vezes na mesma direção para atravessar inimigos';
+
+  @override
+  String get tutorialReturn =>
+      'Deslize para lá e para cá para afastar inimigos';
+
+  @override
+  String get tutorialBurst =>
+      'Desenhe um círculo para explodir ao redor em troca de um pouco de vida';
+
+  @override
+  String get tutorialNet =>
+      'Deslize para lá e para cá para prender inimigos numa rede';
+
+  @override
+  String get controlsAuto =>
+      'Você ataca automaticamente quando há um inimigo perto.';
+
+  @override
+  String get controlsSupplies =>
+      'Os pontos embaixo são suas esquivas. A barra azul é energia para ataques especiais.';
 }

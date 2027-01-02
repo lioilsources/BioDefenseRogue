@@ -43,5 +43,12 @@
   "shopPending": "Pembayaran menunggu persetujuan. Konten akan terbuka setelah selesai.",
   "shopFailed": "Pembelian gagal. Coba lagi.",
   "shopNothing": "Tidak ada pembelian untuk dipulihkan.",
-  "shopLocked": "Terkunci"
+  "shopLocked": "Terkunci",
+  "menuControls": "KONTROL",
+  "tutorialCharge": "Jentik dua kali ke arah yang sama untuk menembus musuh",
+  "tutorialReturn": "Jentik bolak-balik untuk mendorong musuh menjauh",
+  "tutorialBurst": "Gambar lingkaran untuk meledak di sekitarmu dengan sedikit nyawa",
+  "tutorialNet": "Jentik bolak-balik untuk menjerat musuh dalam jaring",
+  "controlsAuto": "Kamu menyerang otomatis saat musuh dekat.",
+  "controlsSupplies": "Titik di bawah adalah jatah menghindarmu. Bilah biru adalah energi untuk serangan khusus."
 }

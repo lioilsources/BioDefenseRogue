@@ -43,5 +43,12 @@
   "shopPending": "결제 승인을 기다리는 중입니다. 완료되면 콘텐츠가 열립니다.",
   "shopFailed": "구매하지 못했습니다. 다시 시도해 주세요.",
   "shopNothing": "복원할 구매가 없습니다.",
-  "shopLocked": "잠김"
+  "shopLocked": "잠김",
+  "menuControls": "조작법",
+  "tutorialCharge": "같은 방향으로 두 번 튕겨 적을 뚫고 지나가기",
+  "tutorialReturn": "갔다가 되돌아오게 튕겨 적 밀어내기",
+  "tutorialBurst": "원을 그리면 체력을 조금 써서 주변 폭발",
+  "tutorialNet": "갔다가 되돌아오게 튕겨 적을 그물로 잡기",
+  "controlsAuto": "적이 가까이 있으면 자동으로 공격합니다.",
+  "controlsSupplies": "아래 점은 회피 횟수입니다. 파란 막대는 특수 공격 에너지입니다."
 }

@@ -103,9 +103,7 @@ class MetaProgress {
         seenLore:         {...?(map['seenLore'] as List?)?.cast<String>()},
         lastChapter:      map['lastChapter'] as String?,
         quizDone:         {...?(map['quizDone'] as List?)?.cast<String>()},
-        // Kdo hrál před návodem, gesta už zná.
-        tutorialDone:     (map['tutorialDone'] as bool?) ??
-            ((map['totalRuns'] as int?) ?? 0) > 0,
+        tutorialDone:     (map['tutorialDone'] as bool?) ?? false,
         hero:             heroIdFromName(map['hero'] as String?),
         biome:            biomeIdFromName(map['biome'] as String?),
       );

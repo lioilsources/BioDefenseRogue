@@ -169,4 +169,31 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get shopLocked => 'Bloquejat';
+
+  @override
+  String get menuControls => 'CONTROLS';
+
+  @override
+  String get tutorialCharge =>
+      'Llisca ràpid dos cops en la mateixa direcció per travessar els enemics';
+
+  @override
+  String get tutorialReturn =>
+      'Llisca endavant i enrere per apartar els enemics';
+
+  @override
+  String get tutorialBurst =>
+      'Dibuixa un cercle per esclatar al teu voltant a canvi d’una mica de salut';
+
+  @override
+  String get tutorialNet =>
+      'Llisca endavant i enrere per atrapar els enemics en una xarxa';
+
+  @override
+  String get controlsAuto =>
+      'Ataques automàticament quan hi ha un enemic a prop.';
+
+  @override
+  String get controlsSupplies =>
+      'Els punts de baix són les teves esquivades. La barra blava és energia per als atacs especials.';
 }

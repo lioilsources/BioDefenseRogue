@@ -173,4 +173,27 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get shopLocked => 'مقفل';
+
+  @override
+  String get menuControls => 'التحكم';
+
+  @override
+  String get tutorialCharge =>
+      'مرّر بسرعة مرتين في الاتجاه نفسه لاختراق الأعداء';
+
+  @override
+  String get tutorialReturn => 'مرّر ذهابًا وإيابًا لدفع الأعداء بعيدًا';
+
+  @override
+  String get tutorialBurst => 'ارسم دائرة لتفجير ما حولك مقابل قليل من الصحة';
+
+  @override
+  String get tutorialNet => 'مرّر ذهابًا وإيابًا لاصطياد الأعداء في شبكة';
+
+  @override
+  String get controlsAuto => 'تهاجم تلقائيًا عندما يقترب عدو.';
+
+  @override
+  String get controlsSupplies =>
+      'النقاط في الأسفل هي اندفاعاتك. الشريط الأزرق طاقة للهجمات الخاصة.';
 }

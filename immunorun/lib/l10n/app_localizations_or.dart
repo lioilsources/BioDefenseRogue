@@ -168,4 +168,28 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get shopLocked => 'ଲକ୍ ହୋଇଛି';
+
+  @override
+  String get menuControls => 'ନିୟନ୍ତ୍ରଣ';
+
+  @override
+  String get tutorialCharge =>
+      'ଶତ୍ରୁଙ୍କୁ ଭେଦ କରିବାକୁ ସମାନ ଦିଗରେ ଦୁଇଥର ଶୀଘ୍ର ସ୍ୱାଇପ୍ କରନ୍ତୁ';
+
+  @override
+  String get tutorialReturn => 'ଶତ୍ରୁଙ୍କୁ ଦୂରକୁ ଠେଲିବାକୁ ଆଗ-ପଛ ସ୍ୱାଇପ୍ କରନ୍ତୁ';
+
+  @override
+  String get tutorialBurst =>
+      'ଅଳ୍ପ ସ୍ୱାସ୍ଥ୍ୟ ବଦଳରେ ଚାରିପାଖେ ବିସ୍ଫୋରଣ ପାଇଁ ବୃତ୍ତ ଆଙ୍କନ୍ତୁ';
+
+  @override
+  String get tutorialNet => 'ଶତ୍ରୁଙ୍କୁ ଜାଲରେ ଧରିବାକୁ ଆଗ-ପଛ ସ୍ୱାଇପ୍ କରନ୍ତୁ';
+
+  @override
+  String get controlsAuto => 'ଶତ୍ରୁ ପାଖରେ ଥିଲେ ଆକ୍ରମଣ ଆପେ ଆପେ ହୁଏ।';
+
+  @override
+  String get controlsSupplies =>
+      'ତଳର ବିନ୍ଦୁଗୁଡ଼ିକ ଆପଣଙ୍କ ଝଟକା। ନୀଳ ପଟି ବିଶେଷ ଆକ୍ରମଣର ଶକ୍ତି।';
 }

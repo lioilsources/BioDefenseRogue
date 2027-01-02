@@ -169,4 +169,27 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get shopLocked => 'נעול';
+
+  @override
+  String get menuControls => 'שליטה';
+
+  @override
+  String get tutorialCharge =>
+      'החליקו מהר פעמיים באותו כיוון כדי לפרוץ דרך אויבים';
+
+  @override
+  String get tutorialReturn => 'החליקו הלוך ושוב כדי להדוף אויבים';
+
+  @override
+  String get tutorialBurst => 'ציירו עיגול לפיצוץ סביבכם תמורת מעט בריאות';
+
+  @override
+  String get tutorialNet => 'החליקו הלוך ושוב כדי ללכוד אויבים ברשת';
+
+  @override
+  String get controlsAuto => 'התקיפה אוטומטית כשאויב קרוב.';
+
+  @override
+  String get controlsSupplies =>
+      'הנקודות למטה הן ההתחמקויות שלכם. הפס הכחול הוא אנרגיה להתקפות מיוחדות.';
 }

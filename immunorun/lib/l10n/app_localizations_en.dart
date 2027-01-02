@@ -169,4 +169,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shopLocked => 'Locked';
+
+  @override
+  String get menuControls => 'CONTROLS';
+
+  @override
+  String get tutorialCharge =>
+      'Flick twice the same way to smash through enemies';
+
+  @override
+  String get tutorialReturn => 'Flick there and back to push enemies away';
+
+  @override
+  String get tutorialBurst =>
+      'Draw a circle to burst all around for a bit of health';
+
+  @override
+  String get tutorialNet => 'Flick there and back to trap enemies in a net';
+
+  @override
+  String get controlsAuto => 'You attack automatically when an enemy is close.';
+
+  @override
+  String get controlsSupplies =>
+      'The dots below are your dashes. The blue bar is energy for special attacks.';
 }

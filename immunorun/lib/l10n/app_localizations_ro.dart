@@ -170,4 +170,29 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get shopLocked => 'Blocat';
+
+  @override
+  String get menuControls => 'COMENZI';
+
+  @override
+  String get tutorialCharge =>
+      'Glisează rapid de două ori în aceeași direcție ca să străpungi inamicii';
+
+  @override
+  String get tutorialReturn => 'Glisează dus-întors ca să împingi inamicii';
+
+  @override
+  String get tutorialBurst =>
+      'Desenează un cerc ca să explodezi în jur pentru puțină viață';
+
+  @override
+  String get tutorialNet =>
+      'Glisează dus-întors ca să prinzi inamicii într-o plasă';
+
+  @override
+  String get controlsAuto => 'Ataci automat când un inamic e aproape.';
+
+  @override
+  String get controlsSupplies =>
+      'Punctele de jos sunt eschivele tale. Bara albastră e energie pentru atacuri speciale.';
 }

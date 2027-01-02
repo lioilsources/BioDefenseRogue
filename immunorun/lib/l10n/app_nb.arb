@@ -43,5 +43,12 @@
   "shopPending": "Betalingen venter på godkjenning. Innholdet låses opp når den er fullført.",
   "shopFailed": "Kjøpet gikk ikke gjennom. Prøv igjen.",
   "shopNothing": "Ingen kjøp å gjenopprette.",
-  "shopLocked": "Låst"
+  "shopLocked": "Låst",
+  "menuControls": "STYRING",
+  "tutorialCharge": "Sveip raskt to ganger samme vei for å bryte gjennom fiender",
+  "tutorialReturn": "Sveip frem og tilbake for å dytte fiender unna",
+  "tutorialBurst": "Tegn en sirkel for å eksplodere rundt deg mot litt helse",
+  "tutorialNet": "Sveip frem og tilbake for å fange fiender i et nett",
+  "controlsAuto": "Du angriper automatisk når en fiende er nær.",
+  "controlsSupplies": "Prikkene nederst er unnvikelsene dine. Den blå linjen er energi til spesialangrep."
 }

@@ -170,4 +170,29 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get shopLocked => 'Gesperrt';
+
+  @override
+  String get menuControls => 'STEUERUNG';
+
+  @override
+  String get tutorialCharge =>
+      'Zweimal schnell in dieselbe Richtung wischen: durch Gegner brechen';
+
+  @override
+  String get tutorialReturn => 'Hin und zurück wischen: Gegner wegstoßen';
+
+  @override
+  String get tutorialBurst =>
+      'Kreis zeichnen: Explosion um dich herum für etwas Gesundheit';
+
+  @override
+  String get tutorialNet => 'Hin und zurück wischen: Gegner im Netz fangen';
+
+  @override
+  String get controlsAuto =>
+      'Du greifst automatisch an, wenn ein Gegner nah ist.';
+
+  @override
+  String get controlsSupplies =>
+      'Die Punkte unten sind deine Ausweichsprünge. Der blaue Balken ist Energie für Spezialangriffe.';
 }

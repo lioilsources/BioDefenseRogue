@@ -43,5 +43,12 @@
   "shopPending": "付款正在等待批准，完成后内容会自动解锁。",
   "shopFailed": "购买未成功，请重试。",
   "shopNothing": "没有可恢复的购买。",
-  "shopLocked": "已锁定"
+  "shopLocked": "已锁定",
+  "menuControls": "操作说明",
+  "tutorialCharge": "朝同一方向快速轻扫两次，冲破敌人",
+  "tutorialReturn": "来回轻扫，推开敌人",
+  "tutorialBurst": "画圈：消耗少量生命，引爆四周",
+  "tutorialNet": "来回轻扫，用网困住敌人",
+  "controlsAuto": "敌人靠近时会自动攻击。",
+  "controlsSupplies": "下方圆点是可闪避次数。蓝色条是特殊攻击的能量。"
 }

@@ -171,4 +171,28 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get shopLocked => 'Zablokowane';
+
+  @override
+  String get menuControls => 'STEROWANIE';
+
+  @override
+  String get tutorialCharge =>
+      'Machnij dwa razy w tę samą stronę, by przebić się przez wrogów';
+
+  @override
+  String get tutorialReturn => 'Machnij tam i z powrotem, by odepchnąć wrogów';
+
+  @override
+  String get tutorialBurst =>
+      'Narysuj okrąg: wybuch wokół ciebie za odrobinę zdrowia';
+
+  @override
+  String get tutorialNet => 'Machnij tam i z powrotem, by złapać wrogów w sieć';
+
+  @override
+  String get controlsAuto => 'Atakujesz automatycznie, gdy wróg jest blisko.';
+
+  @override
+  String get controlsSupplies =>
+      'Kropki na dole to twoje uniki. Niebieski pasek to energia na ataki specjalne.';
 }

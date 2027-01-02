@@ -170,4 +170,29 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get shopLocked => 'Zaključano';
+
+  @override
+  String get menuControls => 'UPRAVLJANJE';
+
+  @override
+  String get tutorialCharge =>
+      'Zamahni dvaput u istom smjeru za proboj kroz neprijatelje';
+
+  @override
+  String get tutorialReturn => 'Zamahni tamo i natrag da odgurneš neprijatelje';
+
+  @override
+  String get tutorialBurst =>
+      'Nacrtaj krug za eksploziju oko sebe uz malo zdravlja';
+
+  @override
+  String get tutorialNet =>
+      'Zamahni tamo i natrag da uhvatiš neprijatelje u mrežu';
+
+  @override
+  String get controlsAuto => 'Napadaš automatski kad je neprijatelj blizu.';
+
+  @override
+  String get controlsSupplies =>
+      'Točkice dolje su tvoji zamasi. Plava traka je energija za posebne napade.';
 }

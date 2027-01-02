@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../config/balance.dart';
+import '../../domain/hero.dart';
 import '../../domain/lore.dart';
 import '../../game/systems/fever_controller.dart';
 import '../../game/systems/tutorial_controller.dart';
@@ -68,7 +69,15 @@ final tutorialProvider =
     NotifierProvider<TutorialNotifier, TutorialStep?>(TutorialNotifier.new);
 
 class HudOverlay extends ConsumerWidget {
-  const HudOverlay({super.key, this.onPause, this.onFeverInfo});
+  const HudOverlay({
+    super.key,
+    this.hero = HeroId.macrophage,
+    this.onPause,
+    this.onFeverInfo,
+  });
+
+  /// Postava runu: kruh a švih tam a zpět návod popisuje podle ní.
+  final HeroId hero;
 
   /// Callback pauzy (tlačítko ⏸ vpravo nahoře, vlevo od teploměru).
   final VoidCallback? onPause;
@@ -132,7 +141,7 @@ class HudOverlay extends ConsumerWidget {
                   left:   24,
                   right:  24,
                   bottom: 72, // nad tečkami dashů
-                  child: Center(child: TutorialHint(step: hint)),
+                  child: Center(child: TutorialHint(step: hint, hero: heroDef(hero))),
                 ),
             ],
           ),

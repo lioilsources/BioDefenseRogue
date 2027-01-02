@@ -21,6 +21,7 @@ import 'ui/book/book_toast.dart';
 import 'ui/hud/hud_overlay.dart';
 import 'ui/input/gesture_pad.dart';
 import 'ui/meta_providers.dart';
+import 'ui/overlays/controls_overlay.dart';
 import 'ui/overlays/main_menu_overlay.dart';
 import 'ui/overlays/pause_overlay.dart';
 import 'ui/overlays/room_choice_overlay.dart';
@@ -205,12 +206,14 @@ class _GameScreenState extends State<_GameScreen> {
             'mainMenu':   (context, game) => MainMenuOverlay(game: game),
             'pause':      (context, game) => PauseOverlay(game: game),
             'hud':        (context, game) => HudOverlay(
+                  hero:        game.activeHero,
                   onPause:     game.pauseGame,
                   onFeverInfo: (zone) => game.openBookAt(lore.byRef(zone)),
                 ),
             'gesture':    (_, game) => GesturePadOverlay(
                   controller: game.playerController,
                 ),
+            'controls':   (context, game) => ControlsOverlay(game: game),
             'gameOver':   (context, game) => GameOverOverlay(game: game),
             'runWon':     (context, game) => RunWonOverlay(game: game),
             'roomChoice': (context, game) => RoomChoiceOverlay(game: game),

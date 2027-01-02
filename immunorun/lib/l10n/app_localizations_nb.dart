@@ -169,4 +169,29 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get shopLocked => 'Låst';
+
+  @override
+  String get menuControls => 'STYRING';
+
+  @override
+  String get tutorialCharge =>
+      'Sveip raskt to ganger samme vei for å bryte gjennom fiender';
+
+  @override
+  String get tutorialReturn => 'Sveip frem og tilbake for å dytte fiender unna';
+
+  @override
+  String get tutorialBurst =>
+      'Tegn en sirkel for å eksplodere rundt deg mot litt helse';
+
+  @override
+  String get tutorialNet =>
+      'Sveip frem og tilbake for å fange fiender i et nett';
+
+  @override
+  String get controlsAuto => 'Du angriper automatisk når en fiende er nær.';
+
+  @override
+  String get controlsSupplies =>
+      'Prikkene nederst er unnvikelsene dine. Den blå linjen er energi til spesialangrep.';
 }

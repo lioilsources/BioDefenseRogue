@@ -43,5 +43,12 @@
   "shopPending": "Le paiement attend d'être approuvé. Le contenu se débloquera ensuite.",
   "shopFailed": "L'achat n'a pas abouti. Réessaie.",
   "shopNothing": "Aucun achat à restaurer.",
-  "shopLocked": "Verrouillé"
+  "shopLocked": "Verrouillé",
+  "menuControls": "COMMANDES",
+  "tutorialCharge": "Balaie vite deux fois dans le même sens pour transpercer les ennemis",
+  "tutorialReturn": "Balaie en aller-retour pour repousser les ennemis",
+  "tutorialBurst": "Trace un cercle pour exploser autour de toi contre un peu de santé",
+  "tutorialNet": "Balaie en aller-retour pour piéger les ennemis dans un filet",
+  "controlsAuto": "Tu attaques automatiquement quand un ennemi est proche.",
+  "controlsSupplies": "Les points en bas sont tes esquives. La barre bleue est l’énergie des attaques spéciales."
 }

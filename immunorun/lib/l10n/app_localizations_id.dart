@@ -168,4 +168,30 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get shopLocked => 'Terkunci';
+
+  @override
+  String get menuControls => 'KONTROL';
+
+  @override
+  String get tutorialCharge =>
+      'Jentik dua kali ke arah yang sama untuk menembus musuh';
+
+  @override
+  String get tutorialReturn =>
+      'Jentik bolak-balik untuk mendorong musuh menjauh';
+
+  @override
+  String get tutorialBurst =>
+      'Gambar lingkaran untuk meledak di sekitarmu dengan sedikit nyawa';
+
+  @override
+  String get tutorialNet =>
+      'Jentik bolak-balik untuk menjerat musuh dalam jaring';
+
+  @override
+  String get controlsAuto => 'Kamu menyerang otomatis saat musuh dekat.';
+
+  @override
+  String get controlsSupplies =>
+      'Titik di bawah adalah jatah menghindarmu. Bilah biru adalah energi untuk serangan khusus.';
 }

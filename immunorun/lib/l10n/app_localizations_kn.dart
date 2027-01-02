@@ -168,4 +168,29 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get shopLocked => 'ಲಾಕ್ ಆಗಿದೆ';
+
+  @override
+  String get menuControls => 'ನಿಯಂತ್ರಣಗಳು';
+
+  @override
+  String get tutorialCharge =>
+      'ಶತ್ರುಗಳನ್ನು ಭೇದಿಸಲು ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಎರಡು ಬಾರಿ ವೇಗವಾಗಿ ಸ್ವೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get tutorialReturn => 'ಶತ್ರುಗಳನ್ನು ದೂರ ತಳ್ಳಲು ಹಿಂದೆ ಮುಂದೆ ಸ್ವೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get tutorialBurst =>
+      'ಸ್ವಲ್ಪ ಆರೋಗ್ಯ ಕೊಟ್ಟು ಸುತ್ತಲೂ ಸ್ಫೋಟಿಸಲು ವೃತ್ತ ಬರೆಯಿರಿ';
+
+  @override
+  String get tutorialNet =>
+      'ಶತ್ರುಗಳನ್ನು ಬಲೆಯಲ್ಲಿ ಹಿಡಿಯಲು ಹಿಂದೆ ಮುಂದೆ ಸ್ವೈಪ್ ಮಾಡಿ';
+
+  @override
+  String get controlsAuto => 'ಶತ್ರು ಹತ್ತಿರವಿದ್ದಾಗ ದಾಳಿ ತಾನಾಗಿಯೇ ನಡೆಯುತ್ತದೆ.';
+
+  @override
+  String get controlsSupplies =>
+      'ಕೆಳಗಿನ ಚುಕ್ಕೆಗಳು ನಿಮ್ಮ ತಪ್ಪಿಸಿಕೊಳ್ಳುವ ಜಿಗಿತಗಳು. ನೀಲಿ ಪಟ್ಟಿ ವಿಶೇಷ ದಾಳಿಗಳ ಶಕ್ತಿ.';
 }

@@ -43,5 +43,12 @@
   "shopPending": "Platba čaká na potvrdenie. Keď prejde, obsah sa odomkne sám.",
   "shopFailed": "Nákup sa nepodaril. Skús to znova.",
   "shopNothing": "Žiadny nákup na obnovenie.",
-  "shopLocked": "Zamknuté"
+  "shopLocked": "Zamknuté",
+  "menuControls": "OVLÁDANIE",
+  "tutorialCharge": "Švihni dvakrát rovnakým smerom: prerazíš nepriateľov",
+  "tutorialReturn": "Švihni tam a späť: odhodíš nepriateľov",
+  "tutorialBurst": "Nakresli kruh: výbuch okolo teba za kúsok zdravia",
+  "tutorialNet": "Švihni tam a späť: sieť chytí nepriateľov",
+  "controlsAuto": "Útočíš automaticky, stačí byť blízko nepriateľa.",
+  "controlsSupplies": "Bodky dole sú zásoba švihov. Modrý pruh je energia na zvláštne útoky."
 }

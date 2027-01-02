@@ -166,6 +166,27 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get shopLocked => '已锁定';
+
+  @override
+  String get menuControls => '操作说明';
+
+  @override
+  String get tutorialCharge => '朝同一方向快速轻扫两次，冲破敌人';
+
+  @override
+  String get tutorialReturn => '来回轻扫，推开敌人';
+
+  @override
+  String get tutorialBurst => '画圈：消耗少量生命，引爆四周';
+
+  @override
+  String get tutorialNet => '来回轻扫，用网困住敌人';
+
+  @override
+  String get controlsAuto => '敌人靠近时会自动攻击。';
+
+  @override
+  String get controlsSupplies => '下方圆点是可闪避次数。蓝色条是特殊攻击的能量。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -330,4 +351,25 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get shopLocked => '已鎖定';
+
+  @override
+  String get menuControls => '操作說明';
+
+  @override
+  String get tutorialCharge => '朝同一方向快速輕掃兩次，衝破敵人';
+
+  @override
+  String get tutorialReturn => '來回輕掃，推開敵人';
+
+  @override
+  String get tutorialBurst => '畫圈：消耗少量生命，引爆四周';
+
+  @override
+  String get tutorialNet => '來回輕掃，用網困住敵人';
+
+  @override
+  String get controlsAuto => '敵人靠近時會自動攻擊。';
+
+  @override
+  String get controlsSupplies => '下方圓點是可閃避次數。藍色條是特殊攻擊的能量。';
 }

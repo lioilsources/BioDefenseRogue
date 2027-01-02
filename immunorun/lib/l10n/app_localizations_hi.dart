@@ -168,4 +168,30 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get shopLocked => 'लॉक है';
+
+  @override
+  String get menuControls => 'नियंत्रण';
+
+  @override
+  String get tutorialCharge =>
+      'दुश्मनों को चीरने के लिए एक ही दिशा में दो बार तेज़ी से स्वाइप करें';
+
+  @override
+  String get tutorialReturn =>
+      'दुश्मनों को दूर धकेलने के लिए आगे-पीछे स्वाइप करें';
+
+  @override
+  String get tutorialBurst =>
+      'थोड़ी सेहत के बदले अपने चारों ओर धमाके के लिए गोला बनाएँ';
+
+  @override
+  String get tutorialNet =>
+      'दुश्मनों को जाल में फँसाने के लिए आगे-पीछे स्वाइप करें';
+
+  @override
+  String get controlsAuto => 'दुश्मन पास हो तो हमला अपने आप होता है।';
+
+  @override
+  String get controlsSupplies =>
+      'नीचे के बिंदु आपके बचाव के झटके हैं। नीली पट्टी ख़ास हमलों की ऊर्जा है।';
 }

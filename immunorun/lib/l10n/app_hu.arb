@@ -43,5 +43,12 @@
   "shopPending": "A fizetés jóváhagyásra vár. A tartalom utána feloldódik.",
   "shopFailed": "A vásárlás nem sikerült. Próbáld újra.",
   "shopNothing": "Nincs visszaállítható vásárlás.",
-  "shopLocked": "Zárolva"
+  "shopLocked": "Zárolva",
+  "menuControls": "IRÁNYÍTÁS",
+  "tutorialCharge": "Suhints kétszer ugyanarra, és törj át az ellenségeken",
+  "tutorialReturn": "Suhints oda-vissza, és lökd el az ellenségeket",
+  "tutorialBurst": "Rajzolj kört: robbanás körülötted egy kis életerőért",
+  "tutorialNet": "Suhints oda-vissza, és fogd hálóba az ellenségeket",
+  "controlsAuto": "Automatikusan támadsz, ha ellenség van a közelben.",
+  "controlsSupplies": "A lenti pontok a kitéréseid. A kék sáv energia a különleges támadásokhoz."
 }

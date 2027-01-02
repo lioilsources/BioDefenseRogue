@@ -43,5 +43,12 @@
   "shopPending": "Plačilo čaka na potrditev. Vsebina se bo nato odklenila.",
   "shopFailed": "Nakup ni uspel. Poskusi znova.",
   "shopNothing": "Ni nakupov za obnovitev.",
-  "shopLocked": "Zaklenjeno"
+  "shopLocked": "Zaklenjeno",
+  "menuControls": "UPRAVLJANJE",
+  "tutorialCharge": "Dvakrat hitro podrsaj v isto smer in prebij sovražnike",
+  "tutorialReturn": "Podrsaj tja in nazaj, da odrineš sovražnike",
+  "tutorialBurst": "Nariši krog: eksplozija okoli tebe za malo zdravja",
+  "tutorialNet": "Podrsaj tja in nazaj, da ujameš sovražnike v mrežo",
+  "controlsAuto": "Napadaš samodejno, ko je sovražnik blizu.",
+  "controlsSupplies": "Pike spodaj so tvoji izmiki. Modra vrstica je energija za posebne napade."
 }

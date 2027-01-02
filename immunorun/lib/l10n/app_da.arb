@@ -43,5 +43,12 @@
   "shopPending": "Betalingen afventer godkendelse. Indholdet låses op, når den går igennem.",
   "shopFailed": "Købet lykkedes ikke. Prøv igen.",
   "shopNothing": "Ingen køb at gendanne.",
-  "shopLocked": "Låst"
+  "shopLocked": "Låst",
+  "menuControls": "STYRING",
+  "tutorialCharge": "Svirp to gange samme vej for at brase gennem fjenderne",
+  "tutorialReturn": "Svirp frem og tilbage for at skubbe fjenderne væk",
+  "tutorialBurst": "Tegn en cirkel for at eksplodere omkring dig for lidt liv",
+  "tutorialNet": "Svirp frem og tilbage for at fange fjender i et net",
+  "controlsAuto": "Du angriber automatisk, når en fjende er tæt på.",
+  "controlsSupplies": "Prikkerne nederst er dine svirp. Den blå bjælke er energi til særlige angreb."
 }

@@ -83,10 +83,27 @@ class _MainMenuOverlayState extends State<MainMenuOverlay> {
           onPressed: game.startRun,
         ),
         const SizedBox(height: 14),
-        GameButton(
-          label:     l10n.menuBook,
-          color:     Colors.teal.shade700,
-          onPressed: game.openBook,
+        // Kniha a ovládání vedle sebe: další řádek by menu na malém telefonu
+        // zmenšil tak, že se špatně trefuje.
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            GameButton(
+              width:     game.hasControlsGuide ? 125 : 260,
+              label:     l10n.menuBook,
+              color:     Colors.teal.shade700,
+              onPressed: game.openBook,
+            ),
+            if (game.hasControlsGuide) ...[
+              const SizedBox(width: 10),
+              GameButton(
+                width:     125,
+                label:     l10n.menuControls,
+                color:     Colors.teal.shade700,
+                onPressed: game.openControls,
+              ),
+            ],
+          ],
         ),
         const SizedBox(height: 14),
         GameButton(

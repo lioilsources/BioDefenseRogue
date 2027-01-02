@@ -169,4 +169,31 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get shopLocked => 'Verrouillé';
+
+  @override
+  String get menuControls => 'COMMANDES';
+
+  @override
+  String get tutorialCharge =>
+      'Balaie vite deux fois dans le même sens pour transpercer les ennemis';
+
+  @override
+  String get tutorialReturn =>
+      'Balaie en aller-retour pour repousser les ennemis';
+
+  @override
+  String get tutorialBurst =>
+      'Trace un cercle pour exploser autour de toi contre un peu de santé';
+
+  @override
+  String get tutorialNet =>
+      'Balaie en aller-retour pour piéger les ennemis dans un filet';
+
+  @override
+  String get controlsAuto =>
+      'Tu attaques automatiquement quand un ennemi est proche.';
+
+  @override
+  String get controlsSupplies =>
+      'Les points en bas sont tes esquives. La barre bleue est l’énergie des attaques spéciales.';
 }

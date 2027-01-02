@@ -169,4 +169,28 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get shopLocked => 'Kilitli';
+
+  @override
+  String get menuControls => 'KONTROLLER';
+
+  @override
+  String get tutorialCharge =>
+      'Düşmanları yarıp geçmek için aynı yöne iki kez hızla kaydır';
+
+  @override
+  String get tutorialReturn => 'Düşmanları itmek için ileri geri kaydır';
+
+  @override
+  String get tutorialBurst =>
+      'Biraz can karşılığında çevrende patlama için daire çiz';
+
+  @override
+  String get tutorialNet => 'Düşmanları ağa düşürmek için ileri geri kaydır';
+
+  @override
+  String get controlsAuto => 'Düşman yakındayken otomatik saldırırsın.';
+
+  @override
+  String get controlsSupplies =>
+      'Alttaki noktalar kaçış hakların. Mavi çubuk özel saldırıların enerjisi.';
 }

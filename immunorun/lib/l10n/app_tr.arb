@@ -43,5 +43,12 @@
   "shopPending": "Ödeme onay bekliyor. Tamamlanınca içerik açılacak.",
   "shopFailed": "Satın alma tamamlanamadı. Tekrar dene.",
   "shopNothing": "Geri yüklenecek satın alma yok.",
-  "shopLocked": "Kilitli"
+  "shopLocked": "Kilitli",
+  "menuControls": "KONTROLLER",
+  "tutorialCharge": "Düşmanları yarıp geçmek için aynı yöne iki kez hızla kaydır",
+  "tutorialReturn": "Düşmanları itmek için ileri geri kaydır",
+  "tutorialBurst": "Biraz can karşılığında çevrende patlama için daire çiz",
+  "tutorialNet": "Düşmanları ağa düşürmek için ileri geri kaydır",
+  "controlsAuto": "Düşman yakındayken otomatik saldırırsın.",
+  "controlsSupplies": "Alttaki noktalar kaçış hakların. Mavi çubuk özel saldırıların enerjisi."
 }

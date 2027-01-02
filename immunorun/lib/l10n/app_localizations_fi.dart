@@ -169,4 +169,31 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get shopLocked => 'Lukittu';
+
+  @override
+  String get menuControls => 'OHJAUS';
+
+  @override
+  String get tutorialCharge =>
+      'Pyyhkäise nopeasti kahdesti samaan suuntaan ja murtaudu vihollisten läpi';
+
+  @override
+  String get tutorialReturn =>
+      'Pyyhkäise edestakaisin ja työnnä viholliset pois';
+
+  @override
+  String get tutorialBurst =>
+      'Piirrä ympyrä: räjähdys ympärilläsi pientä terveysmäärää vastaan';
+
+  @override
+  String get tutorialNet =>
+      'Pyyhkäise edestakaisin ja vangitse viholliset verkkoon';
+
+  @override
+  String get controlsAuto =>
+      'Hyökkäät automaattisesti, kun vihollinen on lähellä.';
+
+  @override
+  String get controlsSupplies =>
+      'Alareunan pisteet ovat väistöjäsi. Sininen palkki on energiaa erikoishyökkäyksiin.';
 }
