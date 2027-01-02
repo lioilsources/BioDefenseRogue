@@ -43,5 +43,12 @@
   "shopPending": "The payment is waiting for approval. The content unlocks once it goes through.",
   "shopFailed": "The purchase didn't go through. Try again.",
   "shopNothing": "No purchases to restore.",
-  "shopLocked": "Locked"
+  "shopLocked": "Locked",
+  "menuControls": "CONTROLS",
+  "tutorialCharge": "Flick twice the same way to smash through enemies",
+  "tutorialReturn": "Flick there and back to push enemies away",
+  "tutorialBurst": "Draw a circle to burst all around for a bit of health",
+  "tutorialNet": "Flick there and back to trap enemies in a net",
+  "controlsAuto": "You attack automatically when an enemy is close.",
+  "controlsSupplies": "The dots below are your dashes. The blue bar is energy for special attacks."
 }

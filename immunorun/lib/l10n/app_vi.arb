@@ -43,5 +43,12 @@
   "shopPending": "Khoản thanh toán đang chờ phê duyệt. Nội dung sẽ mở khóa khi hoàn tất.",
   "shopFailed": "Giao dịch mua không thành công. Hãy thử lại.",
   "shopNothing": "Không có giao dịch mua nào để khôi phục.",
-  "shopLocked": "Đã khóa"
+  "shopLocked": "Đã khóa",
+  "menuControls": "ĐIỀU KHIỂN",
+  "tutorialCharge": "Vuốt nhanh hai lần cùng hướng để xuyên qua kẻ địch",
+  "tutorialReturn": "Vuốt tới rồi vuốt lui để đẩy kẻ địch ra",
+  "tutorialBurst": "Vẽ vòng tròn để nổ quanh mình, tốn một ít máu",
+  "tutorialNet": "Vuốt tới rồi vuốt lui để bắt kẻ địch vào lưới",
+  "controlsAuto": "Bạn tự động tấn công khi kẻ địch ở gần.",
+  "controlsSupplies": "Các chấm bên dưới là số lần né. Thanh xanh là năng lượng cho đòn đặc biệt."
 }

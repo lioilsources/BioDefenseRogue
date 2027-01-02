@@ -169,4 +169,30 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get shopLocked => 'లాక్ చేయబడింది';
+
+  @override
+  String get menuControls => 'నియంత్రణలు';
+
+  @override
+  String get tutorialCharge =>
+      'శత్రువులను చీల్చుకెళ్లడానికి ఒకే దిశలో రెండుసార్లు వేగంగా స్వైప్ చేయండి';
+
+  @override
+  String get tutorialReturn =>
+      'శత్రువులను నెట్టడానికి ముందుకు వెనక్కు స్వైప్ చేయండి';
+
+  @override
+  String get tutorialBurst =>
+      'కొంచెం ఆరోగ్యంతో చుట్టూ పేలుడు కోసం వృత్తం గీయండి';
+
+  @override
+  String get tutorialNet =>
+      'శత్రువులను వలలో పట్టడానికి ముందుకు వెనక్కు స్వైప్ చేయండి';
+
+  @override
+  String get controlsAuto => 'శత్రువు దగ్గరగా ఉంటే దాడి దానంతటదే జరుగుతుంది.';
+
+  @override
+  String get controlsSupplies =>
+      'కింది చుక్కలు మీ తప్పించుకునే దూకులు. నీలి పట్టీ ప్రత్యేక దాడులకు శక్తి.';
 }

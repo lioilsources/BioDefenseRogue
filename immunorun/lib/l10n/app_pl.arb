@@ -43,5 +43,12 @@
   "shopPending": "Płatność czeka na zatwierdzenie. Potem zawartość się odblokuje.",
   "shopFailed": "Zakup się nie udał. Spróbuj ponownie.",
   "shopNothing": "Brak zakupów do przywrócenia.",
-  "shopLocked": "Zablokowane"
+  "shopLocked": "Zablokowane",
+  "menuControls": "STEROWANIE",
+  "tutorialCharge": "Machnij dwa razy w tę samą stronę, by przebić się przez wrogów",
+  "tutorialReturn": "Machnij tam i z powrotem, by odepchnąć wrogów",
+  "tutorialBurst": "Narysuj okrąg: wybuch wokół ciebie za odrobinę zdrowia",
+  "tutorialNet": "Machnij tam i z powrotem, by złapać wrogów w sieć",
+  "controlsAuto": "Atakujesz automatycznie, gdy wróg jest blisko.",
+  "controlsSupplies": "Kropki na dole to twoje uniki. Niebieski pasek to energia na ataki specjalne."
 }

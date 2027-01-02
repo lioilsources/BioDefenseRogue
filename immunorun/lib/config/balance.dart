@@ -113,6 +113,8 @@ abstract final class Balance {
   static const double jukeIframes         = 0.45;   // s neporazitelnost
   static const double jukePulseRadius     = 150.0;  // px dosah odrazové pulzace
   static const int    jukePulseDamage     = 6;      // dmg pulzace okolním nepřátelům
+  static const double jukeFxLifetime      = 0.3;    // s, kruh pulzace
+  static const Color  jukeColor           = Color(0xFF7FE9FF);
 
   // ── Primární zbraň ────────────────────────────────────────────────────────
   static const double primaryFireRate     = 2.0;    // výstřelů/s

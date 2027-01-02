@@ -168,4 +168,27 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shopLocked => 'Đã khóa';
+
+  @override
+  String get menuControls => 'ĐIỀU KHIỂN';
+
+  @override
+  String get tutorialCharge =>
+      'Vuốt nhanh hai lần cùng hướng để xuyên qua kẻ địch';
+
+  @override
+  String get tutorialReturn => 'Vuốt tới rồi vuốt lui để đẩy kẻ địch ra';
+
+  @override
+  String get tutorialBurst => 'Vẽ vòng tròn để nổ quanh mình, tốn một ít máu';
+
+  @override
+  String get tutorialNet => 'Vuốt tới rồi vuốt lui để bắt kẻ địch vào lưới';
+
+  @override
+  String get controlsAuto => 'Bạn tự động tấn công khi kẻ địch ở gần.';
+
+  @override
+  String get controlsSupplies =>
+      'Các chấm bên dưới là số lần né. Thanh xanh là năng lượng cho đòn đặc biệt.';
 }

@@ -21,7 +21,9 @@ class SharedPrefsMetaRepository implements MetaRepository {
   static const _kSeenLore = 'meta.seenLore';
   static const _kLastChap = 'meta.lastChapter';
   static const _kQuizDone = 'meta.quizDone';
-  static const _kTutorial = 'meta.tutorialDone';
+  // v2: návod učí i dvojitý švih a švih tam a zpět, proto ho jednou uvidí
+  // i ten, kdo prošel první verzí nebo hrál před ní.
+  static const _kTutorial = 'meta.tutorialDone.v2';
   static const _kHero     = 'meta.hero';
   static const _kBiome    = 'meta.biome';
 
@@ -37,9 +39,7 @@ class SharedPrefsMetaRepository implements MetaRepository {
       seenLore:         {...?prefs.getStringList(_kSeenLore)},
       lastChapter:      prefs.getString(_kLastChap),
       quizDone:         {...?prefs.getStringList(_kQuizDone)},
-      // Kdo hrál před návodem, gesta už zná.
-      tutorialDone:     prefs.getBool(_kTutorial) ??
-          (prefs.getInt(_kRuns) ?? 0) > 0,
+      tutorialDone:     prefs.getBool(_kTutorial) ?? false,
       hero:             heroIdFromName(prefs.getString(_kHero)),
       biome:            biomeIdFromName(prefs.getString(_kBiome)),
     );

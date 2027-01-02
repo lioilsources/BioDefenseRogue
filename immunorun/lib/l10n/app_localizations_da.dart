@@ -169,4 +169,30 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get shopLocked => 'Låst';
+
+  @override
+  String get menuControls => 'STYRING';
+
+  @override
+  String get tutorialCharge =>
+      'Svirp to gange samme vej for at brase gennem fjenderne';
+
+  @override
+  String get tutorialReturn =>
+      'Svirp frem og tilbage for at skubbe fjenderne væk';
+
+  @override
+  String get tutorialBurst =>
+      'Tegn en cirkel for at eksplodere omkring dig for lidt liv';
+
+  @override
+  String get tutorialNet =>
+      'Svirp frem og tilbage for at fange fjender i et net';
+
+  @override
+  String get controlsAuto => 'Du angriber automatisk, når en fjende er tæt på.';
+
+  @override
+  String get controlsSupplies =>
+      'Prikkerne nederst er dine svirp. Den blå bjælke er energi til særlige angreb.';
 }

@@ -168,4 +168,27 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get shopLocked => 'লক করা';
+
+  @override
+  String get menuControls => 'নিয়ন্ত্রণ';
+
+  @override
+  String get tutorialCharge => 'শত্রুদের ভেদ করতে একই দিকে দুবার ঝটকা দিন';
+
+  @override
+  String get tutorialReturn => 'শত্রুদের ঠেলে সরাতে সামনে-পিছনে ঝটকা দিন';
+
+  @override
+  String get tutorialBurst =>
+      'একটু স্বাস্থ্যের বিনিময়ে চারপাশে বিস্ফোরণ ঘটাতে বৃত্ত আঁকুন';
+
+  @override
+  String get tutorialNet => 'শত্রুদের জালে আটকাতে সামনে-পিছনে ঝটকা দিন';
+
+  @override
+  String get controlsAuto => 'শত্রু কাছে এলে আক্রমণ নিজে থেকেই হয়।';
+
+  @override
+  String get controlsSupplies =>
+      'নিচের বিন্দুগুলি আপনার ঝটকার সংখ্যা। নীল বারটি বিশেষ আক্রমণের শক্তি।';
 }

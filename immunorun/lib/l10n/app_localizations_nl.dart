@@ -170,4 +170,30 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get shopLocked => 'Vergrendeld';
+
+  @override
+  String get menuControls => 'BESTURING';
+
+  @override
+  String get tutorialCharge =>
+      'Veeg twee keer snel dezelfde kant op om door vijanden te breken';
+
+  @override
+  String get tutorialReturn => 'Veeg heen en terug om vijanden weg te duwen';
+
+  @override
+  String get tutorialBurst =>
+      'Teken een cirkel om rondom te ontploffen voor wat gezondheid';
+
+  @override
+  String get tutorialNet =>
+      'Veeg heen en terug om vijanden in een net te vangen';
+
+  @override
+  String get controlsAuto =>
+      'Je valt automatisch aan als een vijand dichtbij is.';
+
+  @override
+  String get controlsSupplies =>
+      'De stippen onderin zijn je ontwijkingen. De blauwe balk is energie voor speciale aanvallen.';
 }

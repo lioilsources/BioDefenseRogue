@@ -168,4 +168,28 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get shopLocked => 'ล็อกอยู่';
+
+  @override
+  String get menuControls => 'การควบคุม';
+
+  @override
+  String get tutorialCharge =>
+      'ปัดเร็ว ๆ สองครั้งทางเดียวกันเพื่อพุ่งทะลุศัตรู';
+
+  @override
+  String get tutorialReturn => 'ปัดไปแล้วกลับเพื่อผลักศัตรูออกไป';
+
+  @override
+  String get tutorialBurst =>
+      'วาดวงกลมเพื่อระเบิดรอบตัวโดยเสียพลังชีวิตเล็กน้อย';
+
+  @override
+  String get tutorialNet => 'ปัดไปแล้วกลับเพื่อจับศัตรูด้วยตาข่าย';
+
+  @override
+  String get controlsAuto => 'คุณโจมตีอัตโนมัติเมื่อศัตรูอยู่ใกล้';
+
+  @override
+  String get controlsSupplies =>
+      'จุดด้านล่างคือจำนวนครั้งที่หลบได้ แถบสีฟ้าคือพลังงานสำหรับท่าพิเศษ';
 }

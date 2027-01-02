@@ -43,5 +43,12 @@
   "shopPending": "Plaćanje čeka odobrenje. Sadržaj će se otključati kad prođe.",
   "shopFailed": "Kupnja nije uspjela. Pokušaj ponovno.",
   "shopNothing": "Nema kupnji za vraćanje.",
-  "shopLocked": "Zaključano"
+  "shopLocked": "Zaključano",
+  "menuControls": "UPRAVLJANJE",
+  "tutorialCharge": "Zamahni dvaput u istom smjeru za proboj kroz neprijatelje",
+  "tutorialReturn": "Zamahni tamo i natrag da odgurneš neprijatelje",
+  "tutorialBurst": "Nacrtaj krug za eksploziju oko sebe uz malo zdravlja",
+  "tutorialNet": "Zamahni tamo i natrag da uhvatiš neprijatelje u mrežu",
+  "controlsAuto": "Napadaš automatski kad je neprijatelj blizu.",
+  "controlsSupplies": "Točkice dolje su tvoji zamasi. Plava traka je energija za posebne napade."
 }

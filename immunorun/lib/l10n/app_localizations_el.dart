@@ -169,4 +169,29 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get shopLocked => 'Κλειδωμένο';
+
+  @override
+  String get menuControls => 'ΧΕΙΡΙΣΜΟΣ';
+
+  @override
+  String get tutorialCharge =>
+      'Σύρε γρήγορα δύο φορές προς την ίδια κατεύθυνση για να διαπεράσεις τους εχθρούς';
+
+  @override
+  String get tutorialReturn => 'Σύρε μπρος πίσω για να απωθήσεις τους εχθρούς';
+
+  @override
+  String get tutorialBurst =>
+      'Σχεδίασε κύκλο για έκρηξη γύρω σου με λίγη υγεία';
+
+  @override
+  String get tutorialNet => 'Σύρε μπρος πίσω για να πιάσεις εχθρούς σε δίχτυ';
+
+  @override
+  String get controlsAuto =>
+      'Επιτίθεσαι αυτόματα όταν ένας εχθρός είναι κοντά.';
+
+  @override
+  String get controlsSupplies =>
+      'Οι τελείες κάτω είναι οι ελιγμοί σου. Η μπλε μπάρα είναι ενέργεια για ειδικές επιθέσεις.';
 }

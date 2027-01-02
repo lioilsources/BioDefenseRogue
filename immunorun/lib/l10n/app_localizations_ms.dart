@@ -168,4 +168,30 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get shopLocked => 'Berkunci';
+
+  @override
+  String get menuControls => 'KAWALAN';
+
+  @override
+  String get tutorialCharge =>
+      'Leret pantas dua kali ke arah sama untuk merempuh musuh';
+
+  @override
+  String get tutorialReturn => 'Leret pergi dan balik untuk menolak musuh';
+
+  @override
+  String get tutorialBurst =>
+      'Lukis bulatan untuk meletup di sekeliling anda dengan sedikit nyawa';
+
+  @override
+  String get tutorialNet =>
+      'Leret pergi dan balik untuk memerangkap musuh dalam jaring';
+
+  @override
+  String get controlsAuto =>
+      'Anda menyerang secara automatik apabila musuh dekat.';
+
+  @override
+  String get controlsSupplies =>
+      'Titik di bawah ialah baki elakan anda. Bar biru ialah tenaga untuk serangan khas.';
 }

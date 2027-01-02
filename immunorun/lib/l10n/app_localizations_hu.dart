@@ -170,4 +170,30 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get shopLocked => 'Zárolva';
+
+  @override
+  String get menuControls => 'IRÁNYÍTÁS';
+
+  @override
+  String get tutorialCharge =>
+      'Suhints kétszer ugyanarra, és törj át az ellenségeken';
+
+  @override
+  String get tutorialReturn => 'Suhints oda-vissza, és lökd el az ellenségeket';
+
+  @override
+  String get tutorialBurst =>
+      'Rajzolj kört: robbanás körülötted egy kis életerőért';
+
+  @override
+  String get tutorialNet =>
+      'Suhints oda-vissza, és fogd hálóba az ellenségeket';
+
+  @override
+  String get controlsAuto =>
+      'Automatikusan támadsz, ha ellenség van a közelben.';
+
+  @override
+  String get controlsSupplies =>
+      'A lenti pontok a kitéréseid. A kék sáv energia a különleges támadásokhoz.';
 }

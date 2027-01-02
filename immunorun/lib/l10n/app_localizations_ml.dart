@@ -169,4 +169,30 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get shopLocked => 'ലോക്ക് ചെയ്തു';
+
+  @override
+  String get menuControls => 'നിയന്ത്രണങ്ങൾ';
+
+  @override
+  String get tutorialCharge =>
+      'ശത്രുക്കളെ തുളച്ചുകടക്കാൻ ഒരേ ദിശയിൽ രണ്ടുതവണ വേഗത്തിൽ സ്വൈപ്പ് ചെയ്യുക';
+
+  @override
+  String get tutorialReturn =>
+      'ശത്രുക്കളെ അകറ്റാൻ അങ്ങോട്ടുമിങ്ങോട്ടും സ്വൈപ്പ് ചെയ്യുക';
+
+  @override
+  String get tutorialBurst =>
+      'അല്പം ആരോഗ്യം നൽകി ചുറ്റും സ്ഫോടനം നടത്താൻ വൃത്തം വരയ്ക്കുക';
+
+  @override
+  String get tutorialNet =>
+      'ശത്രുക്കളെ വലയിലാക്കാൻ അങ്ങോട്ടുമിങ്ങോട്ടും സ്വൈപ്പ് ചെയ്യുക';
+
+  @override
+  String get controlsAuto => 'ശത്രു അടുത്തുള്ളപ്പോൾ ആക്രമണം തനിയെ നടക്കും.';
+
+  @override
+  String get controlsSupplies =>
+      'താഴെയുള്ള കുത്തുകൾ നിങ്ങളുടെ ഒഴിഞ്ഞുമാറലുകളാണ്. നീല ബാർ പ്രത്യേക ആക്രമണങ്ങൾക്കുള്ള ഊർജമാണ്.';
 }

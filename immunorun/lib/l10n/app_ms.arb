@@ -43,5 +43,12 @@
   "shopPending": "Pembayaran menunggu kelulusan. Kandungan akan dibuka setelah selesai.",
   "shopFailed": "Pembelian tidak berjaya. Cuba lagi.",
   "shopNothing": "Tiada pembelian untuk dipulihkan.",
-  "shopLocked": "Berkunci"
+  "shopLocked": "Berkunci",
+  "menuControls": "KAWALAN",
+  "tutorialCharge": "Leret pantas dua kali ke arah sama untuk merempuh musuh",
+  "tutorialReturn": "Leret pergi dan balik untuk menolak musuh",
+  "tutorialBurst": "Lukis bulatan untuk meletup di sekeliling anda dengan sedikit nyawa",
+  "tutorialNet": "Leret pergi dan balik untuk memerangkap musuh dalam jaring",
+  "controlsAuto": "Anda menyerang secara automatik apabila musuh dekat.",
+  "controlsSupplies": "Titik di bawah ialah baki elakan anda. Bar biru ialah tenaga untuk serangan khas."
 }

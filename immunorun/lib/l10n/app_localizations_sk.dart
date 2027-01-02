@@ -170,4 +170,28 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get shopLocked => 'Zamknuté';
+
+  @override
+  String get menuControls => 'OVLÁDANIE';
+
+  @override
+  String get tutorialCharge =>
+      'Švihni dvakrát rovnakým smerom: prerazíš nepriateľov';
+
+  @override
+  String get tutorialReturn => 'Švihni tam a späť: odhodíš nepriateľov';
+
+  @override
+  String get tutorialBurst =>
+      'Nakresli kruh: výbuch okolo teba za kúsok zdravia';
+
+  @override
+  String get tutorialNet => 'Švihni tam a späť: sieť chytí nepriateľov';
+
+  @override
+  String get controlsAuto => 'Útočíš automaticky, stačí byť blízko nepriateľa.';
+
+  @override
+  String get controlsSupplies =>
+      'Bodky dole sú zásoba švihov. Modrý pruh je energia na zvláštne útoky.';
 }

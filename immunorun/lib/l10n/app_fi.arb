@@ -43,5 +43,12 @@
   "shopPending": "Maksu odottaa hyväksyntää. Sisältö avautuu, kun maksu menee läpi.",
   "shopFailed": "Osto ei onnistunut. Yritä uudelleen.",
   "shopNothing": "Ei palautettavia ostoja.",
-  "shopLocked": "Lukittu"
+  "shopLocked": "Lukittu",
+  "menuControls": "OHJAUS",
+  "tutorialCharge": "Pyyhkäise nopeasti kahdesti samaan suuntaan ja murtaudu vihollisten läpi",
+  "tutorialReturn": "Pyyhkäise edestakaisin ja työnnä viholliset pois",
+  "tutorialBurst": "Piirrä ympyrä: räjähdys ympärilläsi pientä terveysmäärää vastaan",
+  "tutorialNet": "Pyyhkäise edestakaisin ja vangitse viholliset verkkoon",
+  "controlsAuto": "Hyökkäät automaattisesti, kun vihollinen on lähellä.",
+  "controlsSupplies": "Alareunan pisteet ovat väistöjäsi. Sininen palkki on energiaa erikoishyökkäyksiin."
 }

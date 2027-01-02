@@ -171,4 +171,29 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get shopLocked => 'Закрыто';
+
+  @override
+  String get menuControls => 'УПРАВЛЕНИЕ';
+
+  @override
+  String get tutorialCharge =>
+      'Дважды смахни в одну сторону, чтобы пробить врагов';
+
+  @override
+  String get tutorialReturn => 'Смахни туда и обратно, чтобы оттолкнуть врагов';
+
+  @override
+  String get tutorialBurst =>
+      'Нарисуй круг: взрыв вокруг тебя ценой части здоровья';
+
+  @override
+  String get tutorialNet =>
+      'Смахни туда и обратно, чтобы поймать врагов в сеть';
+
+  @override
+  String get controlsAuto => 'Ты атакуешь автоматически, когда враг рядом.';
+
+  @override
+  String get controlsSupplies =>
+      'Точки внизу — запас рывков. Синяя полоса — энергия для особых атак.';
 }

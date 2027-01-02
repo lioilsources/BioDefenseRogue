@@ -43,5 +43,12 @@
   "shopPending": "O pagamento aguarda aprovação. O conteúdo será liberado quando for concluído.",
   "shopFailed": "A compra não foi concluída. Tente de novo.",
   "shopNothing": "Não há compras para restaurar.",
-  "shopLocked": "Bloqueado"
+  "shopLocked": "Bloqueado",
+  "menuControls": "CONTROLES",
+  "tutorialCharge": "Deslize rápido duas vezes na mesma direção para atravessar inimigos",
+  "tutorialReturn": "Deslize para lá e para cá para afastar inimigos",
+  "tutorialBurst": "Desenhe um círculo para explodir ao redor em troca de um pouco de vida",
+  "tutorialNet": "Deslize para lá e para cá para prender inimigos numa rede",
+  "controlsAuto": "Você ataca automaticamente quando há um inimigo perto.",
+  "controlsSupplies": "Os pontos embaixo são suas esquivas. A barra azul é energia para ataques especiais."
 }

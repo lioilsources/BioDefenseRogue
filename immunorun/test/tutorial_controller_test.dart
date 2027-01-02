@@ -6,7 +6,7 @@ import 'package:immunorun/game/components/player/gate_pointer.dart';
 import 'package:immunorun/game/systems/tutorial_controller.dart';
 
 void main() {
-  test('kroky: tažení → švih → kruh → brána → hotovo', () {
+  test('kroky: tažení → švih → dvojšvih → tam a zpět → kruh → brána → hotovo', () {
     final t = TutorialController(done: false);
     expect(t.hint(roomCleared: false), TutorialStep.move);
     t.onDash(); // gesto mimo pořadí krok nepřeskočí
@@ -14,6 +14,12 @@ void main() {
     t.update(Balance.tutorialMoveSeconds, moving: true);
     expect(t.step, TutorialStep.dash);
     t.onDash();
+    expect(t.step, TutorialStep.charge);
+    t.onDash(); // jeden švih na průraz nestačí
+    expect(t.step, TutorialStep.charge);
+    t.onCharge();
+    expect(t.step, TutorialStep.flickBack);
+    t.onFlickBack();
     expect(t.holdsWave, isTrue);
     t.onNova();
     expect(t.holdsWave, isFalse);
@@ -26,7 +32,7 @@ void main() {
 
   test('kdo gesto nenajde, po limitu pokračuje a vlna začne', () {
     final t = TutorialController(done: false);
-    for (var i = 0; i < 3; i++) {
+    for (var i = 0; i < 5; i++) {
       expect(t.holdsWave, isTrue);
       t.update(Balance.tutorialStepTimeout, moving: false);
     }
@@ -39,8 +45,8 @@ void main() {
     expect(t.hint(roomCleared: true), isNull);
   });
 
-  test('meta: starý hráč návod nedostane, nový ano', () {
-    expect(MetaProgress.fromMap({'totalRuns': 2}).tutorialDone, isTrue);
+  test('meta: návod uvidí jednou i ten, kdo už hrál', () {
+    expect(MetaProgress.fromMap({'totalRuns': 2}).tutorialDone, isFalse);
     expect(MetaProgress.fromMap({}).tutorialDone, isFalse);
     final done = const MetaProgress().copyWith(tutorialDone: true);
     expect(MetaProgress.fromMap(done.toMap()).tutorialDone, isTrue);

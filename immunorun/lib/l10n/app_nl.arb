@@ -43,5 +43,12 @@
   "shopPending": "De betaling wacht op goedkeuring. Daarna wordt de inhoud ontgrendeld.",
   "shopFailed": "De aankoop is niet gelukt. Probeer het opnieuw.",
   "shopNothing": "Geen aankopen om te herstellen.",
-  "shopLocked": "Vergrendeld"
+  "shopLocked": "Vergrendeld",
+  "menuControls": "BESTURING",
+  "tutorialCharge": "Veeg twee keer snel dezelfde kant op om door vijanden te breken",
+  "tutorialReturn": "Veeg heen en terug om vijanden weg te duwen",
+  "tutorialBurst": "Teken een cirkel om rondom te ontploffen voor wat gezondheid",
+  "tutorialNet": "Veeg heen en terug om vijanden in een net te vangen",
+  "controlsAuto": "Je valt automatisch aan als een vijand dichtbij is.",
+  "controlsSupplies": "De stippen onderin zijn je ontwijkingen. De blauwe balk is energie voor speciale aanvallen."
 }
