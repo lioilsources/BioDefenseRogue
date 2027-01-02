@@ -141,4 +141,23 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tutto pulito! Segui la freccia fino alla porta';
+
+  @override
+  String get menuControls => 'COMANDI';
+
+  @override
+  String get tutorialCharge =>
+      'Scorri veloce due volte nella stessa direzione per sfondare i nemici';
+
+  @override
+  String get tutorialReturn =>
+      'Scorri avanti e indietro per respingere i nemici';
+
+  @override
+  String get controlsAuto =>
+      'Attacchi in automatico quando un nemico è vicino.';
+
+  @override
+  String get controlsSupplies =>
+      'I punti in basso sono le tue schivate. La barra blu è energia per gli attacchi speciali.';
 }

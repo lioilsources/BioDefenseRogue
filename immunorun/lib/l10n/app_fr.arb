@@ -35,5 +35,10 @@
   "tutorialMove": "Fais glisser ton doigt pour nager",
   "tutorialDash": "Balaie vite pour esquiver",
   "tutorialNova": "Trace un cercle pour tirer tout autour",
-  "tutorialGate": "Zone nettoyée ! Suis la flèche jusqu’à la porte"
+  "tutorialGate": "Zone nettoyée ! Suis la flèche jusqu’à la porte",
+  "menuControls": "COMMANDES",
+  "tutorialCharge": "Balaie vite deux fois dans le même sens pour transpercer les ennemis",
+  "tutorialReturn": "Balaie en aller-retour pour repousser les ennemis",
+  "controlsAuto": "Tu attaques automatiquement quand un ennemi est proche.",
+  "controlsSupplies": "Les points en bas sont tes esquives. La barre bleue est l’énergie des attaques spéciales."
 }

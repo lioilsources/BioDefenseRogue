@@ -35,5 +35,10 @@
   "tutorialMove": "Kéo ngón tay để bơi",
   "tutorialDash": "Vuốt nhanh để né",
   "tutorialNova": "Vẽ vòng tròn để bắn ra mọi hướng",
-  "tutorialGate": "Sạch rồi! Theo mũi tên đến cổng"
+  "tutorialGate": "Sạch rồi! Theo mũi tên đến cổng",
+  "menuControls": "ĐIỀU KHIỂN",
+  "tutorialCharge": "Vuốt nhanh hai lần cùng hướng để xuyên qua kẻ địch",
+  "tutorialReturn": "Vuốt tới rồi vuốt lui để đẩy kẻ địch ra",
+  "controlsAuto": "Bạn tự động tấn công khi kẻ địch ở gần.",
+  "controlsSupplies": "Các chấm bên dưới là số lần né. Thanh xanh là năng lượng cho đòn đặc biệt."
 }

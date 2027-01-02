@@ -143,4 +143,21 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Sledi puščici do vrat';
+
+  @override
+  String get menuControls => 'UPRAVLJANJE';
+
+  @override
+  String get tutorialCharge =>
+      'Dvakrat hitro podrsaj v isto smer in prebij sovražnike';
+
+  @override
+  String get tutorialReturn => 'Podrsaj tja in nazaj, da odrineš sovražnike';
+
+  @override
+  String get controlsAuto => 'Napadaš samodejno, ko je sovražnik blizu.';
+
+  @override
+  String get controlsSupplies =>
+      'Pike spodaj so tvoji izmiki. Modra vrstica je energija za posebne napade.';
 }

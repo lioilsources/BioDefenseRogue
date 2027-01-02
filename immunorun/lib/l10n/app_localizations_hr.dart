@@ -142,4 +142,21 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Čisto! Prati strelicu do vrata';
+
+  @override
+  String get menuControls => 'UPRAVLJANJE';
+
+  @override
+  String get tutorialCharge =>
+      'Zamahni dvaput u istom smjeru za proboj kroz neprijatelje';
+
+  @override
+  String get tutorialReturn => 'Zamahni tamo i natrag da odgurneš neprijatelje';
+
+  @override
+  String get controlsAuto => 'Napadaš automatski kad je neprijatelj blizu.';
+
+  @override
+  String get controlsSupplies =>
+      'Točkice dolje su tvoji zamasi. Plava traka je energija za posebne napade.';
 }

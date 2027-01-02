@@ -35,5 +35,10 @@
   "tutorialMove": "Seret untuk berenang",
   "tutorialDash": "Jentik cepat untuk menghindar",
   "tutorialNova": "Gambar lingkaran untuk menyerang ke segala arah",
-  "tutorialGate": "Bersih! Ikuti panah ke gerbang"
+  "tutorialGate": "Bersih! Ikuti panah ke gerbang",
+  "menuControls": "KONTROL",
+  "tutorialCharge": "Jentik dua kali ke arah yang sama untuk menembus musuh",
+  "tutorialReturn": "Jentik bolak-balik untuk mendorong musuh menjauh",
+  "controlsAuto": "Kamu menyerang otomatis saat musuh dekat.",
+  "controlsSupplies": "Titik di bawah adalah jatah menghindarmu. Bilah biru adalah energi untuk serangan khusus."
 }

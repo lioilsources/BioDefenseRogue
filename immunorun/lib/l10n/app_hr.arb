@@ -35,5 +35,10 @@
   "tutorialMove": "Povuci prstom za plivanje",
   "tutorialDash": "Brzo zamahni za izmicanje",
   "tutorialNova": "Nacrtaj krug za udar na sve strane",
-  "tutorialGate": "Čisto! Prati strelicu do vrata"
+  "tutorialGate": "Čisto! Prati strelicu do vrata",
+  "menuControls": "UPRAVLJANJE",
+  "tutorialCharge": "Zamahni dvaput u istom smjeru za proboj kroz neprijatelje",
+  "tutorialReturn": "Zamahni tamo i natrag da odgurneš neprijatelje",
+  "controlsAuto": "Napadaš automatski kad je neprijatelj blizu.",
+  "controlsSupplies": "Točkice dolje su tvoji zamasi. Plava traka je energija za posebne napade."
 }

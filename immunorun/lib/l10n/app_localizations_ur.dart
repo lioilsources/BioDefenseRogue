@@ -140,4 +140,21 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'سب صاف! تیر کے پیچھے دروازے تک جائیں';
+
+  @override
+  String get menuControls => 'کنٹرولز';
+
+  @override
+  String get tutorialCharge =>
+      'دشمنوں کو چیرنے کے لیے ایک ہی سمت میں دو بار تیزی سے سوائپ کریں';
+
+  @override
+  String get tutorialReturn => 'دشمنوں کو دھکیلنے کے لیے آگے پیچھے سوائپ کریں';
+
+  @override
+  String get controlsAuto => 'دشمن قریب ہو تو حملہ خود بخود ہوتا ہے۔';
+
+  @override
+  String get controlsSupplies =>
+      'نیچے کے نقطے آپ کے بچاؤ کے جھٹکے ہیں۔ نیلی پٹی خاص حملوں کی توانائی ہے۔';
 }

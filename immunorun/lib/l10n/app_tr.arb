@@ -35,5 +35,10 @@
   "tutorialMove": "Yüzmek için parmağını sürükle",
   "tutorialDash": "Kaçmak için hızla kaydır",
   "tutorialNova": "Her yöne saldırmak için daire çiz",
-  "tutorialGate": "Temizlendi! Oku izleyip kapıya git"
+  "tutorialGate": "Temizlendi! Oku izleyip kapıya git",
+  "menuControls": "KONTROLLER",
+  "tutorialCharge": "Düşmanları yarıp geçmek için aynı yöne iki kez hızla kaydır",
+  "tutorialReturn": "Düşmanları itmek için ileri geri kaydır",
+  "controlsAuto": "Düşman yakındayken otomatik saldırırsın.",
+  "controlsSupplies": "Alttaki noktalar kaçış hakların. Mavi çubuk özel saldırıların enerjisi."
 }

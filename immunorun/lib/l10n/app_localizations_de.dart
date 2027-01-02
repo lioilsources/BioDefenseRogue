@@ -141,4 +141,22 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Alles sauber! Folge dem Pfeil zum Tor';
+
+  @override
+  String get menuControls => 'STEUERUNG';
+
+  @override
+  String get tutorialCharge =>
+      'Zweimal schnell in dieselbe Richtung wischen: durch Gegner brechen';
+
+  @override
+  String get tutorialReturn => 'Hin und zurück wischen: Gegner wegstoßen';
+
+  @override
+  String get controlsAuto =>
+      'Du greifst automatisch an, wenn ein Gegner nah ist.';
+
+  @override
+  String get controlsSupplies =>
+      'Die Punkte unten sind deine Ausweichsprünge. Der blaue Balken ist Energie für Spezialangriffe.';
 }

@@ -140,4 +140,21 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'सगळे साफ! बाणाच्या मागे दारापर्यंत जा';
+
+  @override
+  String get menuControls => 'नियंत्रणे';
+
+  @override
+  String get tutorialCharge =>
+      'शत्रूंना भेदण्यासाठी एकाच दिशेने दोनदा झटकन स्वाइप करा';
+
+  @override
+  String get tutorialReturn => 'शत्रूंना दूर ढकलण्यासाठी पुढे-मागे स्वाइप करा';
+
+  @override
+  String get controlsAuto => 'शत्रू जवळ असला की हल्ला आपोआप होतो.';
+
+  @override
+  String get controlsSupplies =>
+      'खालचे ठिपके म्हणजे तुमचे झटके. निळी पट्टी म्हणजे विशेष हल्ल्यांची ऊर्जा.';
 }

@@ -142,4 +142,22 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Alles schoon! Volg de pijl naar de poort';
+
+  @override
+  String get menuControls => 'BESTURING';
+
+  @override
+  String get tutorialCharge =>
+      'Veeg twee keer snel dezelfde kant op om door vijanden te breken';
+
+  @override
+  String get tutorialReturn => 'Veeg heen en terug om vijanden weg te duwen';
+
+  @override
+  String get controlsAuto =>
+      'Je valt automatisch aan als een vijand dichtbij is.';
+
+  @override
+  String get controlsSupplies =>
+      'De stippen onderin zijn je ontwijkingen. De blauwe balk is energie voor speciale aanvallen.';
 }

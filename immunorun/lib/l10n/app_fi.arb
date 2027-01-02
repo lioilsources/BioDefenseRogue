@@ -35,5 +35,10 @@
   "tutorialMove": "Ui vetämällä sormea",
   "tutorialDash": "Väistä pyyhkäisemällä nopeasti",
   "tutorialNova": "Piirrä ympyrä: isku joka suuntaan",
-  "tutorialGate": "Puhdasta! Seuraa nuolta portille"
+  "tutorialGate": "Puhdasta! Seuraa nuolta portille",
+  "menuControls": "OHJAUS",
+  "tutorialCharge": "Pyyhkäise nopeasti kahdesti samaan suuntaan ja murtaudu vihollisten läpi",
+  "tutorialReturn": "Pyyhkäise edestakaisin ja työnnä viholliset pois",
+  "controlsAuto": "Hyökkäät automaattisesti, kun vihollinen on lähellä.",
+  "controlsSupplies": "Alareunan pisteet ovat väistöjäsi. Sininen palkki on energiaa erikoishyökkäyksiin."
 }

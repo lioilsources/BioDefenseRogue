@@ -141,4 +141,23 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get tutorialGate =>
       'எல்லாம் சுத்தம்! அம்பைப் பின்தொடர்ந்து வாயிலுக்குச் செல்லவும்';
+
+  @override
+  String get menuControls => 'கட்டுப்பாடுகள்';
+
+  @override
+  String get tutorialCharge =>
+      'எதிரிகளைத் துளைக்க ஒரே திசையில் இருமுறை வேகமாக ஸ்வைப் செய்யவும்';
+
+  @override
+  String get tutorialReturn =>
+      'எதிரிகளைத் தள்ள முன்னும் பின்னும் ஸ்வைப் செய்யவும்';
+
+  @override
+  String get controlsAuto =>
+      'எதிரி அருகில் இருந்தால் தாக்குதல் தானாக நடக்கும்.';
+
+  @override
+  String get controlsSupplies =>
+      'கீழே உள்ள புள்ளிகள் உங்கள் தப்பித்தல்கள். நீலப் பட்டை சிறப்புத் தாக்குதல்களுக்கான ஆற்றல்.';
 }

@@ -14,6 +14,7 @@ import '../../systems/upgrade_controller.dart';
 import '../enemies/enemy.dart';
 import '../projectile.dart';
 import '../swim_sprite.dart';
+import '../pulse_ring.dart';
 import 'player_controller.dart';
 
 // Callback volaný při použití zánětlivé schopnosti (pro FeverController)
@@ -85,6 +86,10 @@ class Player extends CircleComponent with CollisionCallbacks {
 
   /// Voláno při startu dashe (SFX)
   void Function()? onDash;
+
+  /// Dvojitý švih a švih tam a zpět, když se opravdu provedly (návod).
+  void Function()? onChargeDash;
+  void Function()? onFlickBack;
 
   int get _maxDashCharges =>
       Balance.dashMaxCharges + (upgrades?.extraDashCharges ?? 0);
@@ -195,6 +200,7 @@ class Player extends CircleComponent with CollisionCallbacks {
       damage:    Balance.chargeDashDamage,
       hitRadius: Balance.chargeDashHitRadius,
     );
+    onChargeDash?.call();
   }
 
   void _startDash({
@@ -257,6 +263,14 @@ class Player extends CircleComponent with CollisionCallbacks {
     if (_dashCharges < Balance.jukeCost) return;
     _spendCharges(Balance.jukeCost);
     _invulnerableTimer = max(_invulnerableTimer, Balance.jukeIframes);
+    onFlickBack?.call();
+    // Bez kruhu by hráč nepoznal, že se něco stalo.
+    parent?.add(PulseRing(
+      center:   position.clone(),
+      radius:   Balance.jukePulseRadius,
+      color:    Balance.jukeColor,
+      lifetime: Balance.jukeFxLifetime,
+    ));
 
     // Odrazová pulzace: knockback + malý dmg okolním nepřátelům
     final enemies = parent?.children.whereType<Enemy>();

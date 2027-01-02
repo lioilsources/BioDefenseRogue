@@ -35,5 +35,10 @@
   "tutorialMove": "Trascina il dito per nuotare",
   "tutorialDash": "Scorri veloce per schivare",
   "tutorialNova": "Disegna un cerchio per colpire tutto intorno",
-  "tutorialGate": "Tutto pulito! Segui la freccia fino alla porta"
+  "tutorialGate": "Tutto pulito! Segui la freccia fino alla porta",
+  "menuControls": "COMANDI",
+  "tutorialCharge": "Scorri veloce due volte nella stessa direzione per sfondare i nemici",
+  "tutorialReturn": "Scorri avanti e indietro per respingere i nemici",
+  "controlsAuto": "Attacchi in automatico quando un nemico è vicino.",
+  "controlsSupplies": "I punti in basso sono le tue schivate. La barra blu è energia per gli attacchi speciali."
 }

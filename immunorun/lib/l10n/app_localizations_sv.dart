@@ -141,4 +141,22 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Rensat! Följ pilen till porten';
+
+  @override
+  String get menuControls => 'KONTROLLER';
+
+  @override
+  String get tutorialCharge =>
+      'Svep snabbt två gånger åt samma håll för att slå igenom fiender';
+
+  @override
+  String get tutorialReturn =>
+      'Svep fram och tillbaka för att knuffa bort fiender';
+
+  @override
+  String get controlsAuto => 'Du anfaller automatiskt när en fiende är nära.';
+
+  @override
+  String get controlsSupplies =>
+      'Prickarna längst ner är dina undanmanövrer. Den blå mätaren är energi till specialattacker.';
 }

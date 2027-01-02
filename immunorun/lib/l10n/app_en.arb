@@ -35,5 +35,10 @@
   "tutorialMove": "Drag to swim",
   "tutorialDash": "Flick to dash",
   "tutorialNova": "Draw a circle to blast all around",
-  "tutorialGate": "All clear! Follow the arrow to the gate"
+  "tutorialGate": "All clear! Follow the arrow to the gate",
+  "menuControls": "CONTROLS",
+  "tutorialCharge": "Flick twice the same way to smash through enemies",
+  "tutorialReturn": "Flick there and back to push enemies away",
+  "controlsAuto": "You attack automatically when an enemy is close.",
+  "controlsSupplies": "The dots below are your dashes. The blue bar is energy for special attacks."
 }

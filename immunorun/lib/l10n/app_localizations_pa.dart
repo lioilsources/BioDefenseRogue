@@ -140,4 +140,21 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'ਸਭ ਸਾਫ਼! ਤੀਰ ਦੇ ਪਿੱਛੇ ਦਰਵਾਜ਼ੇ ਤੱਕ ਜਾਓ';
+
+  @override
+  String get menuControls => 'ਕੰਟਰੋਲ';
+
+  @override
+  String get tutorialCharge =>
+      'ਦੁਸ਼ਮਣਾਂ ਨੂੰ ਚੀਰਨ ਲਈ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਦੋ ਵਾਰ ਤੇਜ਼ੀ ਨਾਲ ਸਵਾਈਪ ਕਰੋ';
+
+  @override
+  String get tutorialReturn => 'ਦੁਸ਼ਮਣਾਂ ਨੂੰ ਦੂਰ ਧੱਕਣ ਲਈ ਅੱਗੇ-ਪਿੱਛੇ ਸਵਾਈਪ ਕਰੋ';
+
+  @override
+  String get controlsAuto => 'ਦੁਸ਼ਮਣ ਨੇੜੇ ਹੋਵੇ ਤਾਂ ਹਮਲਾ ਆਪਣੇ-ਆਪ ਹੁੰਦਾ ਹੈ।';
+
+  @override
+  String get controlsSupplies =>
+      'ਹੇਠਲੇ ਬਿੰਦੂ ਤੁਹਾਡੇ ਬਚਾਅ ਦੇ ਝਟਕੇ ਹਨ। ਨੀਲੀ ਪੱਟੀ ਖ਼ਾਸ ਹਮਲਿਆਂ ਦੀ ਊਰਜਾ ਹੈ।';
 }

@@ -141,4 +141,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tutorialGate => 'All clear! Follow the arrow to the gate';
+
+  @override
+  String get menuControls => 'CONTROLS';
+
+  @override
+  String get tutorialCharge =>
+      'Flick twice the same way to smash through enemies';
+
+  @override
+  String get tutorialReturn => 'Flick there and back to push enemies away';
+
+  @override
+  String get controlsAuto => 'You attack automatically when an enemy is close.';
+
+  @override
+  String get controlsSupplies =>
+      'The dots below are your dashes. The blue bar is energy for special attacks.';
 }

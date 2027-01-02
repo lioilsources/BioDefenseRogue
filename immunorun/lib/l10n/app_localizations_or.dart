@@ -140,4 +140,21 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'ସବୁ ସଫା! ତୀରକୁ ଅନୁସରଣ କରି ଫାଟକକୁ ଯାଆନ୍ତୁ';
+
+  @override
+  String get menuControls => 'ନିୟନ୍ତ୍ରଣ';
+
+  @override
+  String get tutorialCharge =>
+      'ଶତ୍ରୁଙ୍କୁ ଭେଦ କରିବାକୁ ସମାନ ଦିଗରେ ଦୁଇଥର ଶୀଘ୍ର ସ୍ୱାଇପ୍ କରନ୍ତୁ';
+
+  @override
+  String get tutorialReturn => 'ଶତ୍ରୁଙ୍କୁ ଦୂରକୁ ଠେଲିବାକୁ ଆଗ-ପଛ ସ୍ୱାଇପ୍ କରନ୍ତୁ';
+
+  @override
+  String get controlsAuto => 'ଶତ୍ରୁ ପାଖରେ ଥିଲେ ଆକ୍ରମଣ ଆପେ ଆପେ ହୁଏ।';
+
+  @override
+  String get controlsSupplies =>
+      'ତଳର ବିନ୍ଦୁଗୁଡ଼ିକ ଆପଣଙ୍କ ଝଟକା। ନୀଳ ପଟି ବିଶେଷ ଆକ୍ରମଣର ଶକ୍ତି।';
 }

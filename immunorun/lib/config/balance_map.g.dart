@@ -1,5 +1,5 @@
 // GENEROVÁNO: dart run tool/gen_balance_map.dart — needitovat ručně.
-// Zdroj: lib/config/balance.dart (static const int/double), 202 konstant.
+// Zdroj: lib/config/balance.dart (static const int/double), 203 konstant.
 
 import 'balance.dart';
 
@@ -71,6 +71,7 @@ const Map<String, num> balanceLookup = {
   'jukeIframes': Balance.jukeIframes,
   'jukePulseRadius': Balance.jukePulseRadius,
   'jukePulseDamage': Balance.jukePulseDamage,
+  'jukeFxLifetime': Balance.jukeFxLifetime,
   'primaryFireRate': Balance.primaryFireRate,
   'primaryRange': Balance.primaryRange,
   'projectileSpeed': Balance.projectileSpeed,

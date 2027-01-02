@@ -397,6 +397,36 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Čisto! Plav za šipkou k bráně'**
   String get tutorialGate;
+
+  /// Tlačítko v menu a v pauze i nadpis: přehled pohybů prstem. Verzálky, krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'OVLÁDÁNÍ'**
+  String get menuControls;
+
+  /// Návod: dva rychlé švihy stejným směrem = průraz, který zraní nepřátele. Krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'Švihni dvakrát stejným směrem: prorazíš nepřáteli'**
+  String get tutorialCharge;
+
+  /// Návod: švih prstem tam a zpět = vlna, která odhodí nepřátele kolem. Krátce.
+  ///
+  /// In cs, this message translates to:
+  /// **'Švihni tam a zpět: odhodíš nepřátele'**
+  String get tutorialReturn;
+
+  /// Přehled ovládání: základní útok jde sám.
+  ///
+  /// In cs, this message translates to:
+  /// **'Útočíš automaticky, stačí být nepříteli blízko.'**
+  String get controlsAuto;
+
+  /// Přehled ovládání: tečky dole na obrazovce = zásoba švihů, modrý pruh nahoře = energie na zvláštní útoky.
+  ///
+  /// In cs, this message translates to:
+  /// **'Tečky dole jsou zásoba švihů. Modrý pruh je energie na zvláštní útoky.'**
+  String get controlsSupplies;
 }
 
 class _AppLocalizationsDelegate

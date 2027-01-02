@@ -140,4 +140,20 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get tutorialGate => 'બધું સાફ! તીરને અનુસરી દરવાજે જાઓ';
+
+  @override
+  String get menuControls => 'નિયંત્રણો';
+
+  @override
+  String get tutorialCharge => 'દુશ્મનોને ભેદવા એક જ દિશામાં બે વાર ઝટકો આપો';
+
+  @override
+  String get tutorialReturn => 'દુશ્મનોને દૂર ધકેલવા આગળ-પાછળ ઝટકો આપો';
+
+  @override
+  String get controlsAuto => 'દુશ્મન નજીક હોય ત્યારે હુમલો આપોઆપ થાય છે.';
+
+  @override
+  String get controlsSupplies =>
+      'નીચેનાં ટપકાં તમારા ઝટકા છે. વાદળી પટ્ટી ખાસ હુમલા માટેની ઊર્જા છે.';
 }

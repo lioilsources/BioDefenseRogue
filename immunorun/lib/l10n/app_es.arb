@@ -35,5 +35,10 @@
   "tutorialMove": "Arrastra el dedo para nadar",
   "tutorialDash": "Desliza rápido para esquivar",
   "tutorialNova": "Dibuja un círculo para disparar a todos lados",
-  "tutorialGate": "¡Despejado! Sigue la flecha hasta la puerta"
+  "tutorialGate": "¡Despejado! Sigue la flecha hasta la puerta",
+  "menuControls": "CONTROLES",
+  "tutorialCharge": "Desliza rápido dos veces en la misma dirección para atravesar enemigos",
+  "tutorialReturn": "Desliza de ida y vuelta para apartar a los enemigos",
+  "controlsAuto": "Atacas automáticamente cuando hay un enemigo cerca.",
+  "controlsSupplies": "Los puntos de abajo son tus esquivas. La barra azul es energía para ataques especiales."
 }

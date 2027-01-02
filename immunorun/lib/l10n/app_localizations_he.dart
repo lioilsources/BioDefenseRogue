@@ -142,4 +142,21 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get tutorialGate => 'הכול נקי! עקבו אחרי החץ אל השער';
+
+  @override
+  String get menuControls => 'שליטה';
+
+  @override
+  String get tutorialCharge =>
+      'החליקו מהר פעמיים באותו כיוון כדי לפרוץ דרך אויבים';
+
+  @override
+  String get tutorialReturn => 'החליקו הלוך ושוב כדי להדוף אויבים';
+
+  @override
+  String get controlsAuto => 'התקיפה אוטומטית כשאויב קרוב.';
+
+  @override
+  String get controlsSupplies =>
+      'הנקודות למטה הן ההתחמקויות שלכם. הפס הכחול הוא אנרגיה להתקפות מיוחדות.';
 }

@@ -143,4 +143,20 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Чисто! Пливи за стрілкою до брами';
+
+  @override
+  String get menuControls => 'КЕРУВАННЯ';
+
+  @override
+  String get tutorialCharge => 'Двічі змахни в один бік, щоб пробити ворогів';
+
+  @override
+  String get tutorialReturn => 'Змахни туди й назад, щоб відштовхнути ворогів';
+
+  @override
+  String get controlsAuto => 'Ти атакуєш автоматично, коли ворог поруч.';
+
+  @override
+  String get controlsSupplies =>
+      'Крапки внизу — запас ривків. Синя смуга — енергія для особливих атак.';
 }

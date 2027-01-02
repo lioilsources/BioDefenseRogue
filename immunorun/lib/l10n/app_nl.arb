@@ -35,5 +35,10 @@
   "tutorialMove": "Sleep om te zwemmen",
   "tutorialDash": "Veeg snel om te ontwijken",
   "tutorialNova": "Teken een cirkel om rondom te schieten",
-  "tutorialGate": "Alles schoon! Volg de pijl naar de poort"
+  "tutorialGate": "Alles schoon! Volg de pijl naar de poort",
+  "menuControls": "BESTURING",
+  "tutorialCharge": "Veeg twee keer snel dezelfde kant op om door vijanden te breken",
+  "tutorialReturn": "Veeg heen en terug om vijanden weg te duwen",
+  "controlsAuto": "Je valt automatisch aan als een vijand dichtbij is.",
+  "controlsSupplies": "De stippen onderin zijn je ontwijkingen. De blauwe balk is energie voor speciale aanvallen."
 }

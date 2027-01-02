@@ -141,4 +141,22 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Ryddet! Følg pilen til porten';
+
+  @override
+  String get menuControls => 'STYRING';
+
+  @override
+  String get tutorialCharge =>
+      'Svirp to gange samme vej for at brase gennem fjenderne';
+
+  @override
+  String get tutorialReturn =>
+      'Svirp frem og tilbage for at skubbe fjenderne væk';
+
+  @override
+  String get controlsAuto => 'Du angriber automatisk, når en fjende er tæt på.';
+
+  @override
+  String get controlsSupplies =>
+      'Prikkerne nederst er dine svirp. Den blå bjælke er energi til særlige angreb.';
 }

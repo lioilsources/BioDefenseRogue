@@ -35,5 +35,10 @@
   "tutorialMove": "Seret untuk berenang",
   "tutorialDash": "Leret pantas untuk mengelak",
   "tutorialNova": "Lukis bulatan untuk menyerang semua arah",
-  "tutorialGate": "Bersih! Ikut anak panah ke pintu gerbang"
+  "tutorialGate": "Bersih! Ikut anak panah ke pintu gerbang",
+  "menuControls": "KAWALAN",
+  "tutorialCharge": "Leret pantas dua kali ke arah sama untuk merempuh musuh",
+  "tutorialReturn": "Leret pergi dan balik untuk menolak musuh",
+  "controlsAuto": "Anda menyerang secara automatik apabila musuh dekat.",
+  "controlsSupplies": "Titik di bawah ialah baki elakan anda. Bar biru ialah tenaga untuk serangan khas."
 }

@@ -140,4 +140,19 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get tutorialGate => '정리 완료! 화살표를 따라 문으로';
+
+  @override
+  String get menuControls => '조작법';
+
+  @override
+  String get tutorialCharge => '같은 방향으로 두 번 튕겨 적을 뚫고 지나가기';
+
+  @override
+  String get tutorialReturn => '갔다가 되돌아오게 튕겨 적 밀어내기';
+
+  @override
+  String get controlsAuto => '적이 가까이 있으면 자동으로 공격합니다.';
+
+  @override
+  String get controlsSupplies => '아래 점은 회피 횟수입니다. 파란 막대는 특수 공격 에너지입니다.';
 }

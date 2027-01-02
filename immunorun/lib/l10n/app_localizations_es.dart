@@ -141,4 +141,23 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tutorialGate => '¡Despejado! Sigue la flecha hasta la puerta';
+
+  @override
+  String get menuControls => 'CONTROLES';
+
+  @override
+  String get tutorialCharge =>
+      'Desliza rápido dos veces en la misma dirección para atravesar enemigos';
+
+  @override
+  String get tutorialReturn =>
+      'Desliza de ida y vuelta para apartar a los enemigos';
+
+  @override
+  String get controlsAuto =>
+      'Atacas automáticamente cuando hay un enemigo cerca.';
+
+  @override
+  String get controlsSupplies =>
+      'Los puntos de abajo son tus esquivas. La barra azul es energía para ataques especiales.';
 }

@@ -142,6 +142,25 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tudo limpo! Segue a seta até ao portão';
+
+  @override
+  String get menuControls => 'CONTROLOS';
+
+  @override
+  String get tutorialCharge =>
+      'Desliza depressa duas vezes na mesma direção para atravessar inimigos';
+
+  @override
+  String get tutorialReturn =>
+      'Desliza para lá e para cá para afastar inimigos';
+
+  @override
+  String get controlsAuto =>
+      'Atacas automaticamente quando há um inimigo perto.';
+
+  @override
+  String get controlsSupplies =>
+      'Os pontos em baixo são as tuas esquivas. A barra azul é energia para ataques especiais.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -281,4 +300,23 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get tutorialGate => 'Tudo limpo! Siga a seta até o portão';
+
+  @override
+  String get menuControls => 'CONTROLES';
+
+  @override
+  String get tutorialCharge =>
+      'Deslize rápido duas vezes na mesma direção para atravessar inimigos';
+
+  @override
+  String get tutorialReturn =>
+      'Deslize para lá e para cá para afastar inimigos';
+
+  @override
+  String get controlsAuto =>
+      'Você ataca automaticamente quando há um inimigo perto.';
+
+  @override
+  String get controlsSupplies =>
+      'Os pontos embaixo são suas esquivas. A barra azul é energia para ataques especiais.';
 }

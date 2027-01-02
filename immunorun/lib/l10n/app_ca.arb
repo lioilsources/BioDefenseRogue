@@ -35,5 +35,10 @@
   "tutorialMove": "Arrossega el dit per nedar",
   "tutorialDash": "Llisca ràpid per esquivar",
   "tutorialNova": "Dibuixa un cercle per disparar a tot arreu",
-  "tutorialGate": "Tot net! Segueix la fletxa fins a la porta"
+  "tutorialGate": "Tot net! Segueix la fletxa fins a la porta",
+  "menuControls": "CONTROLS",
+  "tutorialCharge": "Llisca ràpid dos cops en la mateixa direcció per travessar els enemics",
+  "tutorialReturn": "Llisca endavant i enrere per apartar els enemics",
+  "controlsAuto": "Ataques automàticament quan hi ha un enemic a prop.",
+  "controlsSupplies": "Els punts de baix són les teves esquivades. La barra blava és energia per als atacs especials."
 }

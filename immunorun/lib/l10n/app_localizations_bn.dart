@@ -140,4 +140,20 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get tutorialGate => 'সব পরিষ্কার! তীর ধরে ফটকে যান';
+
+  @override
+  String get menuControls => 'নিয়ন্ত্রণ';
+
+  @override
+  String get tutorialCharge => 'শত্রুদের ভেদ করতে একই দিকে দুবার ঝটকা দিন';
+
+  @override
+  String get tutorialReturn => 'শত্রুদের ঠেলে সরাতে সামনে-পিছনে ঝটকা দিন';
+
+  @override
+  String get controlsAuto => 'শত্রু কাছে এলে আক্রমণ নিজে থেকেই হয়।';
+
+  @override
+  String get controlsSupplies =>
+      'নিচের বিন্দুগুলি আপনার ঝটকার সংখ্যা। নীল বারটি বিশেষ আক্রমণের শক্তি।';
 }

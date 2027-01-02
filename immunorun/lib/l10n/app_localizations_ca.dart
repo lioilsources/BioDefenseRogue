@@ -141,4 +141,23 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Tot net! Segueix la fletxa fins a la porta';
+
+  @override
+  String get menuControls => 'CONTROLS';
+
+  @override
+  String get tutorialCharge =>
+      'Llisca ràpid dos cops en la mateixa direcció per travessar els enemics';
+
+  @override
+  String get tutorialReturn =>
+      'Llisca endavant i enrere per apartar els enemics';
+
+  @override
+  String get controlsAuto =>
+      'Ataques automàticament quan hi ha un enemic a prop.';
+
+  @override
+  String get controlsSupplies =>
+      'Els punts de baix són les teves esquivades. La barra blava és energia per als atacs especials.';
 }

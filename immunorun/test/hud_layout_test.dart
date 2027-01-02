@@ -76,8 +76,9 @@ void main() {
         expect(tester.takeException(), isNull);
         for (final e in find.byType(FilledButton).evaluate()) {
           final r = tester.getRect(find.byWidget(e.widget));
-          expect((Offset.zero & size).contains(r.topLeft), isTrue);
-          expect((Offset.zero & size).contains(r.bottomRight), isTrue);
+          final screen = (Offset.zero & size).inflate(0.5); // zaokrouhlení
+          expect(screen.contains(r.topLeft), isTrue, reason: '$r');
+          expect(screen.contains(r.bottomRight), isTrue, reason: '$r');
         }
       });
     }

@@ -35,5 +35,10 @@
   "tutorialMove": "Povleci s prstom za plavanje",
   "tutorialDash": "Hitro podrsaj za izmik",
   "tutorialNova": "Nariši krog za udar na vse strani",
-  "tutorialGate": "Čisto! Sledi puščici do vrat"
+  "tutorialGate": "Čisto! Sledi puščici do vrat",
+  "menuControls": "UPRAVLJANJE",
+  "tutorialCharge": "Dvakrat hitro podrsaj v isto smer in prebij sovražnike",
+  "tutorialReturn": "Podrsaj tja in nazaj, da odrineš sovražnike",
+  "controlsAuto": "Napadaš samodejno, ko je sovražnik blizu.",
+  "controlsSupplies": "Pike spodaj so tvoji izmiki. Modra vrstica je energija za posebne napade."
 }

@@ -35,5 +35,10 @@
   "tutorialMove": "Ťahaj prstom a plávaj",
   "tutorialDash": "Švihni a uhni",
   "tutorialNova": "Nakresli kruh: výboj na všetky strany",
-  "tutorialGate": "Čisto! Plávaj za šípkou k bráne"
+  "tutorialGate": "Čisto! Plávaj za šípkou k bráne",
+  "menuControls": "OVLÁDANIE",
+  "tutorialCharge": "Švihni dvakrát rovnakým smerom: prerazíš nepriateľov",
+  "tutorialReturn": "Švihni tam a späť: odhodíš nepriateľov",
+  "controlsAuto": "Útočíš automaticky, stačí byť blízko nepriateľa.",
+  "controlsSupplies": "Bodky dole sú zásoba švihov. Modrý pruh je energia na zvláštne útoky."
 }

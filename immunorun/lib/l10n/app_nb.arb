@@ -35,5 +35,10 @@
   "tutorialMove": "Dra for å svømme",
   "tutorialDash": "Sveip raskt for å unnvike",
   "tutorialNova": "Tegn en sirkel for å skyte i alle retninger",
-  "tutorialGate": "Ryddet! Følg pilen til porten"
+  "tutorialGate": "Ryddet! Følg pilen til porten",
+  "menuControls": "STYRING",
+  "tutorialCharge": "Sveip raskt to ganger samme vei for å bryte gjennom fiender",
+  "tutorialReturn": "Sveip frem og tilbake for å dytte fiender unna",
+  "controlsAuto": "Du angriper automatisk når en fiende er nær.",
+  "controlsSupplies": "Prikkene nederst er unnvikelsene dine. Den blå linjen er energi til spesialangrep."
 }

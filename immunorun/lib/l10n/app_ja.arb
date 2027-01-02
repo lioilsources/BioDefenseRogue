@@ -35,5 +35,10 @@
   "tutorialMove": "指でなぞって泳ぐ",
   "tutorialDash": "すばやくはじいて回避",
   "tutorialNova": "円を描いて全方向に攻撃",
-  "tutorialGate": "クリア！矢印をたどってゲートへ"
+  "tutorialGate": "クリア！矢印をたどってゲートへ",
+  "menuControls": "操作方法",
+  "tutorialCharge": "同じ方向に2回はじいて敵を突き破る",
+  "tutorialReturn": "行って戻るようにはじいて敵を押しのける",
+  "controlsAuto": "敵が近くにいると自動で攻撃します。",
+  "controlsSupplies": "下の点は回避できる回数。青いバーは特殊攻撃のエネルギーです。"
 }

@@ -13,7 +13,7 @@ import '../l10n/app_localizations.dart';
 import '../liveops/review_prompt.dart';
 
 /// Verze appky, jak ji hlásí měření; test ji hlídá proti `pubspec.yaml`.
-const kAppVersion = '1.1.0';
+const kAppVersion = '1.1.1';
 
 /// Id appky v `apps.yaml` ve StoreMetrics.
 const kTelemetryApp = 'immunorun';

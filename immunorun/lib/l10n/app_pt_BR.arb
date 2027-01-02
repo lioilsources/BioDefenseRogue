@@ -35,5 +35,10 @@
   "tutorialMove": "Arraste o dedo para nadar",
   "tutorialDash": "Deslize rápido para desviar",
   "tutorialNova": "Desenhe um círculo para atacar ao redor",
-  "tutorialGate": "Tudo limpo! Siga a seta até o portão"
+  "tutorialGate": "Tudo limpo! Siga a seta até o portão",
+  "menuControls": "CONTROLES",
+  "tutorialCharge": "Deslize rápido duas vezes na mesma direção para atravessar inimigos",
+  "tutorialReturn": "Deslize para lá e para cá para afastar inimigos",
+  "controlsAuto": "Você ataca automaticamente quando há um inimigo perto.",
+  "controlsSupplies": "Os pontos embaixo são suas esquivas. A barra azul é energia para ataques especiais."
 }

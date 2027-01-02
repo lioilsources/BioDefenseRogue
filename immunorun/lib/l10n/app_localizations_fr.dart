@@ -141,4 +141,23 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Zone nettoyée ! Suis la flèche jusqu’à la porte';
+
+  @override
+  String get menuControls => 'COMMANDES';
+
+  @override
+  String get tutorialCharge =>
+      'Balaie vite deux fois dans le même sens pour transpercer les ennemis';
+
+  @override
+  String get tutorialReturn =>
+      'Balaie en aller-retour pour repousser les ennemis';
+
+  @override
+  String get controlsAuto =>
+      'Tu attaques automatiquement quand un ennemi est proche.';
+
+  @override
+  String get controlsSupplies =>
+      'Les points en bas sont tes esquives. La barre bleue est l’énergie des attaques spéciales.';
 }

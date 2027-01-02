@@ -145,4 +145,21 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get tutorialGate => 'تم التطهير! اتبع السهم إلى البوابة';
+
+  @override
+  String get menuControls => 'التحكم';
+
+  @override
+  String get tutorialCharge =>
+      'مرّر بسرعة مرتين في الاتجاه نفسه لاختراق الأعداء';
+
+  @override
+  String get tutorialReturn => 'مرّر ذهابًا وإيابًا لدفع الأعداء بعيدًا';
+
+  @override
+  String get controlsAuto => 'تهاجم تلقائيًا عندما يقترب عدو.';
+
+  @override
+  String get controlsSupplies =>
+      'النقاط في الأسفل هي اندفاعاتك. الشريط الأزرق طاقة للهجمات الخاصة.';
 }

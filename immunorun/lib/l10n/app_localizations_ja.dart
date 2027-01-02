@@ -140,4 +140,19 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get tutorialGate => 'クリア！矢印をたどってゲートへ';
+
+  @override
+  String get menuControls => '操作方法';
+
+  @override
+  String get tutorialCharge => '同じ方向に2回はじいて敵を突き破る';
+
+  @override
+  String get tutorialReturn => '行って戻るようにはじいて敵を押しのける';
+
+  @override
+  String get controlsAuto => '敵が近くにいると自動で攻撃します。';
+
+  @override
+  String get controlsSupplies => '下の点は回避できる回数。青いバーは特殊攻撃のエネルギーです。';
 }

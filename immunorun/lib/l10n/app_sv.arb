@@ -35,5 +35,10 @@
   "tutorialMove": "Dra för att simma",
   "tutorialDash": "Svep snabbt för att väja",
   "tutorialNova": "Rita en cirkel för att skjuta åt alla håll",
-  "tutorialGate": "Rensat! Följ pilen till porten"
+  "tutorialGate": "Rensat! Följ pilen till porten",
+  "menuControls": "KONTROLLER",
+  "tutorialCharge": "Svep snabbt två gånger åt samma håll för att slå igenom fiender",
+  "tutorialReturn": "Svep fram och tillbaka för att knuffa bort fiender",
+  "controlsAuto": "Du anfaller automatiskt när en fiende är nära.",
+  "controlsSupplies": "Prickarna längst ner är dina undanmanövrer. Den blå mätaren är energi till specialattacker."
 }

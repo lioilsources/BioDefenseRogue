@@ -143,4 +143,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Чисто! Плыви по стрелке к воротам';
+
+  @override
+  String get menuControls => 'УПРАВЛЕНИЕ';
+
+  @override
+  String get tutorialCharge =>
+      'Дважды смахни в одну сторону, чтобы пробить врагов';
+
+  @override
+  String get tutorialReturn => 'Смахни туда и обратно, чтобы оттолкнуть врагов';
+
+  @override
+  String get controlsAuto => 'Ты атакуешь автоматически, когда враг рядом.';
+
+  @override
+  String get controlsSupplies =>
+      'Точки внизу — запас рывков. Синяя полоса — энергия для особых атак.';
 }

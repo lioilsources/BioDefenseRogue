@@ -101,5 +101,15 @@
   "tutorialNova": "Nakresli kruh: výboj na všechny strany",
   "@tutorialNova": {"description": "Návod: kruh prstem = výstřel do všech stran."},
   "tutorialGate": "Čisto! Plav za šipkou k bráně",
-  "@tutorialGate": {"description": "Návod: místnost je vyčištěná, šipka ukazuje k bráně do další."}
+  "@tutorialGate": {"description": "Návod: místnost je vyčištěná, šipka ukazuje k bráně do další."},
+  "menuControls": "OVLÁDÁNÍ",
+  "@menuControls": {"description": "Tlačítko v menu a v pauze i nadpis: přehled pohybů prstem. Verzálky, krátce."},
+  "tutorialCharge": "Švihni dvakrát stejným směrem: prorazíš nepřáteli",
+  "@tutorialCharge": {"description": "Návod: dva rychlé švihy stejným směrem = průraz, který zraní nepřátele. Krátce."},
+  "tutorialReturn": "Švihni tam a zpět: odhodíš nepřátele",
+  "@tutorialReturn": {"description": "Návod: švih prstem tam a zpět = vlna, která odhodí nepřátele kolem. Krátce."},
+  "controlsAuto": "Útočíš automaticky, stačí být nepříteli blízko.",
+  "@controlsAuto": {"description": "Přehled ovládání: základní útok jde sám."},
+  "controlsSupplies": "Tečky dole jsou zásoba švihů. Modrý pruh je energie na zvláštní útoky.",
+  "@controlsSupplies": {"description": "Přehled ovládání: tečky dole na obrazovce = zásoba švihů, modrý pruh nahoře = energie na zvláštní útoky."}
 }

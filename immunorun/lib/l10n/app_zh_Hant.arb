@@ -35,5 +35,10 @@
   "tutorialMove": "拖曳手指來游動",
   "tutorialDash": "快速輕掃來閃避",
   "tutorialNova": "畫圈向四周發射",
-  "tutorialGate": "已清除！跟著箭頭前往大門"
+  "tutorialGate": "已清除！跟著箭頭前往大門",
+  "menuControls": "操作說明",
+  "tutorialCharge": "朝同一方向快速輕掃兩次，衝破敵人",
+  "tutorialReturn": "來回輕掃，推開敵人",
+  "controlsAuto": "敵人靠近時會自動攻擊。",
+  "controlsSupplies": "下方圓點是可閃避次數。藍色條是特殊攻擊的能量。"
 }

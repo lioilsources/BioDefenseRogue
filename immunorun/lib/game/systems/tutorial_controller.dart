@@ -1,9 +1,10 @@
-// Čistý Dart — návod v první místnosti: tažení, švih, kruh, cesta k bráně.
+// Čistý Dart — návod v první místnosti: všech pět pohybů prstem a cesta k bráně.
 // Dokud hráč zkouší gesta, vlna nezačne; kdo gesto nenajde, jde po chvíli dál.
 
 import '../../config/balance.dart';
 
-enum TutorialStep { move, dash, nova, gate, done }
+/// charge = dvojitý švih stejným směrem, flickBack = švih tam a zpět.
+enum TutorialStep { move, dash, charge, flickBack, nova, gate, done }
 
 class TutorialController {
   TutorialController({required bool done})
@@ -28,12 +29,13 @@ class TutorialController {
     if (_elapsed >= Balance.tutorialStepTimeout) _next();
   }
 
-  void onDash() {
-    if (_step == TutorialStep.dash) _next();
-  }
+  void onDash()      => _did(TutorialStep.dash);
+  void onCharge()    => _did(TutorialStep.charge);
+  void onFlickBack() => _did(TutorialStep.flickBack);
+  void onNova()      => _did(TutorialStep.nova);
 
-  void onNova() {
-    if (_step == TutorialStep.nova) _next();
+  void _did(TutorialStep gesture) {
+    if (_step == gesture) _next();
   }
 
   /// Hráč odešel bránou. Vrátí true, když tím návod skončil (uložit do mety).

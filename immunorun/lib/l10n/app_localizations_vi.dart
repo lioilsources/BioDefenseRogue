@@ -140,4 +140,21 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Sạch rồi! Theo mũi tên đến cổng';
+
+  @override
+  String get menuControls => 'ĐIỀU KHIỂN';
+
+  @override
+  String get tutorialCharge =>
+      'Vuốt nhanh hai lần cùng hướng để xuyên qua kẻ địch';
+
+  @override
+  String get tutorialReturn => 'Vuốt tới rồi vuốt lui để đẩy kẻ địch ra';
+
+  @override
+  String get controlsAuto => 'Bạn tự động tấn công khi kẻ địch ở gần.';
+
+  @override
+  String get controlsSupplies =>
+      'Các chấm bên dưới là số lần né. Thanh xanh là năng lượng cho đòn đặc biệt.';
 }

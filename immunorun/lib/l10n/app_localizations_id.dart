@@ -140,4 +140,22 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tutorialGate => 'Bersih! Ikuti panah ke gerbang';
+
+  @override
+  String get menuControls => 'KONTROL';
+
+  @override
+  String get tutorialCharge =>
+      'Jentik dua kali ke arah yang sama untuk menembus musuh';
+
+  @override
+  String get tutorialReturn =>
+      'Jentik bolak-balik untuk mendorong musuh menjauh';
+
+  @override
+  String get controlsAuto => 'Kamu menyerang otomatis saat musuh dekat.';
+
+  @override
+  String get controlsSupplies =>
+      'Titik di bawah adalah jatah menghindarmu. Bilah biru adalah energi untuk serangan khusus.';
 }

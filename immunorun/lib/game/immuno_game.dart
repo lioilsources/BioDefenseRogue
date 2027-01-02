@@ -179,6 +179,8 @@ class ImmunoGame extends FlameGame
       _haptics.dash();
       _tutorial.onDash();
     };
+    _player.onChargeDash  = _tutorial.onCharge;
+    _player.onFlickBack   = _tutorial.onFlickBack;
     await _player.add(GatePointer(
       playerPosition: () => _player.position,
       active:         () => _gateOpen,
@@ -340,6 +342,15 @@ class ImmunoGame extends FlameGame
     _notifyScreen();
   }
 
+  // ─── Ovládání ─────────────────────────────────────────────────────────────
+
+  /// Přehled gest jen tam, kde se hraje prstem.
+  bool get hasControlsGuide => _usesGestures;
+
+  /// Nad menu nebo pauzou; hra pod ním už stojí.
+  void openControls()  => overlays.add('controls');
+  void closeControls() => overlays.remove('controls');
+
   // ─── Kniha (Lexikon zdraví) ───────────────────────────────────────────────
 
   /// Kapitola, kterou má kniha otevřít (null = seznam kapitol).
@@ -425,7 +436,9 @@ class ImmunoGame extends FlameGame
   ) {
     if (event is KeyDownEvent &&
         event.logicalKey == LogicalKeyboardKey.escape) {
-      if (isBookOpen) {
+      if (overlays.isActive('controls')) {
+        closeControls();
+      } else if (isBookOpen) {
         closeBook();
       } else if (overlays.isActive('pause')) {
         resumeGame();

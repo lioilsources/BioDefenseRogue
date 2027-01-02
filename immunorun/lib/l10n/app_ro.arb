@@ -35,5 +35,10 @@
   "tutorialMove": "Trage cu degetul ca să înoți",
   "tutorialDash": "Glisează rapid ca să te ferești",
   "tutorialNova": "Desenează un cerc ca să lovești în jur",
-  "tutorialGate": "Curat! Urmează săgeata până la poartă"
+  "tutorialGate": "Curat! Urmează săgeata până la poartă",
+  "menuControls": "COMENZI",
+  "tutorialCharge": "Glisează rapid de două ori în aceeași direcție ca să străpungi inamicii",
+  "tutorialReturn": "Glisează dus-întors ca să împingi inamicii",
+  "controlsAuto": "Ataci automat când un inamic e aproape.",
+  "controlsSupplies": "Punctele de jos sunt eschivele tale. Bara albastră e energie pentru atacuri speciale."
 }

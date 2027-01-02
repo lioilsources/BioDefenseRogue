@@ -140,4 +140,21 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get tutorialGate => 'เคลียร์แล้ว! ตามลูกศรไปที่ประตู';
+
+  @override
+  String get menuControls => 'การควบคุม';
+
+  @override
+  String get tutorialCharge =>
+      'ปัดเร็ว ๆ สองครั้งทางเดียวกันเพื่อพุ่งทะลุศัตรู';
+
+  @override
+  String get tutorialReturn => 'ปัดไปแล้วกลับเพื่อผลักศัตรูออกไป';
+
+  @override
+  String get controlsAuto => 'คุณโจมตีอัตโนมัติเมื่อศัตรูอยู่ใกล้';
+
+  @override
+  String get controlsSupplies =>
+      'จุดด้านล่างคือจำนวนครั้งที่หลบได้ แถบสีฟ้าคือพลังงานสำหรับท่าพิเศษ';
 }

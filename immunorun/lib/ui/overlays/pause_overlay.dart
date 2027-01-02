@@ -48,6 +48,13 @@ class PauseOverlay extends StatelessWidget {
                 onPressed: game.openBook,
               ),
               const SizedBox(height: 12),
+              if (game.hasControlsGuide) ...[
+                GameButton(
+                  label:     l10n.menuControls,
+                  onPressed: game.openControls,
+                ),
+                const SizedBox(height: 12),
+              ],
               GameButton(
                 label:     l10n.pauseRestart,
                 color:     Colors.orange.shade800,
